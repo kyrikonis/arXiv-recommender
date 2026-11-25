@@ -1,0 +1,57 @@
+{
+  "day": "2026-11-25",
+  "model": "cross-encoder/ms-marco-MiniLM-L6-v2, fine-tuned, 3-seed ensemble",
+  "candidates": 714,
+  "papers": [
+    {
+      "id": "2611.31275",
+      "title": "Agentic Optimization: LLM Agents Select and Configure Algorithms for Engineering Design",
+      "authors": "Dominic Mashak, Jacob Schrum",
+      "categories": "cs.NE cs.AI",
+      "abstract": "Engineers solving new multi-objective design problems commonly commit to a multi-objective evolutionary algorithm (MOEA) before seeing a result. The best MOEA differs from benchmark to benchmark. We propose agentic optimization, placing an LLM agent outside the optimization loop, where it reads a natural-language problem description to configure and launch algorithms, drawing on parametric knowledge rather than on a performance history that a novel problem lacks. We compare five LLMs in a fixed harness on four engineering benchmarks and a real-world SARS-CoV-2 molecular docking task, using hypervolume (HV) and IGD+ with multiple comparison-corrected tests. Three models (GPT, DeepSeek, Qwen) dominate every baseline on combined HV and IGD+, and each is significantly better than the best baseline on at least one benchmark, sometimes by applying the same baseline algorithm they surpass, showing the importance of both algorithm configuration and selection. Agent behavior is strongly model-dependent, but even the weakest agents dominate three of the four baselines overall.",
+      "published": "2026-11-15T20:24:33Z",
+      "score": 2.449406385421753,
+      "url": "https://arxiv.org/abs/2611.31275"
+    },
+    {
+      "id": "2611.31277",
+      "title": "LLM Genetic Feature Engineering",
+      "authors": "Jonathan Thompson, Razvan Stefanescu, Manoj Varma Namburi, Liuxia Wang",
+      "categories": "cs.NE cs.AI cs.CL cs.LG",
+      "abstract": "Feature Engineering is the (traditionally manual) process of constructing derived variables from an existing dataset by combining, transforming, or otherwise manipulating the original data fields to reduce statistical noise and extract meaningful, domain-specific quantities of interest from the raw dataset. Recent work demonstrates promising progress toward the au tomation of this process through the integration of large language models (LLMs) and various metaheuristics to guide the search for useful features. We build on this approach by introducing a novel genetic algorithm that implements selection, crossover, and mutation at the individual feature level, rather than at the level of the entire engineered feature set. In doing so, we enable in-process statistical analysis of newly-generated features, thereby enabling the genetic algorithm to simultaneously integrate individual and group-level feature metrics into its selec tion process. We demonstrate this capability using state-of-the-art feature importance metrics, and show that this approach yields superior predictive performance while driving meaningful improvements in feature relevance, algorithm robustness, and overall model interpretability.",
+      "published": "2026-11-17T20:53:11Z",
+      "score": 2.3974287509918213,
+      "url": "https://arxiv.org/abs/2611.31277"
+    },
+    {
+      "id": "2611.31494",
+      "title": "Learning to find cosmic filaments with graph neural networks",
+      "authors": "Alexis Tastet, Daniela Galárraga-Espinosa, Leander Thiele",
+      "categories": "astro-ph.CO",
+      "abstract": "Inferring the large-scale structure of the Universe from galaxy surveys is a fundamental challenge in cosmology. In particular, cosmic filaments form an extended and geometrically complex network whose underlying structure cannot be reconstructed from discrete galaxy catalogs without uncertainty. We investigate a generative approach to filament finding based on flow matching and graph neural networks. The learned model reproduces key statistical properties of the target filament distribution while generating a distribution over possible filament configurations, demonstrating its ability to model uncertainty. Our work provides a first step towards probabilistic inference of the cosmic web directly from galaxy surveys. More broadly, these results demonstrate the potential of conditional generative models for reconstructing filament-like structures from sparse observational tracers.",
+      "published": "2026-11-23T20:05:48Z",
+      "score": 2.236830949783325,
+      "url": "https://arxiv.org/abs/2611.31494"
+    },
+    {
+      "id": "2611.32374",
+      "title": "Validating Multi-Model AI-Generated Acceptance Criteria in Requirements Engineering",
+      "authors": "Mateen Ahmed Abbasi, Petri Ihantola, Tommi Mikkonen, Niko Mäkitalo",
+      "categories": "cs.SE cs.AI",
+      "abstract": "Large language models (LLMs) are increasingly used in software engineering to generate artifacts such as requirements, user stories, acceptance criteria, documentation, and code. Their use in requirements engineering raises important questions about correctness, traceability, and hallucination, especially because flawed specifications can affect later design, implementation, and verification activities. While much recent work on AI-assisted software engineering has focused on code generation and code-level validation, the validation of AI-generated specifications has received less attention. This paper addresses this gap by presenting a validation-oriented approach for AI-generated acceptance criteria. The approach combines retrieval-augmented generation (RAG), multi-model generation, and an explicitly structured human-in-the-loop workflow. We describe a working prototype that allows users to prepare or enter user stories, generate acceptance criteria using several LLMs, optionally augment generation with retrieved requirements-related examples, compare outputs side by side, inspect retrieved context, and select, edit, or regenerate candidate criteria before explicitly submitting a reviewer-finalized version. The system also records model outputs, user interventions, retrieval settings, and final criteria as part of a logged decision process. Rather than claiming that generation accuracy is already improved, the contribution of this work is to operationalize validation as an explicit, inspectable, and accountable process for AI-generated requirements artifacts.",
+      "published": "2026-11-24T10:41:13Z",
+      "score": 2.2244086265563965,
+      "url": "https://arxiv.org/abs/2611.32374"
+    },
+    {
+      "id": "2611.31867",
+      "title": "A machine learning architecture for scaling of holographic quantum circuits",
+      "authors": "Cliff Sun, Michael L. Wall",
+      "categories": "quant-ph",
+      "abstract": "We describe an architecture and workflow for learning and generalizing the syntax and parameters of holographic quantum circuits (HQCs), which are natural quantum circuit analogs of classical tensor networks. An HQC uses mid-circuit measurements and resets on a small subset of \"physical\" qubits whose measurement outcomes become correlated through coupling with a register of persistent \"ancilla\" qubits, analogous to the physical and bond indices of a tensor network. Hence, an HQC with fixed qubit resources can efficiently generate samples from a large quantum state, and adding qubits to the HQC ansatz has the effect of exponentially increasing the effective bond dimension. Our machine learning approach provides mechanisms for harnessing both features of HQCs by extrapolating the syntax (e.g., a sequence of gates, measurements, and resets) and parameters (e.g., the angles appearing in single-qubit rotations) from a dataset of HQCs to longer or more expressive HQCs. We demonstrate the methodology and its performance on an analytically solvable dataset formed by a vector-valued generalization of the W-state. Finally, we provide an outlook for usage of the methodology for scaling the effective bond dimensions of HQCs in quantum simulation.",
+      "published": "2026-11-24T03:18:06Z",
+      "score": 1.768747329711914,
+      "url": "https://arxiv.org/abs/2611.31867"
+    }
+  ]
+}
