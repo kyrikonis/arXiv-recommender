@@ -1,7 +1,7 @@
 {
-  "day": "2026-11-26",
+  "day": "2026-11-27",
   "model": "cross-encoder/ms-marco-MiniLM-L6-v2, fine-tuned, 3-seed ensemble",
-  "candidates": 705,
+  "candidates": 309,
   "papers": [
     {
       "id": "2611.33806",
@@ -14,16 +14,6 @@
       "url": "https://arxiv.org/abs/2611.33806"
     },
     {
-      "id": "2611.33767",
-      "title": "RHOPE: LLM-Augmented Adaptive Experimental Design with Complex Contextual Information",
-      "authors": "Bowen Shi, Bo Li",
-      "categories": "stat.ML cs.LG",
-      "abstract": "Experimental design allocates limited measurement effort across candidate treatments to learn their expected outcomes. Adaptive designs refine allocations as evidence accumulates, improving estimation and treatment selection. Contextual information can inform these decisions, but exploiting unstructured or high-dimensional context remains challenging. We use large language models (LLMs) to transform complex context into proxy outcomes and propose Residual Horizon Optimization for Prediction-Powered Experimentation (RHOPE), a principled Bayesian adaptive experimentation framework that combines true outcomes with LLM-generated proxy outcomes and formulates finite-batch design as a posterior Markov decision process (MDP). Our methodology uses proxy outcomes in two ways: sample augmentation improves estimation precision, while observing proxies before each allocation decision provides advance information. Synthetic experiments and semi-synthetic experiments using Genomics of Drug Sensitivity in Cancer (GDSC) data suggest that estimation precision drives most gains, with smaller advance-information gains, and highlight the importance of proxy informativeness and moment-estimation accuracy.",
-      "published": "2026-11-25T04:30:32Z",
-      "score": 2.680570602416992,
-      "url": "https://arxiv.org/abs/2611.33767"
-    },
-    {
       "id": "2611.33848",
       "title": "ChemDeduce: Benchmarking LLMs for Unknown Chemical Identification through Interactive Simulated Experiments",
       "authors": "Hengyi Cai, Yuqi Tang, Zichang Li, Huajun chen, Qiang Zhang, Keyan Ding",
@@ -34,16 +24,6 @@
       "url": "https://arxiv.org/abs/2611.33848"
     },
     {
-      "id": "2611.33299",
-      "title": "Quditology: harnessing many levels for quantum information processing",
-      "authors": "Abhijit Chakraborty, Zheng Shi, Noah Goss, Irfan Siddiqi, Barry C. Sanders, Christine A. Muschik",
-      "categories": "quant-ph",
-      "abstract": "Quantum computing offers the prospect of surpassing classical computation on certain tasks by leveraging quantum coherence and entanglement. However, a significant gap remains between current quantum hardware and the requirements to transcend what classical computers can achieve, with decoherence limiting the capacity of storing quantum information and the number of logical steps that can be executed reliably. In the long term, fault tolerance bridges this gap, but simply changing the numerical base from binary to higher base d is a viable way to 'squeeze more juice'---get more quantum information processing---from a quantum computer of given size. Additionally, for quantum simulations, qudits offer a natural encoding scheme for high-dimensional physical degrees of freedom. Here, we review recent experimental progress in high-fidelity preparation, control, and measurement of qudits across various platforms such as trapped ions, superconducting circuits, solid-state nuclear spins, photonic systems, and neutral atoms. We highlight early demonstrations of qudit-based quantum simulation, computation and error suppression enabled by these developments, heralding the transition of qudits from conceptual constructs to viable building blocks for quantum technologies. Finally, we outline key challenges and potential future directions for scalable qudit quantum information processing.",
-      "published": "2026-11-24T19:00:22Z",
-      "score": 2.6006433963775635,
-      "url": "https://arxiv.org/abs/2611.33299"
-    },
-    {
       "id": "2611.33195",
       "title": "Verified experience improves materials prediction with large language models",
       "authors": "Yiming Zhang, Koji Tsuda",
@@ -52,6 +32,26 @@
       "published": "2026-11-16T01:44:03Z",
       "score": 2.5640487670898438,
       "url": "https://arxiv.org/abs/2611.33195"
+    },
+    {
+      "id": "2611.33966",
+      "title": "PatternMiner: Automated Mathematical Discovery Through LLM-Guided Training and Interpretation of Small Models",
+      "authors": "Michael Ruofan Zeng, Junaid Hasan, Xuanyu Yang, Emily Xia Meng, Henry Kvinge",
+      "categories": "cs.AI math.CO",
+      "abstract": "There are several approaches to AI-driven mathematical discovery. One of these involves the use of large language models (LLMs) to resolve well-specified conjectures via text-based reasoning, while another uses narrow models and interpretability for more open-ended, human-in-the-loop exploration using object-based mathematical data. The latter is limited in its ability to move beyond simple empirical pattern detection while the former is not well-designed for direct, open-ended exploration of large mathematical datasets. In this paper we introduce PatternMiner, a system that combines these two paradigms. In PatternMiner, an LLM agent generates mathematical datasets based on an initial broad question, trains narrow machine learning models on them, uses interpretability techniques to extract patterns from these trained models, and uses these patterns to formulate conjectures. Once an initial conjecture has been formulated, PatternMiner instructs the agent to search for counterexamples using calls to mathematical software. If a set of counterexamples can be found, these are used as feedback for conjecture refinement or another round of training and interpretability. The conjecture progressively evolves through this iterative sequence with the agent allowed to try to prove it at any point. We describe the results of applying PatternMiner to five well-known positivity problems in algebraic combinatorics. PatternMiner proves several new theorems related to Schubert positivity and projection, a character-row evaluation formula, a restricted version of the Kazhdan--Lusztig combinatorial invariance conjecture, and Schur positivity for a family of immanant coefficients. We end by analyzing the most common routes to conjecture generation that are used by PatternMiner in our case studies as well as documenting the most common failure modes.",
+      "published": "2026-11-25T08:30:13Z",
+      "score": 2.5401060581207275,
+      "url": "https://arxiv.org/abs/2611.33966"
+    },
+    {
+      "id": "2611.34254",
+      "title": "Crucible: Evaluating LLM Agents in Executable Chemistry Research Environments",
+      "authors": "Yinjun Liu, Xinye Li, Ruisen Peng, Lang Gao, Zixiang Xu, Zirui Song, Xiuying Chen",
+      "categories": "cs.AI",
+      "abstract": "Large language models (LLMs) perform well on chemistry knowledge benchmarks, which mainly assess question answering and isolated tasks. Chemical research, however, requires using specialized tools and interpreting their outputs to obtain chemically valid results. To address this gap, we introduce Crucible Bench to evaluate this ability across all four stages of the design-make-test-analyze (DMTA) cycle. The benchmark contains 1,078 tasks in 12 task families curated from 18 published datasets, covering molecular design, synthesis planning, experimental execution, closed-loop optimization, simulation, and analytical characterization. Agents access 75 domain-specific tools through the Model Context Protocol in seven isolated environments. Sandboxed graders verify the resulting synthesis routes, experimental protocols, and other outputs. Laboratory tasks use robotic simulators or previously measured experimental data. We evaluate 14 LLMs as agents and find that the best achieves an overall score of 0.545, with synthesis planning and closed-loop optimization emerging as the hardest domains. Overall performance does not predict optimization performance well: the model ranked twelfth overall achieves the highest score in closed-loop optimization. Error analysis also shows that agents often submit chemically invalid results despite running their tools successfully. Stronger models benefit more from tool access, but reliable use of chemical software remains a challenge that Crucible Bench can track as models improve.",
+      "published": "2026-11-25T12:18:29Z",
+      "score": 2.3386476039886475,
+      "url": "https://arxiv.org/abs/2611.34254"
     }
   ]
 }
