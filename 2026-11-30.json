@@ -1,0 +1,57 @@
+{
+  "day": "2026-11-30",
+  "model": "cross-encoder/ms-marco-MiniLM-L6-v2, fine-tuned, 3-seed ensemble",
+  "candidates": 1156,
+  "papers": [
+    {
+      "id": "2611.35201",
+      "title": "Evaluating Prior Art Search with Large Language Models: Linguistic Complexity and Benchmark Challenges",
+      "authors": "Renukswamy Chikkamath, Linda Andersson, Markus Endres",
+      "categories": "cs.IR cs.AI cs.LG",
+      "abstract": "Recent advances in large language models (LLMs) have renewed interest in applying artificial intelligence (AI) to prior art search and other patent information retrieval tasks. While these models demonstrate impressive performance across many natural language processing (NLP) benchmarks, their effectiveness in the patent domain remains closely tied to the design and assumptions of the evaluation datasets on which they are tested. This paper argues that reported performance gains in patent retrieval often reflect benchmark construction choices rather than genuine improvements in retrieval capability or usefulness for patent professionals. We examine this issue through two case studies: the USPTO Explainable AI for Patent Professionals Kaggle challenge and the MoZIP multilingual benchmark for intellectual property. Our investigation of the USPTO challenge shows that extremely high scores can be achieved by exploiting weaknesses in query constraints, token counting, and model-dependent nearest-neighbor ground truth. A critical analysis of the MoZIP benchmark reveals similar concerns, including task formulations that diverge from real-world prior art search, reliance on model-induced relevance definitions, and the absence of strong retrieval baselines. Drawing on prior work in patent information retrieval, particularly the CLEF-IP collections, we emphasize the continued importance of benchmark design principles grounded in realistic workflows, transparent relevance judgments, and reproducible evaluation protocols. The findings highlight the risks of evaluating emerging technologies without adhering to established evaluation standards, even as the field rapidly adopts LLM-based methods.",
+      "published": "2026-11-25T20:38:14Z",
+      "score": 2.90090012550354,
+      "url": "https://arxiv.org/abs/2611.35201"
+    },
+    {
+      "id": "2611.37168",
+      "title": "What Improves, Who Drives It: A Roadmap Towards Reliable Recursive Self-Improvement",
+      "authors": "Zhaoxu Liu, Yuyuan Feng, Sihan Huang, Haocong Niu, Chaobin Yang, Yujing Zhang, Chang Yang, Wei Chen, Jiwei Zheng, Jiao Li, Zhihong Zhang, Xiao Huang, Xin Wang, Qinggang Zhang, Yi Chang",
+      "categories": "cs.AI",
+      "abstract": "Recent advances in Large Language Models (LLMs) have enabled AI systems to evolve beyond conventional question answering toward agents capable of performing complex, long-horizon tasks. Along with this development, agent improvement has expanded from temporal output refinement to persistent updates of models, harnesses, and further to the continuous adaptation of environments and learning conditions. Meanwhile, feedback acquisition, utilization, and evolution have become increasingly automated, enabling agents to guide subsequent improvements. However, sustained improvements in agent capabilities do not necessarily translate into enhanced abilities to generate further improvements. Recursive Self-Improvement extends the improvement to the mechanism responsible for producing subsequent improvements. Nevertheless, achieving reliable RSI remains challenging, particularly in identifying appropriate components for evolution and obtaining valid feedback signals to guide evolutionary updates. Inappropriate evolution targets and feedback sources may lead to ineffective modifications, capability degradation, and error accumulation. To systematically analyze these two challenges for reliable RSI, this survey introduces a two-axis taxonomy comprising \\textbf{What Improves} and \\textbf{Who Drives Improve}, characterizing agent evolution from the complementary perspectives of evolution targets and driving mechanisms. Building on this taxonomy, we organize existing studies into seven interrelated milestones, covering output refinement, foundation model training, agent harness evolution, environment synthesis, feedback automation, agent-environment co-evolution, and recursive self-improvement. Furthermore, we systematically review representative benchmarks, practical applications, and promising research opportunities toward reliable RSI.",
+      "published": "2026-11-27T10:04:57Z",
+      "score": 2.3132240772247314,
+      "url": "https://arxiv.org/abs/2611.37168"
+    },
+    {
+      "id": "2611.36888",
+      "title": "DSArena: Evaluating LLMs as Data Science Agents through Human Preferences",
+      "authors": "Maojun Sun, Jian Huang, Ruijian Han, Yancheng Yuan",
+      "categories": "cs.AI cs.CL",
+      "abstract": "Large language model (LLM)-based data science agents show strong potential for automating end-to-end analytical workflows, yet evaluating their performance remains challenging because real-world problems are open-ended and rarely have a single correct solution. Existing benchmarks rely largely on rule-based checks or LLM judges, capturing only a partial view of what users value. We introduce DSArena, an online platform for evaluating LLMs as data science agents through human preferences. Users submit their own tasks and datasets and compare two complete analyses in randomized A/B positions, with model identities hidden until voting. Applying Bradley--Terry estimation to 2,038 votes from 779 users across 12 LLMs, we find that Claude Opus 5 leads the leaderboard, followed by GPT-5.6 Sol and DeepSeek V4.1 Flash. Analyzing both subjective voting reasons and objective execution and report features shows that users most often cite completeness, while longer runtimes and more figures and tables consistently increase the odds of preference. Comparing human votes with three LLM judges on 500 sampled pairs reveals clear differences: humans select reports with more figures and pages 13.0% and 11.3% more often than the judge mean, respectively, whereas LLM judges more often favor more tool calls and generated files and emphasize validation, numerical consistency, and statistical support. These findings clarify human-AI evaluation gaps and provide preference data for reward modeling and agent training.",
+      "published": "2026-11-27T04:39:53Z",
+      "score": 2.301995277404785,
+      "url": "https://arxiv.org/abs/2611.36888"
+    },
+    {
+      "id": "2611.37328",
+      "title": "Schema-Guided LLM Verification and Conflict Resolution between LLM-Based and Data-Driven Causal Discovery",
+      "authors": "Amana Batool, Zhangchi Qiu, Christopher P. Carty, Michael Schwartz, Alan Wee-Chung Liew",
+      "categories": "cs.CL",
+      "abstract": "Learning causal structure from observational data requires more than statistical association. Data-driven causal discovery methods can recover unsupported edges when their assumptions are violated, or samples are limited. Large language models (LLMs) can interpret variable semantics but may produce judgments unsupported by the data. We introduce LLM-based conflict resolution (LLM-CR), a hybrid causal discovery framework that reconciles these complementary sources of evidence. LLM-CR separately constructs a schema-guided, verified LLM graph and a data-driven causal graph, retains agreed edges, and evaluates disputed directions using an uncertainty-aware conflict-resolution score that combines statistical fit, nonlinear dependence evidence, and an LLM prior calibrated by semantic entropy. It further revisits plausible missing edges while preserving acyclicity. We evaluate LLM-CR on five primary causal-structure benchmarks, one auxiliary benchmark treated as potentially contaminated (Sachs), and one clinical prediction dataset derived from MIMIC-IV. Extensive experiments show that LLM-CR generally improves causal structure recovery over data-driven, LLM-only, and hybrid baselines, while producing useful causal graphs for downstream clinical prediction.",
+      "published": "2026-11-27T12:05:18Z",
+      "score": 2.270850896835327,
+      "url": "https://arxiv.org/abs/2611.37328"
+    },
+    {
+      "id": "2611.37612",
+      "title": "Critical Model Lifecycle Dependency for Scientific Progress",
+      "authors": "Wenchao Dong, Marcelo Sartori Locatelli, Virgilio Almeida, Meeyoung Cha",
+      "categories": "cs.CY cs.CL",
+      "abstract": "Large language models (LLMs) have become central instruments throughout the NLP research cycle, yet the most capable are built by a few companies and can be modified or withdrawn at any time. In this paper, we audit this dependence empirically across 74,029 published ACL Anthology papers (2018--2026), extracting every model each paper uses, together with the authors' affiliations and countries. Our results show that, since ChatGPT's release, nearly half of all papers run a closed model from OpenAI, Google, or Anthropic, with OpenAI models appearing in 95% of them. These instruments are already disappearing. Among closed model papers, 71.6% use at least one model version that has since been deprecated, and a third use one that has already been shut down, so their experiments can no longer be re-executed through any official interface. With no standard protocol for reporting model usage, only 14% of closed model mentions include an exact snapshot version, making the decay even harder to audit. Model usage also diffuses unevenly, stratified by institution, venue, geography, and wealth. We argue that reproducibility must become a reported property of every paper. To this end, we propose a model-usage checklist covering each model's exact version, access platform, lifecycle status, replicability-after-retirement plan, and cost, serving as a codebook for authors and reviewers of LLM-mediated science.",
+      "published": "2026-11-27T15:33:05Z",
+      "score": 2.1672203540802,
+      "url": "https://arxiv.org/abs/2611.37612"
+    }
+  ]
+}
