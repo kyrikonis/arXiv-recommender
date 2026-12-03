@@ -1,0 +1,57 @@
+{
+  "day": "2026-12-03",
+  "model": "cross-encoder/ms-marco-MiniLM-L6-v2, fine-tuned, 3-seed ensemble",
+  "candidates": 729,
+  "papers": [
+    {
+      "id": "2612.04311",
+      "title": "Grab, Drop, Glue: Formalizing Deep Learning's Data Flows",
+      "authors": "Vincent Abbott, Gioele Zardini",
+      "categories": "cs.LG math.CT",
+      "abstract": "Deep learning models implement a mathematical function. Simple enough -- but these functions behave in a manner not found in other fields of mathematics, complicating a mathematical analysis. Functions are broadcast over additional axes, load parameters, save values for backpropagation, and in some cases have random aspects and are hence better described as Markov processes. Components are modules, and their composition captures all these dynamics at once. Indeed, models exhibit additional atypical data transfer dynamics, reusing values and even employing LIFO tapes as in UNets. This packaged, heterogeneous, modular form of deep learning components is critical for developing a perspective which captures and optimizes processes such as backpropagation. In this work, we introduce the heterogeneous taped category to capture these dynamics formally, bringing us closer to developing a mathematically tractable form of deep learning models.",
+      "published": "2026-12-02T18:41:42Z",
+      "score": 3.260014533996582,
+      "url": "https://arxiv.org/abs/2612.04311"
+    },
+    {
+      "id": "2612.02965",
+      "title": "Neuro-Symbolic Verification and Refinement for LLM-Based Optimisation Modelling",
+      "authors": "Pivithuru Thejan Amarasinghe, Su Nguyen, Yuan Sun, Damminda Alahakoon",
+      "categories": "cs.AI",
+      "abstract": "Optimisation supports decision-making across diverse domains, yet translating real-world problems into mathematical models remains expertise-intensive. Large language models (LLMs) offer opportunities to automate this process, but verifying model correctness remains challenging. Manually verifying an entire mathematical model requires significant optimisation expertise, while automated verification often relies on ground-truth models or optimal objective values, which are typically unavailable for real-world problems. Here we propose a neuro-symbolic framework for verifying and refining LLM-generated mathematical models. Problem-specific requirements are extracted as simple textual rules that a human can easily verify, and then transformed into symbolic rules. Each symbolic rule is then checked against the mathematical model using a satisfiability solver. When a rule is violated, the solver identifies the semantic inconsistency and returns a counterexample, which guides the LLM in refining the model iteratively. Experiments on two benchmark datasets show that the framework identifies semantic modelling errors and increases the accuracy of generated models from 82.3% to 96.8% and from 30.9% to 49.1%. Furthermore, the framework also outperforms four existing feedback-based refinement methods on both datasets.",
+      "published": "2026-12-02T01:25:26Z",
+      "score": 2.505988359451294,
+      "url": "https://arxiv.org/abs/2612.02965"
+    },
+    {
+      "id": "2612.03203",
+      "title": "On Tool Use and Selection Under Ambiguity",
+      "authors": "Charles Lovering, Adam Wiemerslage, Etha Tianze Hua, Michael Krumdick, Seth Ebner, Chris Tanner",
+      "categories": "cs.AI cs.SE",
+      "abstract": "Large Language Models (LLMs) saturate tool-use benchmarks, and everyday use is now commonplace. However, some practical frustrations remain: For tools with sparse documentation or undocumented tacit knowledge, performance lags. We hypothesize that models fully leverage the provided tool documentation, and that gaps in performance, even in difficult environments, correspond exactly to the missing information. Using simple data-retrieval settings, we introduce tool calling tasks where critical information is removed from the tool documentation, allowing us to form expected ceilings of model performance and to quantify when automatic documentation exploration methods successfully recover this information. Supporting our hypothesis, (1) frontier LLMs perform near this ceiling at different levels of ambiguity. Against it, (2) more complex functions impair performance even when documented, and models sometimes ignore documented parameter constraints. The exploration result is mixed: (3) frontier models can recover missing documentation, but only with high reasoning effort.",
+      "published": "2026-12-02T05:37:55Z",
+      "score": 2.491481065750122,
+      "url": "https://arxiv.org/abs/2612.03203"
+    },
+    {
+      "id": "2612.03867",
+      "title": "EGAL: Evidence-Grounded Multi-Agent Adversarial Learning at Inference Time for Research Ideation",
+      "authors": "Riasad Alvi, Md. Ahashan Habib, Md. Faiyaz Abdullah Sayeedi",
+      "categories": "cs.CL",
+      "abstract": "Large language models have shown promise in automating research ideation, yet their quality is fundamentally constrained by the frozen parametric knowledge encoded during pre-training. We introduce EGAL (Evidence-Grounded Adversarial Learning), an inference-time multi-agent framework that addresses this limitation by grounding every adversarial optimisation step in dynamically retrieved external evidence. An Optimizer agent converts identified weaknesses into targeted literature queries within the same inference call, injecting retrieved contrasting papers into each subsequent revision step. A Dual-Criterion Discriminator enforces convergence only when the revised idea both improves over the previous iteration and demonstrably addresses the retrieved evidence, preventing surface-quality plateaus from masking unresolved evidence gaps. Across 1,000 papers spanning five scientific domains and nine open-weight language models (7B-685B parameters), EGAL improves feasibility by 22-31% over a parametric adversarial baseline. Over the same baseline, the Evidence Engagement Rate rises from 21% to 68% and the share of ideas free of direct contradiction by the retrieved evidence from 71% to 91%, indicating that the refined ideas explicitly engage the retrieved literature rather than only improving surface fluency.",
+      "published": "2026-12-02T13:59:22Z",
+      "score": 2.2623519897460938,
+      "url": "https://arxiv.org/abs/2612.03867"
+    },
+    {
+      "id": "2612.02761",
+      "title": "CUMath: A Benchmark for Evaluating LLM Step-by-Step Reasoning in Undergraduate Mathematics",
+      "authors": "Quyen Tran, Hieu Tran, Sutthirut Charoenphon, Brian T. Howard",
+      "categories": "cs.HC cs.AI",
+      "abstract": "Mathematical reasoning has been playing a crucial role in assessing the capabilities of Large Language Models (LLMs). Recent findings show that LLMs perform well in deriving the correct answers from inaccurate reasoning steps. This suggests that solution annotations in existing datasets are limited, while hinting at the overly simple or excessively difficult nature of these benchmarks. To address this, we introduce CUMath, a benchmark of 2,100 real problems from undergraduate courses with step-by-step solutions to enable evaluation of both final answers and intermediate reasoning. Moreover, current evaluations treat accuracy and reasoning separately, overlooking their joint role in problem-solving. We therefore evaluate 15 LLMs across various prompting strategies under a step-aware evaluation framework. Our results show that even advanced models often misuse symbolic methods and rely on shortcuts, leading to polished but flawed solutions. These findings highlight persistent inconsistencies in mathematical reasoning and underscore the need for improved benchmarks, evaluation frameworks, and models with stronger reasoning consistency.",
+      "published": "2026-12-01T20:58:00Z",
+      "score": 2.1459882259368896,
+      "url": "https://arxiv.org/abs/2612.02761"
+    }
+  ]
+}
