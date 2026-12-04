@@ -1,0 +1,57 @@
+{
+  "day": "2026-12-04",
+  "model": "cross-encoder/ms-marco-MiniLM-L6-v2, fine-tuned, 3-seed ensemble",
+  "candidates": 768,
+  "papers": [
+    {
+      "id": "2612.06215",
+      "title": "On the use and limitations of large language models in historical scholarship",
+      "authors": "Holle Meding, Aurel Daugs",
+      "categories": "cs.CL cs.AI",
+      "abstract": "The integration of LLMs into historical research raises methodological and epistemological challenges. This analysis addresses five key issues: (1) hallucinations, (2) chrono-insensitivity, (3) informational presentism and Anglocentrism, (4) human alignment and content moderation, and (5) opacity. Against this backdrop, we demonstrate the potential of LLMs for Named Entity Recognition (NER) through a case study of GDR memory discourse and advocate a critical, use-specific engagement with LLMs.",
+      "published": "2026-12-03T18:24:04Z",
+      "score": 3.867957830429077,
+      "url": "https://arxiv.org/abs/2612.06215"
+    },
+    {
+      "id": "2612.05848",
+      "title": "Large Language Models for Computational Social Science",
+      "authors": "Fengli Xu, Chenyang Shao, Lin Chen, Qingbin Zeng, Zhilong Chen, Nicholas Sukiennik, Jingyi Wang, Chen Gao, Huandong Wang, Jianxun Lian, Qingguo Meng, Xing Xie, Yong Li, James Evans",
+      "categories": "cs.CY cs.AI cs.CL",
+      "abstract": "Large language models (LLMs) are transforming computational social science. This review examines how LLMs now serve four distinct research roles: subjects that simulate human behaviour, assistants that automate analysis, collaborators that generate hypotheses, and evaluators that audit and improve research quality. We analyze recent advances across sociology, political science, psychology, anthropology, economics, and related fields, revealing how LLMs accelerate discovery while creating new methodological paradigms. This transformation arrives as society itself becomes saturated with AI agents--making LLMs both our research tools and authentic research subjects. Yet fundamental challenges persist. LLMs struggle with causal inference, raise urgent ethical concerns about privacy and misinformation, and their ability to reproduce social complexity remains uneven and unproven. We identify critical research directions for harnessing LLMs' potential while addressing their limitations. As AI reshapes human society, understanding this transformation requires the very tools driving it--a recursive challenge that will define the future of social science.",
+      "published": "2026-12-03T14:52:54Z",
+      "score": 3.7210347652435303,
+      "url": "https://arxiv.org/abs/2612.05848"
+    },
+    {
+      "id": "2612.05492",
+      "title": "Learning to Understand In-Group Language through Simulation",
+      "authors": "Ne Luo, Lea Frermann, Feng Liu, Christine de Kock",
+      "categories": "cs.CL",
+      "abstract": "Community-specific (or in-group) language remains challenging for large language models (LLMs) to understand, as annotated data is scarce and such expressions are underrepresented in both models' training data and the broader population of language. This narrows the utility of LLMs, particularly in the fragmented and dynamic world of online communication. In this work, we explore whether training on simulated lexical innovations can improve LLMs' understanding of in-group language. We investigate two simulation methods, namely, instruction-based simulation and language game-based simulation, to synthesise community-specific lexical innovations with LLMs, and use the simulated data for fine-tuning. Using data from a real-world in-group language glossary, we evaluate the models in two meaning inference tasks: explanation generation and word sense disambiguation. Experimental results suggest that fine-tuning LLMs on simulated data improves model performance in these tasks. Our findings indicate that simulation-based learning serves as a promising approach in a domain where data is scarce and expensive.",
+      "published": "2026-12-03T11:16:26Z",
+      "score": 2.8629486560821533,
+      "url": "https://arxiv.org/abs/2612.05492"
+    },
+    {
+      "id": "2612.04815",
+      "title": "Probing the Quantum Nature of Inflation with a Superconducting-Circuit Analogue",
+      "authors": "Haruna Katayama, Tomohiro Fujita",
+      "categories": "gr-qc cond-mat.supr-con quant-ph",
+      "abstract": "In standard cosmology, the large-scale structure of the Universe originates from quantum fluctuations during inflation, yet this quantum origin remains unverified by observations. Here, we propose a superconducting-circuit analogue of inflation that brings its quantum dynamics into a controllable laboratory setting. By modulating the magnetic flux applied to a ring-shaped dc-SQUID array, we show how the Mukhanov-Sasaki dynamics of (3+1)-dimensional inflation can be reproduced in a one-dimensional circuit, including the amplification and squeezing of vacuum fluctuations. As a concrete first target, we derive a quantum consistency relation connecting the cosmologically observable power spectrum to the underlying quantum entanglement. We then show that two-port microwave quadrature measurements can access both quantities, enabling a laboratory test of this prediction. Our proposal opens a new avenue for exploring the quantum properties of inflation that are difficult to access directly through observations of the Universe.",
+      "published": "2026-12-03T01:51:56Z",
+      "score": 2.5535364151000977,
+      "url": "https://arxiv.org/abs/2612.04815"
+    },
+    {
+      "id": "2612.04878",
+      "title": "A Knowledge-Base-Grounded Framework for Task-Agnostic Semantic Communication via In-Context LLM Decoding",
+      "authors": "Shumin Yao, Aini Li, Jiaqiong Zhou, Hao Chen, Yaping Sun, Nan Ma, Xiaodong Xu",
+      "categories": "cs.CL cs.IT",
+      "abstract": "Existing semantic communication systems are powerful but limited by their task-specific design, requiring costly retraining for new applications and lacking the ability to interpret high-level instructions. The advent of large language models (LLMs) offers a path toward task-agnostic communication, yet these models cannot natively comprehend non-textual source messages or physical channel conditions. Existing approaches bridge this gap with costly task-specific fine-tuning or auxiliary modules, which compromises the goal of a universal system. This paper introduces the first framework that enables a frozen, off-the-shelf LLM to act as the core reasoning engine for semantic communication, eliminating the need for any model retraining. Our key innovation is a knowledge-base-grounded tokenization process that translates raw perceptual messages and channel state information directly into the LLM's native vocabulary. This translation allows the LLM to reason about the source content, transmission conditions, and on-the-fly task requirements within a single, unified prompt. This grounds the model's abstract textual knowledge in the physical world. Extensive experiments show that the proposed approach generalizes across downstream tasks, remains interpretable, and is robust to channel conditions.",
+      "published": "2026-12-03T03:03:15Z",
+      "score": 2.1852786540985107,
+      "url": "https://arxiv.org/abs/2612.04878"
+    }
+  ]
+}
