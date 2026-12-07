@@ -1,0 +1,57 @@
+{
+  "day": "2026-12-07",
+  "model": "cross-encoder/ms-marco-MiniLM-L6-v2, fine-tuned, 3-seed ensemble",
+  "candidates": 630,
+  "papers": [
+    {
+      "id": "2612.07400",
+      "title": "Evolutionary In-Context Learning for Classification with Large Language Models",
+      "authors": "María Peñasco, Fernando Jiménez",
+      "categories": "cs.CL cs.NE",
+      "abstract": "Large language models (LLMs) offer an alternative approach to supervised classification through in-context learning, without requiring parameter fine-tuning. However, their predictive performance depends heavily on how the classification task is formulated and which labeled examples are provided as demonstrations. In this paper, we propose an evolutionary in-context learning framework that jointly optimizes natural language classification instructions and the selection of few-shot demonstrations. The proposed approach employs a hybrid evolutionary representation combining textual instructions and a binary vector encoding the selected demonstrations. LLM-driven semantic variation operators evolve the classification instructions, while conventional binary variation operators evolve the subset of labeled examples. To mitigate the computational cost of repeated LLM inference during the evolutionary search, fitness caching and batch classification are incorporated. Two recovery strategies are also introduced to handle invalid LLM responses. The proposed framework is evaluated on tabular classification problems using nested cross-validation and compared with seven conventional machine learning classifiers. The experimental results reveal both the potential and the current limitations of the approach, achieving competitive predictive performance in some experimental settings while remaining inferior to conventional classifiers in others. Beyond these empirical findings, this work represents a first step towards the development of evolutionary in-context learning methodologies, in which adaptation to a specific prediction task is achieved by optimizing the contextual information supplied to an LLM rather than modifying its internal parameters.",
+      "published": "2026-12-04T12:45:46Z",
+      "score": 3.815814971923828,
+      "url": "https://arxiv.org/abs/2612.07400"
+    },
+    {
+      "id": "2612.07096",
+      "title": "Machine learning aided material design, A deterministic and bayesian algorithm fusion",
+      "authors": "Ioannis Kouroudis",
+      "categories": "cs.LG",
+      "abstract": "This thesis is a publication-based dissertation. It represents a concise summary of the cumulative scientific outcome from articles which have already been published in international peer-reviewed journals. The introduction outlines the motivation and broader context of the work regarding previous scientific contributions on the ways machine learning can aid the discovery and under- standing of novel materials, as well as their adoption in large scale operational conditions. The emphasis is given on uncertainty aware machine learning to operate as a surrogate, and robust optimization approaches to expedite the achievement of the desired goal. The methods section provides a summary of the developed concepts, methodologies and models for the surrogation of synthesis, molecular and real world properties. The article summaries and the correspond- ing cross-article discussion demonstrate the contribution of the cumulative scientific results to progress in the associated research field. Concluding, the perspectives section discusses how the presented methods and models could be extended",
+      "published": "2026-12-04T08:54:00Z",
+      "score": 3.4905178546905518,
+      "url": "https://arxiv.org/abs/2612.07096"
+    },
+    {
+      "id": "2612.07874",
+      "title": "General-purpose language models predict variant effects across molecular systems",
+      "authors": "Yanjie Huang, Mengyan Chen, Yunpeng Xia, Antonia Panescu, Yueyang Tang, Junxi Wang, Yi Zhu, Xi Chen, Xuefeng Liu, Li Erran Li, Shuangjia Zheng, Rex Ying",
+      "categories": "cs.AI q-bio.QM",
+      "abstract": "General-purpose language models are emerging as promising tools for predicting mutational effects. Here, we benchmarked their performance across diverse molecular systems under zero-shot and few-shot settings, as well as multi-round feedback-guided candidate selection. These models matched or outperformed specialized biological models, and further analyses indicate that general biological knowledge and reasoning underpin this performance.",
+      "published": "2026-12-04T17:48:34Z",
+      "score": 3.0794365406036377,
+      "url": "https://arxiv.org/abs/2612.07874"
+    },
+    {
+      "id": "2612.07372",
+      "title": "Beyond Brute-Force AutoML: An AI-Driven Autonomous Method for Time-Series Model Discovery",
+      "authors": "Kumar Saurabh, Debapriya Das, Rahul Kumar Singh, Shanti Swarup Nayak, Kumarjit Pathak",
+      "categories": "cs.AI cs.LG",
+      "abstract": "Large language models can support machine-learning research by proposing code changes, running experiments, interpreting results, and selecting subsequent experiments. Recent systems such as autoresearch, FunSearch, and AlphaEvolve illustrate the potential of this iterative approach. Forecasting presents a distinct challenge: its evaluation depends on empirical error over a held-out future window, rather than an exact verifier, and can therefore be affected by leakage or overfitting. We study whether an LLM-driven propose execute and evaluate loop can be adapted to this setting. The agent modifies a single dataset-agnostic predict function and retains a change only when it improves a frozen, held-out evaluation harness. On the M5 competition benchmark, the resulting sequence of experiments reduces the seasonal-naive WRMSSE from 0.807 to 0.542 under the official 12-level dollar-weighted metric. During the run, the agent selects a global gradient-boosted model, short autoregressive lags, Tweedie loss, and zero-masking for inactive items. Its largest individual improvement comes from reconstructing the deterministic SNAP calendar signal from information available at the forecast origin, without reading the prohibited calendar table. The experiment journal also records ideas that were tested and rejected, including item-level categorical features, yearly-seasonality lags, and Poisson loss. We describe the system, its experimental trajectory, and the limits of interpreting improvements against a single empirical holdout. The results suggest that autonomous, measurement-gated iteration can be useful for forecasting model discovery, while also highlighting the need for stronger validation across windows and datasets. We release the system as an open-source package",
+      "published": "2026-12-04T12:14:07Z",
+      "score": 2.269284248352051,
+      "url": "https://arxiv.org/abs/2612.07372"
+    },
+    {
+      "id": "2612.07324",
+      "title": "From RAGs to rich responses. Enhancing LLM reliability through retrieval-augmented generation",
+      "authors": "Holle Meding, Aurel Daugs",
+      "categories": "cs.CL cs.AI",
+      "abstract": "How can Large Language Models (LLMs) be made reliable for historical research? This article tests a retrieval-augmented generation (RAG) pipeline combining models with vector-based retrieval from a corpus of the German newspaper DER SPIEGEL. Results show that while RAG reduces hallucinations, results vary in quality. We argue that its value depends on domain expertise, parameter optimisation, and transparent documentation, supporting but not replacing historical interpretation.",
+      "published": "2026-12-04T11:31:56Z",
+      "score": 2.2614266872406006,
+      "url": "https://arxiv.org/abs/2612.07324"
+    }
+  ]
+}
