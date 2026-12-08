@@ -1,57 +1,57 @@
 {
-  "day": "2026-12-07",
+  "day": "2026-12-08",
   "model": "cross-encoder/ms-marco-MiniLM-L6-v2, fine-tuned, 3-seed ensemble",
-  "candidates": 630,
+  "candidates": 1402,
   "papers": [
     {
-      "id": "2612.07400",
-      "title": "Evolutionary In-Context Learning for Classification with Large Language Models",
-      "authors": "María Peñasco, Fernando Jiménez",
-      "categories": "cs.CL cs.NE",
-      "abstract": "Large language models (LLMs) offer an alternative approach to supervised classification through in-context learning, without requiring parameter fine-tuning. However, their predictive performance depends heavily on how the classification task is formulated and which labeled examples are provided as demonstrations. In this paper, we propose an evolutionary in-context learning framework that jointly optimizes natural language classification instructions and the selection of few-shot demonstrations. The proposed approach employs a hybrid evolutionary representation combining textual instructions and a binary vector encoding the selected demonstrations. LLM-driven semantic variation operators evolve the classification instructions, while conventional binary variation operators evolve the subset of labeled examples. To mitigate the computational cost of repeated LLM inference during the evolutionary search, fitness caching and batch classification are incorporated. Two recovery strategies are also introduced to handle invalid LLM responses. The proposed framework is evaluated on tabular classification problems using nested cross-validation and compared with seven conventional machine learning classifiers. The experimental results reveal both the potential and the current limitations of the approach, achieving competitive predictive performance in some experimental settings while remaining inferior to conventional classifiers in others. Beyond these empirical findings, this work represents a first step towards the development of evolutionary in-context learning methodologies, in which adaptation to a specific prediction task is achieved by optimizing the contextual information supplied to an LLM rather than modifying its internal parameters.",
-      "published": "2026-12-04T12:45:46Z",
-      "score": 3.815814971923828,
-      "url": "https://arxiv.org/abs/2612.07400"
+      "id": "2612.10900",
+      "title": "From quantum to classical evolution of the early universe",
+      "authors": "V. E. Kuzmichev, V. V. Kuzmichev",
+      "categories": "gr-qc quant-ph",
+      "abstract": "Condition under which a quantum cosmological system can be described in terms of general relativity is studied. Taking the Friedmann-Robertson-Walker universe as an example, it is shown that the equations of quantum geometrodynamics for the minisuperspace model can be exactly reduced to a modified Hamilton-Jacobi equation with a quantum potential for the momentum field expressed as a function of the scale factor. When the quantum potential vanishes, the modified equation reduces to the classical Hamilton-Jacobi equation, which leads to the Einstein-Friedmann equations. From the condition of vanishing quantum potential, a non-linear differential equation for the momentum field follows. Particular and general solutions to this equation are found. Explicit expressions are derived for the energy densities that generate the corresponding momentum fields. It is shown that, for a bounded domain of the scale factor, the energy density can be expressed as the sum of relativistic (radiation) and non-relativistic matter (dust), with an additional contribution from various types of exotic matter (string-like matter, domain-wall-like matter, cosmological constant, phantom-energy components).",
+      "published": "2026-12-07T11:59:52Z",
+      "score": 2.7598822116851807,
+      "url": "https://arxiv.org/abs/2612.10900"
     },
     {
-      "id": "2612.07096",
-      "title": "Machine learning aided material design, A deterministic and bayesian algorithm fusion",
-      "authors": "Ioannis Kouroudis",
-      "categories": "cs.LG",
-      "abstract": "This thesis is a publication-based dissertation. It represents a concise summary of the cumulative scientific outcome from articles which have already been published in international peer-reviewed journals. The introduction outlines the motivation and broader context of the work regarding previous scientific contributions on the ways machine learning can aid the discovery and under- standing of novel materials, as well as their adoption in large scale operational conditions. The emphasis is given on uncertainty aware machine learning to operate as a surrogate, and robust optimization approaches to expedite the achievement of the desired goal. The methods section provides a summary of the developed concepts, methodologies and models for the surrogation of synthesis, molecular and real world properties. The article summaries and the correspond- ing cross-article discussion demonstrate the contribution of the cumulative scientific results to progress in the associated research field. Concluding, the perspectives section discusses how the presented methods and models could be extended",
-      "published": "2026-12-04T08:54:00Z",
-      "score": 3.4905178546905518,
-      "url": "https://arxiv.org/abs/2612.07096"
+      "id": "2612.09756",
+      "title": "Scenarios as Modelling Unit for Grammar-Constrained Model Generation with Large Language Models",
+      "authors": "Milliam Maxime Zekeng Ndadji, Franck Bruno Tonle Noumbo",
+      "categories": "cs.SE cs.AI cs.CL",
+      "abstract": "Large language models (LLMs) are increasingly used to turn textual descriptions into models (process models, domain models, state machines), but the models they write are often malformed or unfaithful to their description, and the existing remedies (constrained decoding, validation and repair) still leave the expert with an abstract model to review. We propose SGMS (Scenario-Grounded Model Synthesis), a method in which the LLM never writes the abstract model: it writes concrete scenarios under a grammar specialised to the vocabulary of the system, a deterministic synthesiser abstracts them into the model, and diagnostics illustrated by concrete witnesses drive the repair of the scenarios. We state what a modelling language must provide to accommodate the method and the properties expected from its synthesiser, and instantiate it on LSAWfP process models, UML class diagrams and finite state machines. On four benchmarks (97 descriptions, 9,470 runs with two OpenAI models), SGMS always yields a model of the language and clearly outperforms unconstrained generation, but only matches generation under grammar and generation with validation and repair. Its benefit lies in validation: on administrative processes, a simulated expert reviewing three scenarios detects 88% of wrong models without false alarm, whereas reviewing the model raises false alarms on 64% of correct ones. The implementation, the raw outputs of all calls and the analysis scripts are publicly available.",
+      "published": "2026-12-06T14:15:58Z",
+      "score": 2.6260275840759277,
+      "url": "https://arxiv.org/abs/2612.09756"
     },
     {
-      "id": "2612.07874",
-      "title": "General-purpose language models predict variant effects across molecular systems",
-      "authors": "Yanjie Huang, Mengyan Chen, Yunpeng Xia, Antonia Panescu, Yueyang Tang, Junxi Wang, Yi Zhu, Xi Chen, Xuefeng Liu, Li Erran Li, Shuangjia Zheng, Rex Ying",
-      "categories": "cs.AI q-bio.QM",
-      "abstract": "General-purpose language models are emerging as promising tools for predicting mutational effects. Here, we benchmarked their performance across diverse molecular systems under zero-shot and few-shot settings, as well as multi-round feedback-guided candidate selection. These models matched or outperformed specialized biological models, and further analyses indicate that general biological knowledge and reasoning underpin this performance.",
-      "published": "2026-12-04T17:48:34Z",
-      "score": 3.0794365406036377,
-      "url": "https://arxiv.org/abs/2612.07874"
-    },
-    {
-      "id": "2612.07372",
-      "title": "Beyond Brute-Force AutoML: An AI-Driven Autonomous Method for Time-Series Model Discovery",
-      "authors": "Kumar Saurabh, Debapriya Das, Rahul Kumar Singh, Shanti Swarup Nayak, Kumarjit Pathak",
+      "id": "2612.11280",
+      "title": "Programmatic Discovery of Physical Dynamics",
+      "authors": "Dennis G. Wilson, Robert Tjarko Lange, Aravinth Kulanthaivelu, Stefania Druga",
       "categories": "cs.AI cs.LG",
-      "abstract": "Large language models can support machine-learning research by proposing code changes, running experiments, interpreting results, and selecting subsequent experiments. Recent systems such as autoresearch, FunSearch, and AlphaEvolve illustrate the potential of this iterative approach. Forecasting presents a distinct challenge: its evaluation depends on empirical error over a held-out future window, rather than an exact verifier, and can therefore be affected by leakage or overfitting. We study whether an LLM-driven propose execute and evaluate loop can be adapted to this setting. The agent modifies a single dataset-agnostic predict function and retains a change only when it improves a frozen, held-out evaluation harness. On the M5 competition benchmark, the resulting sequence of experiments reduces the seasonal-naive WRMSSE from 0.807 to 0.542 under the official 12-level dollar-weighted metric. During the run, the agent selects a global gradient-boosted model, short autoregressive lags, Tweedie loss, and zero-masking for inactive items. Its largest individual improvement comes from reconstructing the deterministic SNAP calendar signal from information available at the forecast origin, without reading the prohibited calendar table. The experiment journal also records ideas that were tested and rejected, including item-level categorical features, yearly-seasonality lags, and Poisson loss. We describe the system, its experimental trajectory, and the limits of interpreting improvements against a single empirical holdout. The results suggest that autonomous, measurement-gated iteration can be useful for forecasting model discovery, while also highlighting the need for stronger validation across windows and datasets. We release the system as an open-source package",
-      "published": "2026-12-04T12:14:07Z",
-      "score": 2.269284248352051,
-      "url": "https://arxiv.org/abs/2612.07372"
+      "abstract": "Science often advances when theory and measurement disagree. That theory, as a mathematical model or a computer simulation, has historically been written by hand. Machine learning can now fit data automatically, but the result is often a black box that predicts without providing a clear, physical explanation. Here we show that simulation programs can instead be learned from data. We introduce programmatic regression, the search for complete programs that reproduce data, and AutoSim, a system in which coding agents write, execute, and iteratively revise such programs against measurements. Among the compared learned methods, AutoSim achieves the lowest median terminal prediction error on 9 of 20 physical datasets. A manual audit of three generated solvers identified the physical terms and numerical schemes they implement, showing that programs produced by AutoSim can be executed, read, and edited like hand-written simulation software. In formative interviews, 13 scientists emphasized that trusting such models requires checking physical plausibility alongside accuracy, tracking changes across versions, and testing on independent data. Together, these results show that programmatic regression opens a direct path from scientific data to automated, testable physical understanding.",
+      "published": "2026-12-07T15:17:47Z",
+      "score": 2.4644482135772705,
+      "url": "https://arxiv.org/abs/2612.11280"
     },
     {
-      "id": "2612.07324",
-      "title": "From RAGs to rich responses. Enhancing LLM reliability through retrieval-augmented generation",
-      "authors": "Holle Meding, Aurel Daugs",
-      "categories": "cs.CL cs.AI",
-      "abstract": "How can Large Language Models (LLMs) be made reliable for historical research? This article tests a retrieval-augmented generation (RAG) pipeline combining models with vector-based retrieval from a corpus of the German newspaper DER SPIEGEL. Results show that while RAG reduces hallucinations, results vary in quality. We argue that its value depends on domain expertise, parameter optimisation, and transparent documentation, supporting but not replacing historical interpretation.",
-      "published": "2026-12-04T11:31:56Z",
-      "score": 2.2614266872406006,
-      "url": "https://arxiv.org/abs/2612.07324"
+      "id": "2612.08419",
+      "title": "Autoformalization as Knowledge Engineering: Towards Agents That Formalize Their World Models",
+      "authors": "Kostas Stathis",
+      "categories": "cs.AI",
+      "abstract": "Formalizing knowledge expressed in natural language is a key challenge of knowledge representation, and its bottleneck helped define knowledge engineering. Large language models reopen it as autoformalization: translating informal language into formal representations that machines can reason with. Mathematics came first, thanks to its checkers and libraries, but most domains lack both. We argue that autoformalization should be viewed not merely as a task of semantic parsing but as one of knowledge engineering, in which formal theories are constructed by making explicit the assumptions left implicit in the source text. Case studies in which LLM agents formalize strategic interactions, verify reasoning, and call symbolic solvers as tools show that syntax is increasingly reliable in constrained settings, while faithfulness---whether a formalization captures the intended meaning---remains the main open problem. We conclude with two proposals: NOVA, an agent that revises its formal world model when observations surprise it, and COMMONS, a methodology in which humans and agents jointly build and govern the formal theory libraries such agents depend on.",
+      "published": "2026-12-04T23:23:46Z",
+      "score": 2.4108781814575195,
+      "url": "https://arxiv.org/abs/2612.08419"
+    },
+    {
+      "id": "2612.09154",
+      "title": "Evolutionary Search Beyond the Training Distribution: The Role of Genotype Spaces on Discovering Optimal Processing Histories",
+      "authors": "Sergei V. Kalinin, Richard Yu Liu, Aditya Raghavan",
+      "categories": "cs.NE cond-mat.mtrl-sci cs.LG",
+      "abstract": "Machine learning can identify new materials, predict their properties, and propose synthesis and processing routes. Scientific discovery also requires accessing useful outcomes beyond initial observations. We introduce a likelihood-operations-reward (LOR) framework that distinguishes learned candidate distributions, operations that make new structures and processes accessible, and functional targets that guide or evaluate exploration. We investigate these relationships using FerroSim, a model of electric-field processing in a disordered ferroic lattice, with six representations of processing histories: Legendre, Fourier, and B-spline expansions, adaptive segments, operation grammars, and directly sampled waveforms. In the tested implementations, genetic and quality-diversity methods explore more complex controls than GFlowNet and guided-diffusion proposals. Direct waveform search achieves the highest terminal polarization curl across 20 disorder realizations under the implemented evaluation protocol. However, simple waveforms retain most of the discovered functionality, while the complexity required for further improvement varies considerably across representations. These results demonstrate how representation and search operations shape out-of-distribution exploration, functional discovery, and the complexity of the resulting processing histories.",
+      "published": "2026-12-05T20:21:03Z",
+      "score": 2.240938901901245,
+      "url": "https://arxiv.org/abs/2612.09154"
     }
   ]
 }
