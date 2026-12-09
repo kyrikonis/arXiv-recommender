@@ -1,0 +1,57 @@
+{
+  "day": "2026-12-09",
+  "model": "cross-encoder/ms-marco-MiniLM-L6-v2, fine-tuned, 3-seed ensemble",
+  "candidates": 759,
+  "papers": [
+    {
+      "id": "2612.13082",
+      "title": "OpticsLab: Can LLM Agents Run Laboratory Experiments?",
+      "authors": "Hongjin Qian, Jingsong Gao, Lei Xiong, Yuyang Hu, Guanting Dong, Yutao Zhu, Zhicheng Dou, Zheng Liu",
+      "categories": "cs.AI cs.CE cs.CL",
+      "abstract": "Rapid advances in reasoning and agentic capabilities are pushing large language models (LLMs) across the frontiers of science, even prompting claims of AI-assisted solutions to Millennium Prize Problems such as Navier-Stokes and the Riemann Hypothesis. Yet in experimental science a sound argument is not enough: answers must be won at the bench from noisy, imperfect instruments under a finite budget, and reported with an error bar that covers the truth. Moving evaluation from reasoning to hands-on experimentation, we introduce OpticsLab, an interactive benchmark testing whether LLM agents can run laboratory experiments. OpticsLab simulates tabletop optics through a fast four-layer forward-physics engine that covers geometric routing, wave propagation, light--matter interaction, and detection, while injecting six classes of real-world imperfections: fabrication tolerances, mount offsets, actuator backlash, thermal drift, detector noise, and irreversible optical damage. Spanning 20 laboratory topics grounded in published experiments, monographs, and metrology standards, the benchmark procedurally instantiates tasks under hidden physical states that serve directly as verifiable ground truth, enabling deterministic grading without an LLM judge. Expert protocols reviewed by optics specialists solve 92-100% of each topic's instances. We further validate the simulator against real laboratory data: calibrated on one measurement, it accurately predicts a second, held-out measurement. Evaluating 18 closed- and open-weight LLMs shows that running laboratory experiments remains far from solved: even the best-performing model we evaluated, Claude Opus-5.5, passes only around half of the tasks under strict calibration and scores zero when assembling complex setups from scratch on our hardest topic, while smaller open-weight models barely succeed at all.",
+      "published": "2026-12-08T12:34:48Z",
+      "score": 2.838181734085083,
+      "url": "https://arxiv.org/abs/2612.13082"
+    },
+    {
+      "id": "2612.13350",
+      "title": "The Hegel Machine: Epistemic Recursive Self-Improvement Where the History of Assumptions Is the Theory Itself",
+      "authors": "Yifan Zhang",
+      "categories": "cs.AI",
+      "abstract": "Science neither discards refuted theories to keep only the latest winner nor replays raw laboratory logs before every calculation. When an anomaly breaks a law, scientists narrow its domain of validity, keep the older equation where it still holds, and lift shared structure into a broader concept. Continual LLM agents instead sit at two brittle extremes: appending raw history inflates compute and degrades under drift, while flat memory archives lose the causal lineage needed to tell parameter drift from structural failure, upgrade shared abstractions safely, or keep old laws active as fast limiting cases.",
+      "published": "2026-12-08T15:15:31Z",
+      "score": 2.5692901611328125,
+      "url": "https://arxiv.org/abs/2612.13350"
+    },
+    {
+      "id": "2612.12325",
+      "title": "Inferential Theory of Learning as a Framework for Test-Time Computation in Foundation Models",
+      "authors": "Mohit Prabhushankar, Ghassan AlRegib",
+      "categories": "cs.LG cs.AI cs.IT",
+      "abstract": "Foundation models are billion-parameter neural networks that are trained under statistical learning principles to reason inductively regarding multifarious tasks at inference. However, foundation models are increasingly deployed in settings where the statistical principles that they were trained on may not hold. During deployment, users intervene in these systems' functionality through prompts, instructions, demonstrations, analogies, retrieval, tool calls, memory, verification, search, and multi-step reasoning. These operations change the effective knowledge state available at inference time, all of which are not well described by induction alone. This paper argues that Michalski's Inferential Theory of Learning (ITL) provides a useful conceptual basis for describing deployed foundation models as multistrategy, goal-directed inference systems. In ITL, learning is modeled as the transformation of knowledge through transmutations such as generalization, specialization, abstraction, concretion, association, discrimination, explanation, derivation, reformulation, insertion, deletion, replication, and sorting. We reinterpret these classical transmutations in the context of modern test-time computation techniques, showing that the functionality of reasoning models, intelligent prompting, retrieval-augmented generation, tool use, memory, and agentic search can be understood as transmutation programs over knowledge states. We then identify limitations of classical ITL for contemporary machine learning and propose a probabilistic extension in which transmutations are stochastic operators selected under uncertainty and cost. Finally, we connect this view to a system-level information bottleneck principle, quantifying the new knowledge that is acquired during the inference process. The resulting framework positions ITL as a bridge between reasoning, prompting, and agentic foundation models.",
+      "published": "2026-12-08T02:09:14Z",
+      "score": 2.1452763080596924,
+      "url": "https://arxiv.org/abs/2612.12325"
+    },
+    {
+      "id": "2612.12138",
+      "title": "LLM Capability Is Not a Scalar: Measuring the Shape of Reasoning-Model Behavior with Path Consistency and Sampling Fingerprints",
+      "authors": "Akash Bonagiri, Clara Ogus, Saee Patil, Vincent Xayasak, Varsha Sivaprakash, Angelina Lai, Shlok Khare, Setareh Rafatirad, Houman Homayoun",
+      "categories": "cs.CL",
+      "abstract": "Reasoning models are compared almost entirely by a single accuracy number, typically Pass@1 on a benchmark. But this number is a lossy projection: it collapses how a model produces an answer down to whether its first attempt is correct, discarding information that bears directly on deployment. We show that this lost structure is real by holding accuracy fixed and asking what still varies: two models with nearly identical Pass@1 can differ sharply in how consistently they reason across repeated attempts, and in how their accuracy scales as attempts accumulate. We introduce two complementary instruments for measuring it. Reasoning Path Consistency (RPC) quantifies how similar a model's reasoning paths are across repeated attempts, along lexical, structural, and semantic axes, with preliminary human-alignment evidence for its semantic variant. Parametric Sampling Fingerprints (PSF) fit a three-parameter curve to a model's Pass@k trajectory, summarizing how its accuracy grows with additional samples. Across sixteen models and four reasoning benchmarks, models with matched Pass@1 diverge substantially under both instruments-semantic path consistency differs by up to 0.17, and Pass@4 by up to 10 percentage points capturing distinct dimensions of behavior. We release the code and a dataset of 14,536 reasoning attempts. Capability, we argue, is not a scalar: it has a shape, and measuring that shape reveals differences that accuracy alone conceals.",
+      "published": "2026-12-07T22:00:23Z",
+      "score": 2.0693602561950684,
+      "url": "https://arxiv.org/abs/2612.12138"
+    },
+    {
+      "id": "2612.12168",
+      "title": "LabEvolve: Evidence-Driven Program Evolution for Quantum Circuit Compilation",
+      "authors": "Jinghong Hu, Krishna Upadhyay, Umar Farooq, A. B. Siddique",
+      "categories": "cs.LG cs.SE",
+      "abstract": "Many engineering problems, such as quantum circuit compilation, require a program that solves unseen instances within a time limit. Program evolution with large language models (LLMs) can find such programs, but most existing frameworks have three limitations. First, they choose edits based on evaluation results, without measuring why a program falls short. Second, they keep new programs with higher mean scores even when the difference is not statistically significant. Third, they keep the same search strategy when progress stalls. We present LabEvolve, an evidence-driven framework organized like a research laboratory with three roles that base their decisions on diagnostic measurements and statistical tests. An LLM director plans next steps from measurements of the best programs. LLM researchers implement each idea and test it in their own experiments. A rule-based controller replaces a program only with one that passes a paired statistical test. When search stalls, the controller starts a paradigm round restricted to new algorithm types. It then runs a recombination round to combine programs that perform well on different instances. For evaluation, we introduce QCompileBench, a benchmark of 3,168 quantum compilation instances with verifiers, fixed train, validation, and test splits, reference results from classical tools, and an equal-cost protocol. We compare LabEvolve with ShinkaEvolve, GEPA, and AIRA-dojo, on four QCompileBench tasks and two classical tasks at equal cost. LabEvolve achieves the lowest mean test loss on four of the six tasks, with a statistically significant gain on three, and ranks second on the other two. It also obtains the largest reduction in test loss per submitted program on all six tasks. On online bin packing, LabEvolve reduces test loss by 58.7% relative to the start program, nearly twice the 30.1% reduction of the second-best framework, ShinkaEvolve.",
+      "published": "2026-12-07T22:34:04Z",
+      "score": 1.86150324344635,
+      "url": "https://arxiv.org/abs/2612.12168"
+    }
+  ]
+}
