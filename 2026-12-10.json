@@ -1,0 +1,57 @@
+{
+  "day": "2026-12-10",
+  "model": "cross-encoder/ms-marco-MiniLM-L6-v2, fine-tuned, 3-seed ensemble",
+  "candidates": 647,
+  "papers": [
+    {
+      "id": "2612.13838",
+      "title": "Machine learning methods for astronomical time series analysis",
+      "authors": "Laurent Eyer, Nicholas Chornay",
+      "categories": "astro-ph.IM astro-ph.SR",
+      "abstract": "One way to understand and unveil the mysteries of the Universe is to observe the same set of sources several times. It has indeed proved to be very useful, as celestial sources can vary on time scales commensurate with human ones. In this review, we examine the time-varying signals that are common in astrophysics and the various techniques used to analyse them, with a particular focus on the use of machine learning techniques for the analysis of time series photometry. We highlight some major multi-epoch surveys that have driven this analysis into the big data era, and describe how they address various challenges in improving our understanding of the observed celestial sources. The discussion is viewed mostly through the lens of the Gaia mission, a multi-epoch, multi-instrument survey that repeatedly observed more than 2 billions sources over a decade. With this rich set of data, the Gaia consortium has produced some of the largest catalogues of variable sources in the field over the whole sky.",
+      "published": "2026-12-08T19:00:13Z",
+      "score": 3.205078363418579,
+      "url": "https://arxiv.org/abs/2612.13838"
+    },
+    {
+      "id": "2612.14811",
+      "title": "The Shelf Life of LLM Findings",
+      "authors": "Owen Queen, James Zou",
+      "categories": "cs.AI cs.CL cs.SE",
+      "abstract": "Published findings about large language models (LLMs) shape research, deployment decisions, and public perception about LLM capabilities. Empirical LLM research has often focused on characterizing specific failure modes to track capabilities, risks, and biases, but these studies rarely follow up on such claims as new model generations are released. In this work, we present a longitudinal re-evaluation of 50 findings across 20 models from eight developers, released between July 2024 and September 2026. We implement paper-specific tests, check reproduction against original results, and measure how much of each reference effect remains across model releases. We standardize the re-evaluation of empirical claims about LLMs across a variety of claim types, allowing us to map their persistence over successive model releases. Of the 50 findings, 22 (44%) have expired, 17 (34%) have weakened, eight (16%) persist, and three (6%) have strengthened. All nine reasoning findings have expired or weakened, whereas persistent and strengthened findings predominantly concern preferences and judgment, including sycophancy, evaluator self-preference, and nonuniform sampling. Among the 22 expired findings, we estimate that the time from publication to expiration is about 14.7 months. This work provides a framework for revisiting empirical LLM findings and updating expectations about which behaviors carry over to newer models. Through this retrospective study, we call attention to the fragility of empirical findings about LLMs, motivating new ways to dynamically test LLM failure modes.",
+      "published": "2026-12-09T11:30:56Z",
+      "score": 3.0058372020721436,
+      "url": "https://arxiv.org/abs/2612.14811"
+    },
+    {
+      "id": "2612.14278",
+      "title": "Hello Quantum World! A rigorous, non-mathematical introduction to quantum information science",
+      "authors": "Edwin Barnes, Sophia E. Economou",
+      "categories": "physics.pop-ph quant-ph",
+      "abstract": "Quantum information science promises to revolutionize computing, communication, and information processing by harnessing the remarkable properties of quantum mechanics. However, learning the fundamental principles of quantum information traditionally requires substantial mathematical preparation, particularly in linear algebra. Hello Quantum World! takes a different approach, offering a rigorous yet accessible introduction to quantum information science that requires no prior knowledge of quantum mechanics and no mathematics beyond the high-school level. Building on an intuitive pictorial formalism, this book introduces quantum states, gates, and circuits using simple shapes and visual rules in place of conventional mathematical notation. This approach enables readers to perform meaningful quantum calculations while developing a deep understanding of quantum superposition, interference, measurement, and entanglement. Through carefully structured exercises and hands-on projects, readers explore quantum cryptography, quantum teleportation, quantum algorithms, and quantum error correction. The book culminates by connecting the pictorial approach to the standard mathematical framework of quantum mechanics, introducing vectors, matrices, and Dirac notation in a natural and intuitive way. Designed for high-school students, beginning undergraduates, and curious readers from diverse backgrounds, Hello Quantum World! demonstrates that understanding quantum information science does not require years of advanced mathematical training. By emphasizing active learning, conceptual clarity, and mathematical rigor, this book makes the fascinating world of quantum information science accessible to a broad audience.",
+      "published": "2026-12-09T04:03:56Z",
+      "score": 2.453036308288574,
+      "url": "https://arxiv.org/abs/2612.14278"
+    },
+    {
+      "id": "2612.13799",
+      "title": "Accelerating research through human-AI collaboration: A case study in quantum foundations",
+      "authors": "Rafael Wagner, Elisabetta Girardi, Rudi B. P. Pietsch, John H. Selby, Jan Bulling, Lorenzo Catani, Carles Roch i Carceller, Tobias Haas, David Schmid, Gabriela Wójtowicz, Yìlè Yīng, Roberto D. Baldijão, Vinicius Pretti Rossi, Pedro R. Dieguez, William F. Braasch,, Laurens Walleghem, Yujie Zhang, Kishor Bharti, Costantino Budroni, Mina Doosti, Emmanuel Zambrini Cruzeiro, Farid Shahandeh, David R. M. Arvidsson-Shukur, Bárbara Amaral, Susana F. Huelga, Ulysse Chabaud, Ana Belén Sainz, Nicole Yunger Halpern, Martin B. Plenio",
+      "categories": "quant-ph",
+      "abstract": "Science is entering a new era, shaped by the interaction between researchers and artificial intelligence (AI) agents acting as assistants. This interaction opens new possibilities for scientific inquiry, as AI tools become increasingly capable of addressing complex research tasks. In mathematics and theoretical physics, this makes a particular resource more valuable than ever: well-motivated, comprehensive lists of open problems. When tractable, these problems can be solved collectively, at unprecedented speed and relatively low cost, by human-AI collaborations. In this contribution, we argue that a community-driven, open, curated, structured database organizing such problems is, in itself, an increasingly valuable resource. Such a resource may curb the mass production of rapidly generated low-quality, unguided, and redundant research outputs, and may ease the challenges of assigning intellectual property, attribution, and value to research. We also develop a methodology that puts this perspective into practice. As a case study, we implement it on a proposed list of open problems for the subfield of quantum foundations concerned with generalized contextuality. The complete list can be found in the OpenContexts online database. Beyond the identification of open problems, we argue that realizing this opportunity at scale requires new community-level infrastructures, particularly mechanisms for coordinating efforts across groups, tracking partial progress, and assigning credit fairly. Our case study joins a growing number of initiatives through which the research community is exploring how to best integrate AI systems into research to accelerate progress without harming scientific practice.",
+      "published": "2026-12-08T16:41:45Z",
+      "score": 2.3528928756713867,
+      "url": "https://arxiv.org/abs/2612.13799"
+    },
+    {
+      "id": "2612.14499",
+      "title": "Multimodal Intent Modeling in Visual Analytics: Channels, Context, and Interpretation Before and After LLMs",
+      "authors": "Dongyu Liu, Yueqiao Chen",
+      "categories": "cs.HC cs.AI",
+      "abstract": "Visual analytics has long tried to infer what analysts want. Large language models (LLMs) let a request mix words, selections, sketches, and structured input, yet it states only part of what an analysis needs, and the system infers the rest. A plausible result can conceal an interpretation gap between what the analyst meant and what the system inferred, and she may adopt the result without seeing how her request was read. We make three contributions. First, a framework locates this gap with four questions about each request: what the analyst supplied through five channels; how the system interpreted it in context as a goal, referents, an operation, and constraints; what she can inspect and repair; and what reference checked the interpretation. Second, we use it to code 119 systems and studies (69 pre-LLM, with rules or learned models; 46 LLM-based; 4 human-interpreted) plus 6 benchmarks and compare the two cohorts. A selection usually fixes only the referent (41 of the 56 systems that accept one), and most LLM-based ones combine evidence mainly in a prompt, leaving the LLM to carry it into the query. LLM-based systems show an interpreted constraint more often, and more often without a control to change it (12 of 46, against 5 of 69). Only 11 of 119 measure agreement with what the analyst says she meant, and none since 2023 asks before she sees the system's output. Third, we trace eight open issues to five challenges with tests of progress. LLM-based systems widen what can be asked more than what analysts can change or studies check, suggesting a shift of effort from specifying a request to verifying its reading.",
+      "published": "2026-12-09T07:39:52Z",
+      "score": 2.257025957107544,
+      "url": "https://arxiv.org/abs/2612.14499"
+    }
+  ]
+}
