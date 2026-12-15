@@ -1,0 +1,57 @@
+{
+  "day": "2026-12-14",
+  "model": "cross-encoder/ms-marco-MiniLM-L6-v2, fine-tuned, 3-seed ensemble",
+  "candidates": 642,
+  "papers": [
+    {
+      "id": "2612.18991",
+      "title": "The OpenPhysics Research Environment",
+      "authors": "Ruben Monten, Richard M. Myers",
+      "categories": "hep-th gr-qc hep-ph",
+      "abstract": "Large language models have recently become useful tools for theoretical physics, and their rapidly evolving capabilities make it unclear how they will impact the future of our field. By focusing on the needs of human physicists, we propose a set of principles for building AI tools that empower the researcher. Guided by these ideas, we introduce OpenPhysics, an open source research environment built by and for working theoretical physicists. In OpenPhysics, the user and LLM agents work on a shared research record, with results organized as a dependency graph that grows at the user's direction and only after adversarial review. We illustrate this workflow with an example project which studies the connection between soft scalar theorems and asymptotic symmetries. The main result relates the Adler zero to a Carrollian charge conserved in null time, which follows by extending transformations of the asymptotic data into the bulk, where they need not be symmetries.",
+      "published": "2026-12-11T18:46:46Z",
+      "score": 4.189863681793213,
+      "url": "https://arxiv.org/abs/2612.18991"
+    },
+    {
+      "id": "2612.17861",
+      "title": "Deep Learning and Causal Inference in Preclinical Drug Discovery: From Prediction to Causal Evidence",
+      "authors": "Siddhesh Kulkarni, Carter Allen, Miles Xi, Leon Shi, Yushi Liu",
+      "categories": "stat.ME cs.AI cs.LG math.ST stat.ML",
+      "abstract": "Introduction: Deep learning is increasingly used in preclinical research, yet predicting a phenotype, forecasting a perturbation response, estimating an intervention effect, and identifying a biological mechanism are distinct scientific tasks. Areas covered: This critical narrative review introduces causal inference concepts and examines deep learning, causal representations, single-cell perturbation experiments, dose-response modeling, and biological knowledge graphs. An illustrative purposive assessment of eight studies and methodological benchmarks informs an estimand-first framework linking scientific questions, experimental design, identification assumptions, model comparisons, and validation. The evidence sample is not a systematic literature search or a validated scoring instrument. Expert opinion: Deep learning can support nonlinear modeling and prediction across biological contexts, but predictive performance does not establish causal identification. Model choice should depend on the intended experimental decision, credible alternatives, and evidence appropriate to the claim. Independent biological validation, uncertainty assessment, and prospective comparisons of model-guided interventions are priorities for translating predictive advances into reliable preclinical decisions.",
+      "published": "2026-12-11T02:07:01Z",
+      "score": 3.2387561798095703,
+      "url": "https://arxiv.org/abs/2612.17861"
+    },
+    {
+      "id": "2612.18362",
+      "title": "Language Models Monitor but Avoid Epistemic Uncertainty Mediated by Instruction",
+      "authors": "Jianning Chen, Hiro Taiyo Hamada",
+      "categories": "cs.AI",
+      "abstract": "Being curious and actively exploring for information is often a foundation of effective learning and adaptive decision-making. Animals and humans can seek information to resolve epistemic uncertainty arising from a lack of knowledge. However, large language models (LLMs) often exhibit unsatisfactory exploratory behavior for unclear reasons. To investigate the factors influencing and mechanisms underlying the lack of exploration, we instruct LLMs to perform a multi-armed bandit (MAB) task while manipulating the environment's stationarity, task difficulty, task framing, and LLM persona. LLMs closely monitor epistemic uncertainty but strongly avoid it, consistently across stationarity and difficulty. Decoupling the task from a reward-maximization frame and instructing an uncertainty-approaching persona mitigates the uncertainty avoidance. A steering experiment with decoding analysis provides causal evidence that mitigating uncertainty avoidance is driven by a decrease in the representation of the chosen arm's action value and an increase in the representation of epistemic uncertainty. Together, this research reveals that LLMs closely monitor value- and uncertainty-related information, and that the strength of the representation from two monitoring systems likely regulates the downstream output of exploration.",
+      "published": "2026-12-11T11:27:28Z",
+      "score": 2.8754589557647705,
+      "url": "https://arxiv.org/abs/2612.18362"
+    },
+    {
+      "id": "2612.18025",
+      "title": "Lecture Notes on Quantum Technology with Solid State Qubits: Fundamentals & Applications",
+      "authors": "Siddharth Dhomkar",
+      "categories": "quant-ph",
+      "abstract": "Quantum technology has attracted tremendous attention from scientists, engineers, and technology companies in recent years. This interest stems from the fundamentally different ways in which quantum systems behave compared to their classical counterparts, and the possibility of harnessing these unique properties to develop technologies that could transform fields ranging from metrology and sensing to communication and computation. Concepts such as superposition, entanglement, and quantum coherence, which once appeared primarily in the realm of fundamental physics, are now being explored as resources for developing practical technologies. For anyone aspiring to enter this rapidly evolving field, however, the learning curve can be daunting. A comprehensive understanding of quantum technology requires familiarity with a broad range of subjects, including quantum mechanics, solid-state physics, materials science, electrical engineering, and experimental techniques. Furthermore, several different physical platforms are being explored, each with its own advantages, limitations, and technological challenges. Understanding these platforms requires not only knowledge of the underlying physics but also an appreciation of how quantum systems are designed, fabricated, controlled, and measured in practice. These notes are an attempt to bring some of these ideas together in one place, hopefully making the journey a little less confusing.",
+      "published": "2026-12-11T06:11:42Z",
+      "score": 2.4862234592437744,
+      "url": "https://arxiv.org/abs/2612.18025"
+    },
+    {
+      "id": "2612.19018",
+      "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+      "authors": "João Viterbo Vieira, José P. Carvalho, A. Pedro Aguiar",
+      "categories": "cs.AI cs.LG",
+      "abstract": "Large language models (LLMs) have demonstrated remarkable capabilities, but continue to exhibit structural limitations. They do not inherently learn continuously or maintain persistent memory, and their reasoning can be limited and difficult to audit. The performance of LLM-based systems depends both on model weights and on their harness, the set of mechanisms that determines what information is stored, retrieved, and presented to the model. Context engineering seeks to optimize these inputs at inference time, but harness design still depends heavily on manual decisions. We introduce HarnessKG, a method that improves an LLM's performance by evolving its external memory, structured as a knowledge hypergraph. The system uses an evolutionary loop in which memory candidates are modified, evaluated by the model itself on validation data, and selected only when there is empirical evidence that the change improves performance. In this way, the structure and content of memory themselves become objects of search and optimization. Across medical, chemical, and legal benchmarks, HarnessKG improves accuracy over prompting the frozen model without memory. It achieves the highest observed accuracy on each benchmark among the retrieval methods evaluated and the highest average accuracy among the harness optimization methods evaluated under a shared protocol. The selected knowledge hypergraphs also improve a second frozen model's average accuracy when transferred unchanged. These findings show that task knowledge acquired through experience can be inspected and reused across models.",
+      "published": "2026-12-11T18:56:09Z",
+      "score": 2.317142963409424,
+      "url": "https://arxiv.org/abs/2612.19018"
+    }
+  ]
+}
