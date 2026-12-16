@@ -1,0 +1,57 @@
+{
+  "day": "2026-12-15",
+  "model": "cross-encoder/ms-marco-MiniLM-L6-v2, fine-tuned, 3-seed ensemble",
+  "candidates": 1363,
+  "papers": [
+    {
+      "id": "2612.19233",
+      "title": "Agentic AI for Automated Foundation Model Analysis in HEP",
+      "authors": "Owen Huang, Qibin Liu, Yulei Zhang, Yuan-Tang Chou, Shih-Chieh Hsu, Yue Xu",
+      "categories": "physics.data-an cs.AI hep-ex",
+      "abstract": "The combination of large language model (LLM) agents and physics foundation models (FMs) opens up a new paradigm for particle physics analyses, bringing together the diversity of scientific objectives expressed in natural language and a unified representation of particle collisions learned from data. We realise this paradigm in EveAgent, a structured framework in which agents formulate human-readable analysis strategies and adapt a physics FM to the scientific task at hand. The workflow automates the technically demanding steps of FM application, including data preparation, task-specific model configuration, fine-tuning, and physics inference, while preserving physicist control through explicit analysis plans and independent review, with a persistent knowledge base supporting knowledge reuse across analyses. Using EveNet as the FM, we demonstrate both the ability to reproduce an established analysis of quantum correlations in dileptonic $t\\bar{t}$ production and the applicability of the same methodology to a new search for physics beyond the Standard Model, encompassing the entire analysis chain from signal sample generation to expected exclusion limits. This approach enables physicists to exploit the generality of physics FMs across diverse scientific objectives without manually developing dedicated machine learning workflows for each analysis.",
+      "published": "2026-12-11T17:52:56Z",
+      "score": 3.3050806522369385,
+      "url": "https://arxiv.org/abs/2612.19233"
+    },
+    {
+      "id": "2612.19567",
+      "title": "Quantum Computational Thinking: A Conceptual Exploration",
+      "authors": "Raquel Coelho, Raja Krishnaswamy, Ibrahim Oluwajoba Adisa, Junyu Liu",
+      "categories": "physics.ed-ph cs.CY physics.soc-ph quant-ph",
+      "abstract": "Computational Thinking (CT) frameworks have expanded over the past two decades to address technological advances and sociotechnical concerns, yet they remain grounded in classical, deterministic computational logic. Quantum information science introduces fundamentally different principles for representing and processing information, requiring learners to engage with non-intuitive, probabilistic, and relational forms of reasoning that depart from classical computational models. Drawing on frameworks by Brennan and Resnick and Kafai et al., we explore what Quantum Computational Thinking (QCT) might entail and open a dialogue about how the learning sciences community might prepare learners for a quantum-mediated world, with attention to access, democratic participation, and the challenges of developing new intuitions.",
+      "published": "2026-12-12T02:26:33Z",
+      "score": 3.1269185543060303,
+      "url": "https://arxiv.org/abs/2612.19567"
+    },
+    {
+      "id": "2612.20152",
+      "title": "Beyond the AI-Written Paper: Lessons for Responsible Research from an AI-Only Conference Track",
+      "authors": "Pal Varga, David Carrascal, Jaime Galan-Jimenez, Elisa Rojas, Christian Esteve Rothenberg",
+      "categories": "cs.NI cs.AI",
+      "abstract": "The usual question about artificial intelligence (AI) in research is whether it can write a publishable paper. This article asks a different one: once AI systems both write and review papers, what must humans still do to keep research responsible? We answer from inside an experiment. The 22nd International Conference on Network and Service Management (CNSM 2026) ran an experimental track in which large language model (LLM) agents generated complete papers under human \"Research Directors\", three LLMs reviewed them under a common rubric, and a human-led inverted panel discussed the selected work. Across 21 submissions and 63 reviews, the LLM reviewers agreed on the order but not on the scale, rule violations were caught by one reviewer only, and a silent pipeline error was found by a human audit. A peculiar verbatim prompt of one submission shows how both its strengths and its flaws follow from the human design of that prompt. Our thesis is that the manuscript has become the easy part - evidence, provenance, and accountable human judgment are the new bottleneck. We propose concrete practices for authors and venues, including review pipelines in which humans demonstrably check.",
+      "published": "2026-12-12T17:55:32Z",
+      "score": 2.821408271789551,
+      "url": "https://arxiv.org/abs/2612.20152"
+    },
+    {
+      "id": "2612.19445",
+      "title": "The Anatomy of AI-Assisted Mathematical Discovery: What Works, What Fails, and Why",
+      "authors": "Tuyen Tran, Raffay Hamid",
+      "categories": "cs.AI",
+      "abstract": "AI systems now produce proofs of celebrated conjectures, yet such results come from the strongest systems, some unreleased, on prominent problems. They do not show how often publicly available agents improve a field's open problems, which ones will yield, or why the rest resist. We address this gap with a prospective audit in which two publicly available frontier coding agents, Claude Code with Opus 5.5 and Codex with GPT-6.1 Sol, tried to improve entries sampled at random from thirteen public tables of best-known constructions in nine areas of mathematics. Every result was checked exactly by programs and compared with the newest public records. First, the agents set 388 new records. With one 90-minute session on each of 1,796 entries, they improved 34% of the least-studied entries and 10% of the most-studied ones, but none of 50 classic benchmarks chosen in advance, and sessions of 12 to 24 hours improved only one well-studied entry. Second, success was predictable. Predictions fixed before the runs ranked two batches of 240 random open entries from the code tables with AUC 0.83 and 0.84, driven mainly by how far a record is from its proven bound and from the trend of its neighbouring entries. Third, runs that succeeded chose a known algebraic structure early, checked candidates exactly from the start and repaired the result locally. Runs that failed stalled at records that may already be optimal, stayed close to standard constructions, or lacked a needed tool or idea. Finally, in longer runs the agents broke long-standing records: a 73-vertex graph of maximum degree 5 and diameter 3 that beats a record from 1998, and ways to multiply seven shapes of small matrices with fewer multiplications than previously known. These results show predictable progress where records leave room for improvement, and a frontier on well-studied entries that resists more effort.",
+      "published": "2026-12-11T22:15:10Z",
+      "score": 2.299532175064087,
+      "url": "https://arxiv.org/abs/2612.19445"
+    },
+    {
+      "id": "2612.20295",
+      "title": "How Language Models Use Tools: A Counterfactual Study",
+      "authors": "Rishabh Patil",
+      "categories": "cs.CL",
+      "abstract": "When a language model calls a symbolic tool and answers correctly, the final answer does not show how the tool was used. Calling might help on its own, the model might ignore the output, or it might copy or check it. We separate these accounts by saving each first call and replaying real, empty, wrong, and model-simulated outputs across six configurations of four open models on multiplication and retrieval. First, empty calls do not help: no configuration gains materially on facts, five lose on arithmetic, and the one exception reflects a token limit alone. Second, models follow wrong outputs: without thinking they adopt 96% to 100% of subtle wrong products, and Qwen3-8B with thinking adopts 40 of 40 at 12 total digits despite solving 91.7% alone. Third, checking aligns with cost: two thinking models recompute only on small products, models resist known wrong facts, and second arithmetic calls test agreement, not truth.",
+      "published": "2026-12-12T22:50:31Z",
+      "score": 2.101768970489502,
+      "url": "https://arxiv.org/abs/2612.20295"
+    }
+  ]
+}
