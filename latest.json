@@ -1,57 +1,57 @@
 {
-  "day": "2026-12-15",
+  "day": "2026-12-16",
   "model": "cross-encoder/ms-marco-MiniLM-L6-v2, fine-tuned, 3-seed ensemble",
-  "candidates": 1363,
+  "candidates": 771,
   "papers": [
     {
-      "id": "2612.19233",
-      "title": "Agentic AI for Automated Foundation Model Analysis in HEP",
-      "authors": "Owen Huang, Qibin Liu, Yulei Zhang, Yuan-Tang Chou, Shih-Chieh Hsu, Yue Xu",
-      "categories": "physics.data-an cs.AI hep-ex",
-      "abstract": "The combination of large language model (LLM) agents and physics foundation models (FMs) opens up a new paradigm for particle physics analyses, bringing together the diversity of scientific objectives expressed in natural language and a unified representation of particle collisions learned from data. We realise this paradigm in EveAgent, a structured framework in which agents formulate human-readable analysis strategies and adapt a physics FM to the scientific task at hand. The workflow automates the technically demanding steps of FM application, including data preparation, task-specific model configuration, fine-tuning, and physics inference, while preserving physicist control through explicit analysis plans and independent review, with a persistent knowledge base supporting knowledge reuse across analyses. Using EveNet as the FM, we demonstrate both the ability to reproduce an established analysis of quantum correlations in dileptonic $t\\bar{t}$ production and the applicability of the same methodology to a new search for physics beyond the Standard Model, encompassing the entire analysis chain from signal sample generation to expected exclusion limits. This approach enables physicists to exploit the generality of physics FMs across diverse scientific objectives without manually developing dedicated machine learning workflows for each analysis.",
-      "published": "2026-12-11T17:52:56Z",
-      "score": 3.3050806522369385,
-      "url": "https://arxiv.org/abs/2612.19233"
-    },
-    {
-      "id": "2612.19567",
-      "title": "Quantum Computational Thinking: A Conceptual Exploration",
-      "authors": "Raquel Coelho, Raja Krishnaswamy, Ibrahim Oluwajoba Adisa, Junyu Liu",
-      "categories": "physics.ed-ph cs.CY physics.soc-ph quant-ph",
-      "abstract": "Computational Thinking (CT) frameworks have expanded over the past two decades to address technological advances and sociotechnical concerns, yet they remain grounded in classical, deterministic computational logic. Quantum information science introduces fundamentally different principles for representing and processing information, requiring learners to engage with non-intuitive, probabilistic, and relational forms of reasoning that depart from classical computational models. Drawing on frameworks by Brennan and Resnick and Kafai et al., we explore what Quantum Computational Thinking (QCT) might entail and open a dialogue about how the learning sciences community might prepare learners for a quantum-mediated world, with attention to access, democratic participation, and the challenges of developing new intuitions.",
-      "published": "2026-12-12T02:26:33Z",
-      "score": 3.1269185543060303,
-      "url": "https://arxiv.org/abs/2612.19567"
-    },
-    {
-      "id": "2612.20152",
-      "title": "Beyond the AI-Written Paper: Lessons for Responsible Research from an AI-Only Conference Track",
-      "authors": "Pal Varga, David Carrascal, Jaime Galan-Jimenez, Elisa Rojas, Christian Esteve Rothenberg",
-      "categories": "cs.NI cs.AI",
-      "abstract": "The usual question about artificial intelligence (AI) in research is whether it can write a publishable paper. This article asks a different one: once AI systems both write and review papers, what must humans still do to keep research responsible? We answer from inside an experiment. The 22nd International Conference on Network and Service Management (CNSM 2026) ran an experimental track in which large language model (LLM) agents generated complete papers under human \"Research Directors\", three LLMs reviewed them under a common rubric, and a human-led inverted panel discussed the selected work. Across 21 submissions and 63 reviews, the LLM reviewers agreed on the order but not on the scale, rule violations were caught by one reviewer only, and a silent pipeline error was found by a human audit. A peculiar verbatim prompt of one submission shows how both its strengths and its flaws follow from the human design of that prompt. Our thesis is that the manuscript has become the easy part - evidence, provenance, and accountable human judgment are the new bottleneck. We propose concrete practices for authors and venues, including review pipelines in which humans demonstrably check.",
-      "published": "2026-12-12T17:55:32Z",
-      "score": 2.821408271789551,
-      "url": "https://arxiv.org/abs/2612.20152"
-    },
-    {
-      "id": "2612.19445",
-      "title": "The Anatomy of AI-Assisted Mathematical Discovery: What Works, What Fails, and Why",
-      "authors": "Tuyen Tran, Raffay Hamid",
-      "categories": "cs.AI",
-      "abstract": "AI systems now produce proofs of celebrated conjectures, yet such results come from the strongest systems, some unreleased, on prominent problems. They do not show how often publicly available agents improve a field's open problems, which ones will yield, or why the rest resist. We address this gap with a prospective audit in which two publicly available frontier coding agents, Claude Code with Opus 5.5 and Codex with GPT-6.1 Sol, tried to improve entries sampled at random from thirteen public tables of best-known constructions in nine areas of mathematics. Every result was checked exactly by programs and compared with the newest public records. First, the agents set 388 new records. With one 90-minute session on each of 1,796 entries, they improved 34% of the least-studied entries and 10% of the most-studied ones, but none of 50 classic benchmarks chosen in advance, and sessions of 12 to 24 hours improved only one well-studied entry. Second, success was predictable. Predictions fixed before the runs ranked two batches of 240 random open entries from the code tables with AUC 0.83 and 0.84, driven mainly by how far a record is from its proven bound and from the trend of its neighbouring entries. Third, runs that succeeded chose a known algebraic structure early, checked candidates exactly from the start and repaired the result locally. Runs that failed stalled at records that may already be optimal, stayed close to standard constructions, or lacked a needed tool or idea. Finally, in longer runs the agents broke long-standing records: a 73-vertex graph of maximum degree 5 and diameter 3 that beats a record from 1998, and ways to multiply seven shapes of small matrices with fewer multiplications than previously known. These results show predictable progress where records leave room for improvement, and a frontier on well-studied entries that resists more effort.",
-      "published": "2026-12-11T22:15:10Z",
-      "score": 2.299532175064087,
-      "url": "https://arxiv.org/abs/2612.19445"
-    },
-    {
-      "id": "2612.20295",
-      "title": "How Language Models Use Tools: A Counterfactual Study",
-      "authors": "Rishabh Patil",
+      "id": "2612.24578",
+      "title": "HistCaliper: A Scholar-Calibrated LLM Framework for Quantitative Historical Analysis via Idea Graph Induction",
+      "authors": "Yating Pan, Qi Su, Jun Wang",
       "categories": "cs.CL",
-      "abstract": "When a language model calls a symbolic tool and answers correctly, the final answer does not show how the tool was used. Calling might help on its own, the model might ignore the output, or it might copy or check it. We separate these accounts by saving each first call and replaying real, empty, wrong, and model-simulated outputs across six configurations of four open models on multiplication and retrieval. First, empty calls do not help: no configuration gains materially on facts, five lose on arithmetic, and the one exception reflects a token limit alone. Second, models follow wrong outputs: without thinking they adopt 96% to 100% of subtle wrong products, and Qwen3-8B with thinking adopts 40 of 40 at 12 total digits despite solving 91.7% alone. Third, checking aligns with cost: two thinking models recompute only on small products, models resist known wrong facts, and second arithmetic calls test agreement, not truth.",
-      "published": "2026-12-12T22:50:31Z",
-      "score": 2.101768970489502,
-      "url": "https://arxiv.org/abs/2612.20295"
+      "abstract": "Large language models (LLMs) now support quantitative history through information extraction and data analysis, especially in intellectual history. Yet three limitations hinder their adoption in historical research: existing work (i) operationalizes ideas as lexical forms rather than the broader, more abstract constructs historians study; (ii) stays confined to information extraction or diachronic case studies, leaving long-horizon historical patterns out of reach; and (iii) rarely traces findings back to sources for interpretation. To address these gaps, we propose HistCaliper, a scholar-calibrated, LLM-driven framework for large-scale idea graph induction and quantitative historical analysis. Guided by a research protocol reconciled among domain scholars, LLMs induce source-grounded idea graphs from historical texts, which HistCaliper organizes into macro-level representations with computable features for long-horizon historical discovery. We apply it to Chinese and Latin classics spanning 2,500 years. On a gold benchmark annotated by human experts, it substantially outperforms general and domain-specific information extraction and LLM prompting baselines on all metrics, improving entity and evidence F_1 by 6.2 and 10.0 points and more than doubling relation F_1 over the strongest baselines, with consistent gains across eight LLMs. In large-scale historical analysis, it provides strong support for three well-known propositions, backed by computed evidence and located sources. HistCaliper thus moves LLM-driven historical research toward a scholar-centered, traceable paradigm at scale.",
+      "published": "2026-12-15T14:40:40Z",
+      "score": 3.0163002014160156,
+      "url": "https://arxiv.org/abs/2612.24578"
+    },
+    {
+      "id": "2612.24307",
+      "title": "SIEVE: Scalable Interpretability & EValuation Engine",
+      "authors": "Jonathan F. Jao, Victoria R. Li, Yuxin Xie, Edward Sun, Nattaput Namchittai, Andrew Kyle Lampinen",
+      "categories": "cs.LG cs.AI cs.DC",
+      "abstract": "Studying, developing, and deploying large language models (LLMs) requires analyzing their behavior and internal representations. As LLMs are deployed widely, even rare model failure modes can have outsized impact, and researchers need scalable systems for LLM safety and alignment research. We present SIEVE (Scalable Interpretability \\& EValuation Engine): open source infrastructure that supports diverse research workflows, ranging from red-team LLM auditing to real-time model observability. SIEVE supports foundational LLM operations at scale, including harvesting, storing, and viewing conversation rollouts, extracting internal activations associated with behaviors-of-interest, training interpretability models, and experimental cataloging and observability. On existing public research infrastructure, models are audited one at a time, so audit sweeps and internal probe training can take weeks. SIEVE makes compute budget scalable by handling the orchestration of compute so researchers don't have to. SIEVE's scheduler launches jobs by scaling them across a CPU plane, and a GPU plane serves activations from leased GPU pools behind one API. Jobs that need activations are admitted only while their model has ready GPU replicas. Datasets are frozen and content-addressed, so training jobs that fit interpretability models can be traced back to their source data. Over 84 days, our deployment of SIEVE ran over three thousand red-teaming audits and two thousand data-generation runs, training more than eight thousand model probes on 11 base models. One sweep of 1,076 audits, 437 run-hours (18 days run back to back), finished within 42.5 hours of launch. SIEVE has more than 10 active deployments, supporting an agent MCP server and a user-tested front-end web portal. Third-party researchers already use our software to accelerate LLM auditing, internal understanding, and catalog experiments.",
+      "published": "2026-12-14T08:43:50Z",
+      "score": 2.740419387817383,
+      "url": "https://arxiv.org/abs/2612.24307"
+    },
+    {
+      "id": "2612.23088",
+      "title": "Large Language Models as Graph Computational Solvers via Topology-aware Residual Attention",
+      "authors": "Wei Zhuo, Siqiang Luo",
+      "categories": "cs.LG cs.AI",
+      "abstract": "Large language models (LLMs) increasingly serve as general-purpose reasoning engines, yet they remain unreliable on graph computation tasks whose inputs are discrete, permutation-equivalent, and algorithmic. We propose TRACER, a post-training framework that turns LLMs into native graph computational solvers. Our central thesis is that graph computation failures arise from mismatches within the Transformer computation itself: token order obscures graph symmetries, self-attention is biased toward textual proximity instead of graph topology, and autoregressive decoding weakly constrains algorithmic traces. TRACER addresses these challenges at three coupled levels. At the input level, we introduce permutation-invariant graph encoding, which encourages the LLM to map different serialization variants of a graph to a shared internal graph representation, thereby preserving graph symmetries. At the representation level, we enhance self-attention with the Topology-aware Residual Attention mechanism to inject graph topological signals into the attention kernel. At the reasoning level, we employ process-reward RL to encourage faithful execution of graph algorithmic traces. Across linear-time, polynomial-time, and NP-complete graph tasks, TRACER delivers substantial gains over baselines. These results suggest that equipping LLMs with graph-aware internal computation offers a practical path toward reliable neural solvers for structured algorithmic reasoning.",
+      "published": "2026-12-13T18:55:40Z",
+      "score": 2.64461350440979,
+      "url": "https://arxiv.org/abs/2612.23088"
+    },
+    {
+      "id": "2612.25098",
+      "title": "Quantum computing of scalar field cosmology",
+      "authors": "Babak Vakili",
+      "categories": "gr-qc quant-ph",
+      "abstract": "We explore the use of quantum computing methods in minisuperspace models of scalar field cosmology within a flat FRW background. Starting from the Wheeler-DeWitt constraint, we construct truncated Hamiltonians mapped onto Pauli operators and simulate them with the Variational Quantum Eigensolver. Both massless and massive scalar fields are analyzed for small cutoffs (N = 1, 2, 3), allowing us to compute spectra and expectation values of basic observables. Comparison with exact diagonalization shows that shallow variational circuits reproduce ground-state energies with good accuracy, while deviations appear in more sensitive observables such as the scale factor. These results demonstrate the feasibility of implementing quantum cosmological dynamics on near-term quantum devices and provide a proof of principle for encoding Wheeler-DeWitt models within quantum computational frameworks.",
+      "published": "2026-12-15T18:44:36Z",
+      "score": 2.4787261486053467,
+      "url": "https://arxiv.org/abs/2612.25098"
+    },
+    {
+      "id": "2612.25135",
+      "title": "The Case for Machine Cognition",
+      "authors": "Adrian de Wynter, Mervat Abassy, Dominika Agnieszka Długosz, Xiangjue Dong, Karolina Drożdż, Anubhav Jangra, Jiseon Kim, Wei Li, Afra Mashhadi, Trung V. Phan, Kunal Samanta, Sunayana Samavedam, Tangming Yuan",
+      "categories": "cs.AI cs.CL",
+      "abstract": "Learnt artificial systems now display capabilities that invite cognitive description (analogy, planning, apparent theory of mind) alongside failures that no human or animal would show. Research on these systems spans machine learning, psychology, neuroscience, linguistics, and philosophy, each with its own methods, definitions, and standards of evidence. As a result, findings are difficult to compare and sometimes contradictory, and proposals to improve their rigour have themselves developed largely in parallel. We argue that \\textbf{machine cognition}, the study of the cognitive processes (if any) underlying the behaviour of learnt machines, should be established as a branch of cognitive science, complementary to the study of human and non-human animal cognition. Evidence suggests that machines are not wholly distinct from biological cognisers. Yet their characteristics (they can be copied, reset, ensembled, and inspected at will) mean that theories built for organisms account for only part of their behaviour, and that methods built for organisms do not transfer automatically. The remainder must be studied on its own terms, with methods that neither presuppose nor rule out human-like processes. Bringing existing efforts under shared levels of analysis and principles, and building a community around them, would make results easier to interpret, compare, and build upon. To this end, we propose (i) a scope defined by an explanatory gap rather than by contested notions such as intelligence or consciousness; (ii) Marr's levels of analysis, extended with a learning level, as a common framework for stating claims; (iii) methodological principles adapted from cognitive science and related fields; (iv) an agenda of open problems; and (v) concrete changes to how claims about machine cognition are reported and reviewed.",
+      "published": "2026-12-15T18:57:25Z",
+      "score": 1.9894088506698608,
+      "url": "https://arxiv.org/abs/2612.25135"
     }
   ]
 }

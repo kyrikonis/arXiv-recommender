@@ -1,0 +1,57 @@
+{
+  "day": "2026-12-16",
+  "model": "cross-encoder/ms-marco-MiniLM-L6-v2, fine-tuned, 3-seed ensemble",
+  "candidates": 771,
+  "papers": [
+    {
+      "id": "2612.24578",
+      "title": "HistCaliper: A Scholar-Calibrated LLM Framework for Quantitative Historical Analysis via Idea Graph Induction",
+      "authors": "Yating Pan, Qi Su, Jun Wang",
+      "categories": "cs.CL",
+      "abstract": "Large language models (LLMs) now support quantitative history through information extraction and data analysis, especially in intellectual history. Yet three limitations hinder their adoption in historical research: existing work (i) operationalizes ideas as lexical forms rather than the broader, more abstract constructs historians study; (ii) stays confined to information extraction or diachronic case studies, leaving long-horizon historical patterns out of reach; and (iii) rarely traces findings back to sources for interpretation. To address these gaps, we propose HistCaliper, a scholar-calibrated, LLM-driven framework for large-scale idea graph induction and quantitative historical analysis. Guided by a research protocol reconciled among domain scholars, LLMs induce source-grounded idea graphs from historical texts, which HistCaliper organizes into macro-level representations with computable features for long-horizon historical discovery. We apply it to Chinese and Latin classics spanning 2,500 years. On a gold benchmark annotated by human experts, it substantially outperforms general and domain-specific information extraction and LLM prompting baselines on all metrics, improving entity and evidence F_1 by 6.2 and 10.0 points and more than doubling relation F_1 over the strongest baselines, with consistent gains across eight LLMs. In large-scale historical analysis, it provides strong support for three well-known propositions, backed by computed evidence and located sources. HistCaliper thus moves LLM-driven historical research toward a scholar-centered, traceable paradigm at scale.",
+      "published": "2026-12-15T14:40:40Z",
+      "score": 3.0163002014160156,
+      "url": "https://arxiv.org/abs/2612.24578"
+    },
+    {
+      "id": "2612.24307",
+      "title": "SIEVE: Scalable Interpretability & EValuation Engine",
+      "authors": "Jonathan F. Jao, Victoria R. Li, Yuxin Xie, Edward Sun, Nattaput Namchittai, Andrew Kyle Lampinen",
+      "categories": "cs.LG cs.AI cs.DC",
+      "abstract": "Studying, developing, and deploying large language models (LLMs) requires analyzing their behavior and internal representations. As LLMs are deployed widely, even rare model failure modes can have outsized impact, and researchers need scalable systems for LLM safety and alignment research. We present SIEVE (Scalable Interpretability \\& EValuation Engine): open source infrastructure that supports diverse research workflows, ranging from red-team LLM auditing to real-time model observability. SIEVE supports foundational LLM operations at scale, including harvesting, storing, and viewing conversation rollouts, extracting internal activations associated with behaviors-of-interest, training interpretability models, and experimental cataloging and observability. On existing public research infrastructure, models are audited one at a time, so audit sweeps and internal probe training can take weeks. SIEVE makes compute budget scalable by handling the orchestration of compute so researchers don't have to. SIEVE's scheduler launches jobs by scaling them across a CPU plane, and a GPU plane serves activations from leased GPU pools behind one API. Jobs that need activations are admitted only while their model has ready GPU replicas. Datasets are frozen and content-addressed, so training jobs that fit interpretability models can be traced back to their source data. Over 84 days, our deployment of SIEVE ran over three thousand red-teaming audits and two thousand data-generation runs, training more than eight thousand model probes on 11 base models. One sweep of 1,076 audits, 437 run-hours (18 days run back to back), finished within 42.5 hours of launch. SIEVE has more than 10 active deployments, supporting an agent MCP server and a user-tested front-end web portal. Third-party researchers already use our software to accelerate LLM auditing, internal understanding, and catalog experiments.",
+      "published": "2026-12-14T08:43:50Z",
+      "score": 2.740419387817383,
+      "url": "https://arxiv.org/abs/2612.24307"
+    },
+    {
+      "id": "2612.23088",
+      "title": "Large Language Models as Graph Computational Solvers via Topology-aware Residual Attention",
+      "authors": "Wei Zhuo, Siqiang Luo",
+      "categories": "cs.LG cs.AI",
+      "abstract": "Large language models (LLMs) increasingly serve as general-purpose reasoning engines, yet they remain unreliable on graph computation tasks whose inputs are discrete, permutation-equivalent, and algorithmic. We propose TRACER, a post-training framework that turns LLMs into native graph computational solvers. Our central thesis is that graph computation failures arise from mismatches within the Transformer computation itself: token order obscures graph symmetries, self-attention is biased toward textual proximity instead of graph topology, and autoregressive decoding weakly constrains algorithmic traces. TRACER addresses these challenges at three coupled levels. At the input level, we introduce permutation-invariant graph encoding, which encourages the LLM to map different serialization variants of a graph to a shared internal graph representation, thereby preserving graph symmetries. At the representation level, we enhance self-attention with the Topology-aware Residual Attention mechanism to inject graph topological signals into the attention kernel. At the reasoning level, we employ process-reward RL to encourage faithful execution of graph algorithmic traces. Across linear-time, polynomial-time, and NP-complete graph tasks, TRACER delivers substantial gains over baselines. These results suggest that equipping LLMs with graph-aware internal computation offers a practical path toward reliable neural solvers for structured algorithmic reasoning.",
+      "published": "2026-12-13T18:55:40Z",
+      "score": 2.64461350440979,
+      "url": "https://arxiv.org/abs/2612.23088"
+    },
+    {
+      "id": "2612.25098",
+      "title": "Quantum computing of scalar field cosmology",
+      "authors": "Babak Vakili",
+      "categories": "gr-qc quant-ph",
+      "abstract": "We explore the use of quantum computing methods in minisuperspace models of scalar field cosmology within a flat FRW background. Starting from the Wheeler-DeWitt constraint, we construct truncated Hamiltonians mapped onto Pauli operators and simulate them with the Variational Quantum Eigensolver. Both massless and massive scalar fields are analyzed for small cutoffs (N = 1, 2, 3), allowing us to compute spectra and expectation values of basic observables. Comparison with exact diagonalization shows that shallow variational circuits reproduce ground-state energies with good accuracy, while deviations appear in more sensitive observables such as the scale factor. These results demonstrate the feasibility of implementing quantum cosmological dynamics on near-term quantum devices and provide a proof of principle for encoding Wheeler-DeWitt models within quantum computational frameworks.",
+      "published": "2026-12-15T18:44:36Z",
+      "score": 2.4787261486053467,
+      "url": "https://arxiv.org/abs/2612.25098"
+    },
+    {
+      "id": "2612.25135",
+      "title": "The Case for Machine Cognition",
+      "authors": "Adrian de Wynter, Mervat Abassy, Dominika Agnieszka Długosz, Xiangjue Dong, Karolina Drożdż, Anubhav Jangra, Jiseon Kim, Wei Li, Afra Mashhadi, Trung V. Phan, Kunal Samanta, Sunayana Samavedam, Tangming Yuan",
+      "categories": "cs.AI cs.CL",
+      "abstract": "Learnt artificial systems now display capabilities that invite cognitive description (analogy, planning, apparent theory of mind) alongside failures that no human or animal would show. Research on these systems spans machine learning, psychology, neuroscience, linguistics, and philosophy, each with its own methods, definitions, and standards of evidence. As a result, findings are difficult to compare and sometimes contradictory, and proposals to improve their rigour have themselves developed largely in parallel. We argue that \\textbf{machine cognition}, the study of the cognitive processes (if any) underlying the behaviour of learnt machines, should be established as a branch of cognitive science, complementary to the study of human and non-human animal cognition. Evidence suggests that machines are not wholly distinct from biological cognisers. Yet their characteristics (they can be copied, reset, ensembled, and inspected at will) mean that theories built for organisms account for only part of their behaviour, and that methods built for organisms do not transfer automatically. The remainder must be studied on its own terms, with methods that neither presuppose nor rule out human-like processes. Bringing existing efforts under shared levels of analysis and principles, and building a community around them, would make results easier to interpret, compare, and build upon. To this end, we propose (i) a scope defined by an explanatory gap rather than by contested notions such as intelligence or consciousness; (ii) Marr's levels of analysis, extended with a learning level, as a common framework for stating claims; (iii) methodological principles adapted from cognitive science and related fields; (iv) an agenda of open problems; and (v) concrete changes to how claims about machine cognition are reported and reviewed.",
+      "published": "2026-12-15T18:57:25Z",
+      "score": 1.9894088506698608,
+      "url": "https://arxiv.org/abs/2612.25135"
+    }
+  ]
+}
