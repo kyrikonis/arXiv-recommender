@@ -1,0 +1,57 @@
+{
+  "day": "2026-12-17",
+  "model": "cross-encoder/ms-marco-MiniLM-L6-v2, fine-tuned, 3-seed ensemble",
+  "candidates": 697,
+  "papers": [
+    {
+      "id": "2612.27063",
+      "title": "Developing AI Research Systems Through Scientific Discovery: The Cosmological Wavefunction as a Laboratory",
+      "authors": "Jiajie Mei",
+      "categories": "hep-th cs.AI",
+      "abstract": "In open-ended scientific research, the problem may be well defined, while the mathematical structures worth discovering and the criteria for meaningful progress are not known in advance. We explore how AI research systems can pursue such questions, and how scientific investigations can help develop these systems, using cosmological wavefunctions as a laboratory. In an exploratory investigation of Born-Infeld electrodynamics, we developed the organization of AI research teams through ongoing scientific work. The investigation produced a new all-multiplicity two-minus wavefunction and demonstrated how an AI team could carry a substantial scientific problem to meaningful closure. A subsequent investigation of cosmological BCFW recursion revealed a complementary capability: a Main Agent used scientific understanding developed through sustained dialogue with the researcher to guide subsequent research decisions, revise unsuccessful approaches, and deliver a scientifically meaningful result. Together, these experiences illustrate how scientific understanding can shape the continuing work of AI research systems, while the demands of genuine scientific discovery can guide the development of new research practices.",
+      "published": "2026-12-16T17:52:58Z",
+      "score": 3.539098024368286,
+      "url": "https://arxiv.org/abs/2612.27063"
+    },
+    {
+      "id": "2612.27075",
+      "title": "Are we aligned yet?",
+      "authors": "Shiyun Dong, Minh Vu Pham, Jie Mei",
+      "categories": "cs.AI cs.CL q-bio.NC",
+      "abstract": "Large language models (LLMs) are the first artifacts capable of producing open-ended, human-like language. A growing body of research suggests that their activation patterns can predict human neural responses. These findings are increasingly viewed as evidence that LLMs and brains compute similarly. This inference is called LLMorphism by some, a heuristic in which fluent language is treated as evidence of a mind. Here, we categorize the claims made by brain-LLM alignment studies into four levels of increasing strength, ranging from linear predictivity to LLMs as theories of cognition, and show that the stronger claims rest on weak methodological grounds. Reported alignment can be inflated by various confounds and is highly dependent on the choice of similarity measure. In addition, claims of a shared mechanism tend to fail under targeted, controlled testing. Finally, we present design principles that alignment studies must meet before drawing conclusions about human cognition based on observations from LLMs.",
+      "published": "2026-12-16T18:00:29Z",
+      "score": 3.0297670364379883,
+      "url": "https://arxiv.org/abs/2612.27075"
+    },
+    {
+      "id": "2612.27012",
+      "title": "Learner Insight Tracing: Natural Language Knowledge States that Predict Future Work",
+      "authors": "Juliette Woodrow, Zikun Zhu, Chris Piech",
+      "categories": "cs.CL cs.AI",
+      "abstract": "Summarizing what a student understands is at the heart of nearly every task in education, yet reliably automating this process has remained a grand challenge. Large language models offer a new opportunity: they can ingest rich records of student work and produce concise natural-language summaries that are interpretable by teachers and transferable across systems. But using these summaries effectively requires a principled way to measure their quality. We introduce Learner Insight Tracing (LIT), a framework for generating short natural-language insights that describe what a student understands and where they are struggling, and for evaluating them zero-shot. We evaluate insights by their ability to predict future student work, using contrastive prediction to compare unstructured future work without relying on exact string matching over code or mathematical reasoning. Our best method, recurrent structured generation, outperforms many baselines and preserves much of the predictive signal of the full student history while reducing representation size by more than an order of magnitude. We evaluate across 2,240 students on nine assignments spanning three courses, including one open-source dataset for reproducibility. We also deploy LIT in a large online programming course, surfacing insights for 5,449 students to 451 volunteer teachers. We release all prompts and code.",
+      "published": "2026-12-16T17:29:03Z",
+      "score": 2.7588751316070557,
+      "url": "https://arxiv.org/abs/2612.27012"
+    },
+    {
+      "id": "2612.25625",
+      "title": "Aligning scientific language-model agents at methodological decision points",
+      "authors": "Matthew Cox, Bowen Deng, Bohan Li, Abhirup Patra, Anirban Chandra, Detlef Hohl, Ju Li, Rafael Gómez-Bombarelli, Connor W. Coley",
+      "categories": "cs.AI",
+      "abstract": "Scientific agents built from large language models (LLMs) can run a workflow without error and report a plausible result even when the method they chose is not the one scientific best practice calls for, resulting in grossly incorrect reported values and scientific misinterpretations by the agent. We show that this misalignment grows with realistic use. In particular, superficially valid but scientifically ill-suited approaches can overshadow the appropriate methodological choice, even when it is directly available for selection. We correct this in the weights of the LLM using supervision focused at the particular points at which the LLMs deviate from scientific best practices; here, scientific best practices take the form of field-specific, deterministic, executable checks mined from the literature. Our approach to scientific alignment greatly improves correct method selection under long context, outperforming standard rejection sampling finetuning under an identical number of training trajectories and gradient steps. Ultimately, these results show that intervening at methodological decision points with supervision derived from the literature offers a direct path for moving LLM agents beyond the illusion of competence and toward trustworthy scientific practice.",
+      "published": "2026-12-15T23:32:16Z",
+      "score": 2.606543779373169,
+      "url": "https://arxiv.org/abs/2612.25625"
+    },
+    {
+      "id": "2612.26960",
+      "title": "Generative Artificial Intelligence",
+      "authors": "Raphaël Millière, Cameron Buckner",
+      "categories": "cs.CL cs.AI cs.LG",
+      "abstract": "This Element offers a philosophical analysis of generative artificial intelligence, with a focus on language models and their variants. Rather than meeting these systems with uncritical enthusiasm or blanket dismissal, we evaluate them against explicit criteria, drawing on three sources of evidence: facts about how generative models are built and trained, behavioral evidence about what they can and cannot do across tasks, and mechanistic evidence about the internal causal structures that produce their outputs. After introducing the technical foundations of deep learning and the transformer architecture, we distinguish rote memorization from local and broad generalization and examine the limits of purely behavioral evaluation. We then turn to mechanistic interpretability, drawing on philosophical work on levels of analysis, representation, and causal abstraction, and ask what this evidence implies for meaning and reference, world models and grounding, reasoning, agency, and consciousness.",
+      "published": "2026-12-16T16:59:45Z",
+      "score": 2.25758957862854,
+      "url": "https://arxiv.org/abs/2612.26960"
+    }
+  ]
+}
