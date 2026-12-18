@@ -1,57 +1,57 @@
 {
-  "day": "2026-12-17",
+  "day": "2026-12-18",
   "model": "cross-encoder/ms-marco-MiniLM-L6-v2, fine-tuned, 3-seed ensemble",
-  "candidates": 697,
+  "candidates": 846,
   "papers": [
     {
-      "id": "2612.27063",
-      "title": "Developing AI Research Systems Through Scientific Discovery: The Cosmological Wavefunction as a Laboratory",
-      "authors": "Jiajie Mei",
-      "categories": "hep-th cs.AI",
-      "abstract": "In open-ended scientific research, the problem may be well defined, while the mathematical structures worth discovering and the criteria for meaningful progress are not known in advance. We explore how AI research systems can pursue such questions, and how scientific investigations can help develop these systems, using cosmological wavefunctions as a laboratory. In an exploratory investigation of Born-Infeld electrodynamics, we developed the organization of AI research teams through ongoing scientific work. The investigation produced a new all-multiplicity two-minus wavefunction and demonstrated how an AI team could carry a substantial scientific problem to meaningful closure. A subsequent investigation of cosmological BCFW recursion revealed a complementary capability: a Main Agent used scientific understanding developed through sustained dialogue with the researcher to guide subsequent research decisions, revise unsuccessful approaches, and deliver a scientifically meaningful result. Together, these experiences illustrate how scientific understanding can shape the continuing work of AI research systems, while the demands of genuine scientific discovery can guide the development of new research practices.",
-      "published": "2026-12-16T17:52:58Z",
-      "score": 3.539098024368286,
-      "url": "https://arxiv.org/abs/2612.27063"
+      "id": "2612.28888",
+      "title": "History-Aware and Scope-Constrained Skill Evolution for Coding Agents",
+      "authors": "Xuyang Zheng, Zhonghao Jiang, Zhongxin Liu, Tao Jiang, Jianfeng Chen, Shuiguang Deng",
+      "categories": "cs.AI cs.CL cs.SE",
+      "abstract": "Large language model (LLM)-based coding agents have made substantial progress in automated software engineering, and recent studies further enable them to accumulate reusable knowledge from completed task trajectories. However, as code repositories continuously evolve, accumulated knowledge may become outdated or even mislead agents on new tasks, making it necessary for knowledge to evolve alongside the repository. Existing knowledge self-evolution methods typically update knowledge based on its current state and newly acquired experience, overlooking both the history of successive updates and the scope within which knowledge remains applicable. This leads to knowledge degeneration as repeated updates make knowledge increasingly redundant or overly task-specific, and cross-repository contamination as repository-specific experience is inappropriately used to modify knowledge beyond its applicable scope. To address these limitations, we propose EvoGraph, a history-aware and scope-constrained framework for knowledge self-evolution in coding agents that represents reusable knowledge as skills. To mitigate knowledge degeneration, EvoGraph maintains an Evolution History Graph (EHG) that preserves historical skill versions and their revision, derivation, and consolidation relations, enabling proposed updates to be assessed against earlier versions and evolution-related skills. To reduce cross-repository contamination, the EHG further records the repository scope of each skill, based on which EvoGraph constrains both skill retrieval and skill updates, restricting inappropriate knowledge reuse and modification across repositories. Experiments on SWE-bench Verified and Pro with Qwen3.6-27B, GPT-5 mini, DeepSeek-V4-Flash, and GPT-6-Luna show that EvoGraph achieves average relative improvements of 6.90%-14.04% in resolution rate over all baselines across the four models.",
+      "published": "2026-12-17T15:13:11Z",
+      "score": 2.618461847305298,
+      "url": "https://arxiv.org/abs/2612.28888"
     },
     {
-      "id": "2612.27075",
-      "title": "Are we aligned yet?",
-      "authors": "Shiyun Dong, Minh Vu Pham, Jie Mei",
-      "categories": "cs.AI cs.CL q-bio.NC",
-      "abstract": "Large language models (LLMs) are the first artifacts capable of producing open-ended, human-like language. A growing body of research suggests that their activation patterns can predict human neural responses. These findings are increasingly viewed as evidence that LLMs and brains compute similarly. This inference is called LLMorphism by some, a heuristic in which fluent language is treated as evidence of a mind. Here, we categorize the claims made by brain-LLM alignment studies into four levels of increasing strength, ranging from linear predictivity to LLMs as theories of cognition, and show that the stronger claims rest on weak methodological grounds. Reported alignment can be inflated by various confounds and is highly dependent on the choice of similarity measure. In addition, claims of a shared mechanism tend to fail under targeted, controlled testing. Finally, we present design principles that alignment studies must meet before drawing conclusions about human cognition based on observations from LLMs.",
-      "published": "2026-12-16T18:00:29Z",
-      "score": 3.0297670364379883,
-      "url": "https://arxiv.org/abs/2612.27075"
-    },
-    {
-      "id": "2612.27012",
-      "title": "Learner Insight Tracing: Natural Language Knowledge States that Predict Future Work",
-      "authors": "Juliette Woodrow, Zikun Zhu, Chris Piech",
-      "categories": "cs.CL cs.AI",
-      "abstract": "Summarizing what a student understands is at the heart of nearly every task in education, yet reliably automating this process has remained a grand challenge. Large language models offer a new opportunity: they can ingest rich records of student work and produce concise natural-language summaries that are interpretable by teachers and transferable across systems. But using these summaries effectively requires a principled way to measure their quality. We introduce Learner Insight Tracing (LIT), a framework for generating short natural-language insights that describe what a student understands and where they are struggling, and for evaluating them zero-shot. We evaluate insights by their ability to predict future student work, using contrastive prediction to compare unstructured future work without relying on exact string matching over code or mathematical reasoning. Our best method, recurrent structured generation, outperforms many baselines and preserves much of the predictive signal of the full student history while reducing representation size by more than an order of magnitude. We evaluate across 2,240 students on nine assignments spanning three courses, including one open-source dataset for reproducibility. We also deploy LIT in a large online programming course, surfacing insights for 5,449 students to 451 volunteer teachers. We release all prompts and code.",
-      "published": "2026-12-16T17:29:03Z",
-      "score": 2.7588751316070557,
-      "url": "https://arxiv.org/abs/2612.27012"
-    },
-    {
-      "id": "2612.25625",
-      "title": "Aligning scientific language-model agents at methodological decision points",
-      "authors": "Matthew Cox, Bowen Deng, Bohan Li, Abhirup Patra, Anirban Chandra, Detlef Hohl, Ju Li, Rafael Gómez-Bombarelli, Connor W. Coley",
+      "id": "2612.28878",
+      "title": "Evaluating the Potential of Small Language Models to Support Mathematics Education",
+      "authors": "Eleni A. Dimitriadou, Michail N. Giannakos",
       "categories": "cs.AI",
-      "abstract": "Scientific agents built from large language models (LLMs) can run a workflow without error and report a plausible result even when the method they chose is not the one scientific best practice calls for, resulting in grossly incorrect reported values and scientific misinterpretations by the agent. We show that this misalignment grows with realistic use. In particular, superficially valid but scientifically ill-suited approaches can overshadow the appropriate methodological choice, even when it is directly available for selection. We correct this in the weights of the LLM using supervision focused at the particular points at which the LLMs deviate from scientific best practices; here, scientific best practices take the form of field-specific, deterministic, executable checks mined from the literature. Our approach to scientific alignment greatly improves correct method selection under long context, outperforming standard rejection sampling finetuning under an identical number of training trajectories and gradient steps. Ultimately, these results show that intervening at methodological decision points with supervision derived from the literature offers a direct path for moving LLM agents beyond the illusion of competence and toward trustworthy scientific practice.",
-      "published": "2026-12-15T23:32:16Z",
-      "score": 2.606543779373169,
-      "url": "https://arxiv.org/abs/2612.25625"
+      "abstract": "Small Language Models (SLMs) offer opportunities for resource-efficient AI applications in education, yet their capacity to support pedagogically meaningful tasks remains underexplored. Grounded in formative feedback and conceptual change theories, this study evaluates three SLMs in mathematical problem solving and explaining students' misconceptions. Using parameter-efficient fine-tuning, we assessed model performance on 1,319 mathematical problems and conducted a blinded evaluation in which 30 mathematics educators assessed explanations of 29 incorrect-answer cases. Results showed that SLMs achieved up to 92.19% accuracy in mathematical problem-solving. However, performance in explaining misconceptions differed substantially, with Llama achieving the highest educator acceptance despite lower problem-solving accuracy. All three models performed significantly below the reference misconception explanations. These findings highlight that mathematical problem-solving accuracy does not necessarily translate into the ability to provide diagnostically appropriate explanations. The study contributes empirical evidence on the potential and limitations of SLMs for mathematics education, suggesting that resource-efficient models could support teachers in interpreting students' misconceptions, provided their outputs are subject to educator verification and pedagogically informed integration.",
+      "published": "2026-12-17T15:07:06Z",
+      "score": 2.261617660522461,
+      "url": "https://arxiv.org/abs/2612.28878"
     },
     {
-      "id": "2612.26960",
-      "title": "Generative Artificial Intelligence",
-      "authors": "Raphaël Millière, Cameron Buckner",
-      "categories": "cs.CL cs.AI cs.LG",
-      "abstract": "This Element offers a philosophical analysis of generative artificial intelligence, with a focus on language models and their variants. Rather than meeting these systems with uncritical enthusiasm or blanket dismissal, we evaluate them against explicit criteria, drawing on three sources of evidence: facts about how generative models are built and trained, behavioral evidence about what they can and cannot do across tasks, and mechanistic evidence about the internal causal structures that produce their outputs. After introducing the technical foundations of deep learning and the transformer architecture, we distinguish rote memorization from local and broad generalization and examine the limits of purely behavioral evaluation. We then turn to mechanistic interpretability, drawing on philosophical work on levels of analysis, representation, and causal abstraction, and ask what this evidence implies for meaning and reference, world models and grounding, reasoning, agency, and consciousness.",
-      "published": "2026-12-16T16:59:45Z",
-      "score": 2.25758957862854,
-      "url": "https://arxiv.org/abs/2612.26960"
+      "id": "2612.29327",
+      "title": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation",
+      "authors": "Sambal Shikhar, Lee Ming Xiang, Zhaksylyk Kabashev, Jean Lahoud, Sandesh Bharadwaj, Sunil Kumar Sahu, Onkar Pandit, Martin Takáč, Rao Muhammad Anwer, Federico Castanedo, Hisham Cholakkal",
+      "categories": "cs.CL",
+      "abstract": "Well-log interpretation requires reasoning over long, multivariate, depth-indexed measurements. The oil and gas industry relies on it to identify hydrocarbon-bearing zones, estimate reserves, and plan well completions. Although large language models (LLMs) could accelerate this process, how well they handle it is largely unknown. We introduce WellLogBench, the first expert-reviewed benchmark for this task, built with over 1,000 hours of expert review: 1,075 validated QA pairs across six petrophysical categories and three reasoning levels, from single-formation interpretation to cross-formation and multi-well synthesis. To make raw LAS logs usable by LLMs, we develop Petrophys, a Python petrophysics library that turns million-token depth-indexed logs into compact, lithology-aware structured contexts with reproducible calculations; Dynamic Feature Selection (DFS) then cuts the context supplied to the model by up to 70%. We also present WellLog-LLM, a domain-specialized model family built on three open backbones: K2-Horizon-3.7B, K2-Horizon-7B, and Qwen3.5-27B. Each backbone is post-trained with DPO and GRPO, then refined through inference-time Group Relative Context Optimization (GRCO). On the full benchmark, GPT-5.6 Luna (high) leads with an Overall score of 71.4. WellLog-LLM-27B reaches 66.9, on par with one of the strongest open-weight models, the 763B DeepSeek V4.1 Flash, with 28x fewer parameters, and WellLog-LLM-7B comes within one point of it with 109x fewer. Both surpass the 1T-parameter Kimi-K2.6 and are on par with or better than the closed-source Gemini 2.5 Pro, and WellLog-LLM-3.7B is on par with Kimi-K2.6. Post-training raises the Overall score of every backbone by 9 to 11 points. Project page: https://welllogbench.com/ Petrophys: https://welllogbench.com/petrophys/ Hugging Face: https://huggingface.co/datasets/EnergyAI-MBZUAI/WellLogBench",
+      "published": "2026-12-17T18:27:25Z",
+      "score": 2.128345489501953,
+      "url": "https://arxiv.org/abs/2612.29327"
+    },
+    {
+      "id": "2612.28533",
+      "title": "A Benchmarking and Evaluation Framework for Measuring the Performance of Large Language Models in Open-Ended Medical Question Answering",
+      "authors": "Ella Zarandi, Rishant Sharma, Alireza Orouji, Bahadorreza Ofoghi",
+      "categories": "cs.CL cs.AI",
+      "abstract": "Recent advances in large language models (LLMs) have generated significant interest in their application to medical question answering (QA), particularly for open-ended, patient-facing scenarios. However, existing evaluation approaches for medical QA often rely on narrow benchmark datasets and limited automatic metrics that fail to assess critical aspects of model responses, including reasoning quality, factual correctness, and uncertainty. This paper presents a comprehensive benchmarking and evaluation framework for assessing LLM performance in open-ended medication-related QA. To support this evaluation, we introduce MedicineQuAD, a benchmark dataset comprising 17,592 open-ended QA pairs derived from official medication information published by the Therapeutic Goods Administration (TGA). The dataset covers 1,466 unique medications and includes six standardized patient-oriented questions with both short and long expert reference answers. Using this benchmark, we evaluate 16 widely used LLMs spanning both decoder-only and encoder-decoder architectures under a standardized zero-shot prompting setting. Model outputs are assessed using 14 complementary lexical and semantic evaluation metrics designed to capture multiple dimensions of answer quality. Experimental results show that although modern LLMs can generate fluent responses, many models still exhibit limitations in domain specificity, factual consistency, and safety-critical reasoning. These findings highlight the importance of rigorous benchmarking frameworks and domain-grounded evaluation methodologies for the safe deployment of LLM-based systems in healthcare information applications.",
+      "published": "2026-12-17T12:25:51Z",
+      "score": 2.098729372024536,
+      "url": "https://arxiv.org/abs/2612.28533"
+    },
+    {
+      "id": "2612.27375",
+      "title": "Quasinormal modes and their excitation beyond general relativity. III: formulation of the inhomogeneous problem",
+      "authors": "Giovanni Tambalo, Hector O. Silva, Kostas Glampedakis, Kent Yagi",
+      "categories": "gr-qc hep-th",
+      "abstract": "The effective-field-theory (EFT) extension of general relativity adds higher powers of the Riemann tensor in the action without new light degrees of freedom, and describes, in a model-independent way, the leading deviations from general relativity in gravitational waves from black-hole binaries. For small mass ratios, waveform calculations require the master equations describing the linear gravitational perturbations to the larger black hole, sourced by the energy-momentum tensor of the smaller body. For a nonrotating black hole, we derive these equations for an arbitrary energy-momentum tensor and for all the independent cubic and quartic EFT operators, at linear order in the couplings, complementing existing results in the literature. We show that the sources are regular at the horizon by writing them as scalar projections of the energy-momentum tensor. The EFT operators introduce higher derivatives of the metric perturbations, and while the standard order-reduction procedure brings the equations to second order in the derivatives of the master functions, the procedure moves the higher derivatives onto the sources. We extend this procedure with a change of master functions that brings the sources of every operator to the same derivative order as in general relativity, making the equations well suited for numerical integration. Our equations are the starting point for computing the waveforms of inspiralling and plunging particles, their ringdown excitation and the imprint of the loss of isospectrality.",
+      "published": "2026-12-16T19:00:05Z",
+      "score": 2.0684640407562256,
+      "url": "https://arxiv.org/abs/2612.27375"
     }
   ]
 }
