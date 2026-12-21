@@ -1,0 +1,57 @@
+{
+  "day": "2026-12-21",
+  "model": "cross-encoder/ms-marco-MiniLM-L6-v2, fine-tuned, 3-seed ensemble",
+  "candidates": 743,
+  "papers": [
+    {
+      "id": "2612.29518",
+      "title": "What Science Owes Itself",
+      "authors": "Rodrigo Córdova Rosado",
+      "categories": "astro-ph.IM physics.hist-ph",
+      "abstract": "Science confronts a moment where its foundations are being challenged like never before. For the first time, we are confronting new empirical findings not authored by people, but rather by probabilistic language models -- bringing about advances that are akin to spells. I share a perspective from the experience of astrophysics, a data-inundated field which is learning and debating the ways modern Large Language Model (LLM) and machine-learning algorithms are redefining how our work is done. We must recognize we are debating, along with colleagues across fields, what is the role of humans in the pursuit of empirical knowledge. And yet, this is precisely the debate we have too often ignored: why do we seek to ask questions about our world, what is the purpose of the extraordinary lengths we traverse to guess at the rules underpinning existence.",
+      "published": "2026-12-17T19:00:06Z",
+      "score": 3.3810741901397705,
+      "url": "https://arxiv.org/abs/2612.29518"
+    },
+    {
+      "id": "2612.30572",
+      "title": "Learning with Small Data by Transferring Marginal Effects from Large Data",
+      "authors": "Yann Claes, Pierre Geurts, Vân Anh Huynh-Thu",
+      "categories": "cs.LG",
+      "abstract": "While current deep learning applications are trained on vast amounts of data, there still exist domains for which only limited amounts of high-quality data are easily available, for example in healthcare or biological applications where acquiring such data can be costly. However, partial information about the input-output relationship could be available in abundance, for instance through pairs of easily measurable features and their corresponding output value on which we can fit a partial model, or through some given model of this partial relationship. In such a setting, we derive a principled approach to learn a model robust to data scarcity, by constraining modulations of this partial model. In particular, on a range of regression problems, we show that our approach consistently yields high-performance models in low-data regimes against several baselines.",
+      "published": "2026-12-18T11:51:44Z",
+      "score": 3.1332340240478516,
+      "url": "https://arxiv.org/abs/2612.30572"
+    },
+    {
+      "id": "2612.29777",
+      "title": "Mitigating stellar activity to characterise Earth-Sized exoplanets",
+      "authors": "José Rodrigues",
+      "categories": "astro-ph.EP astro-ph.IM",
+      "abstract": "Understanding the formation and evolution of planetary systems is one of the central goals of exoplanet research, and the models are built on constraints drawn from observations. Exoplanets are typically characterised by measuring their radius through photometry, their mass through radial velocities, and then combining the two to infer their bulk density. Despite the spectacular gains in instrumental precision over the last decades, Earth-sized planets remain challenging to detect and to characterise. The main obstacle is no longer the instrument but the star. Signals of stellar origin, called stellar activity, reach amplitudes comparable to, or larger than, the signal induced by the planet we wish to measure. We therefore need to account for them to disentangle what comes from the star from what comes from the planet. This thesis addresses the detection and characterisation of small transiting planets. We present FULMAR, a pipeline developed to analyse TESS light curves, to detect and characterise transiting candidates, and to prioritise them for radial velocity follow-up. Applied to the systems HD 23472 and TOI-469, it recovered transiting planets that the standard pipelines had missed. We then combine TESS photometry with ESPRESSO radial velocities to confirm and characterise the super-Earth TOI-512b, to model its interior, and to show that a second reported candidate is not supported by the data. Throughout, we treat stellar activity not as a nuisance to be removed but as a signal to be understood, and we place this work in the context of the forthcoming facilities that are reshaping how stellar activity is modelled, and which will carry the field towards the detection of true Earth analogues.",
+      "published": "2026-12-17T23:32:03Z",
+      "score": 2.4339582920074463,
+      "url": "https://arxiv.org/abs/2612.29777"
+    },
+    {
+      "id": "2612.31123",
+      "title": "A scalable architecture for learning economic world models",
+      "authors": "Arnau Quera-Bofarull, Sebastian Towers, Sophia Davies, Maarten Scholl, José Moran, François Lafond, Luca Mungo, Anton Pichler, Dan Eichelsdoerfer, Eric Beinhocker, J. Doyne Farmer",
+      "categories": "cs.AI econ.GN stat.ML",
+      "abstract": "The economy is an evolving self-organized complex adaptive system for which improvements in prediction and control would enable better public policy, business, and financial decisions. Despite this, the accuracy of macroeconomic forecasts has hardly improved in the last fifty years. While the AI revolution has led to breakthroughs in many other domains, this has not yet happened in economics. This paper discusses the challenges in applying machine learning and inference to economic phenomena and then proposes a methodology for constructing economic world models that can potentially make learning and model development scalable with computation. Our architecture has five elements: (1) an ontology expressing prior knowledge in a shared language for economic entities and interactions; (2) a perception layer connecting the ontology to real-world measurements; (3) a mechanism library with building blocks such as market clearing algorithms and behavioral models; (4) simulators constructed by composing elements in the library; (5) inference engines trained on simulations to infer hidden states and predict outcomes under alternative decisions. It also has three functional feedback loops: a control loop, a learning loop to improve models within a given family, and a meta-learning loop to guide and evaluate computational search over structural model revisions. Together, these elements couple learning from simulated economies with an evidence-grounded search for better models. We discuss our progress in applying this architecture to electricity markets and sketch how this approach could create a comprehensive model of the global economy.",
+      "published": "2026-12-18T16:42:17Z",
+      "score": 2.252319097518921,
+      "url": "https://arxiv.org/abs/2612.31123"
+    },
+    {
+      "id": "2612.30936",
+      "title": "Probabilistic Reconstruction of Cosmic Fields from Galaxy Point-Cloud Data",
+      "authors": "Oleg Savchenko, Yannick Wishaupt, Christoph Weniger",
+      "categories": "astro-ph.CO astro-ph.IM cs.LG",
+      "abstract": "Reconstructing cosmic fields from large-scale structure data is a key problem in cosmology, and it becomes especially challenging on small scales, where nonlinear evolution, baryonic effects, and the discreteness of galaxy catalogs make explicit likelihood modeling difficult. We present a simulation-based method for probabilistic field reconstruction from sparse galaxy point-cloud data that is applicable to general non-differentiable simulators. The method combines graph neural network embeddings of the input galaxy catalog with a structured Gaussian neural posterior model, enabling efficient training and sampling while yielding a tractable approximation to the posterior over dark matter field initial conditions (ICs). We validate the method on simulated galaxy catalogs by comparing the resulting samples with the true underlying ICs using field-level comparisons, summary statistics, and resimulation-based consistency checks. Our results show that the method recovers the dominant structure of the ICs and reconstructs the corresponding present-day dark matter field with good fidelity, making it a promising step toward probabilistic reconstruction from sparse galaxy catalogs.",
+      "published": "2026-12-18T15:07:04Z",
+      "score": 2.2126643657684326,
+      "url": "https://arxiv.org/abs/2612.30936"
+    }
+  ]
+}
