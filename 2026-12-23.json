@@ -1,0 +1,57 @@
+{
+  "day": "2026-12-23",
+  "model": "cross-encoder/ms-marco-MiniLM-L6-v2, fine-tuned, 3-seed ensemble",
+  "candidates": 801,
+  "papers": [
+    {
+      "id": "2612.36309",
+      "title": "Use, but Verify: The Promise and Limits of AI in Psychological Research",
+      "authors": "Fernando Marmolejo-Ramos, Sergio Rojas-Galeano, Julian Tejada",
+      "categories": "cs.AI stat.ME",
+      "abstract": "Large language models (LLMs) are entering every stage of psychological research, but the evidence for what they do reliably is uneven. This narrative review examines four uses: sharpening construct definitions and supporting evidence synthesis; assisting data modelling, including work with sensitive data; reviewing one's own work and that of peers; and conducting research with varying degrees of autonomy. Independent evaluations show that LLM-based literature search agents extract data at close to human accuracy (81.4% against 86.7% in one psychological review) but retrieve with low sensitivity (25.5% to 69.2% against 92.3% to 98.0% for conventional searching). Embedding-based methods that detect construct overlap and predict item correlations from text are the best-validated contribution to scale development. Conversational \"vibe modelling\" supports exploratory, Socratic model-building but carries a risk of unreported analytic flexibility. For sensitive data, asking an LLM to write simulation code from metadata is more defensible than asking it to emit synthetic rows or uploading data to cloud synthesisers. LLM review comments overlap with human reviewers' about as often as two humans overlap, yet most publishers and funders still prohibit uploading confidential manuscripts. Autonomous \"AI Scientist\" systems have produced one manuscript that cleared peer review at a conference workshop, but they often fail under independent evaluation and score near the floor in a recent multi-system benchmark. The evidence supports a human-directed model in which the researcher sets the structure, the AI drafts checkable components and the researcher verifies them. This model fits Monte Carlo simulation studies particularly well because the truth is known. A ten-point checklist is provided.",
+      "published": "2026-12-22T05:21:21Z",
+      "score": 3.3554837703704834,
+      "url": "https://arxiv.org/abs/2612.36309"
+    },
+    {
+      "id": "2612.35952",
+      "title": "Geometric Deep Learning for Molecular Modelling and Design",
+      "authors": "Chaitanya K. Joshi",
+      "categories": "cs.LG cs.AI",
+      "abstract": "Molecules are the foundations of biological life and physical materials. Computational modelling of molecular behaviour remains a grand challenge as molecules span a spectrum of complexity: from periodic crystals to non-periodic biomolecules; from small drug-like molecules to massive proteins; and from data-rich to data-scarce domains. Despite this diversity, all molecular systems share fundamental building blocks: atoms and their interactions in 3D space governed by physical laws. This thesis develops Geometric Deep Learning models that leverage these shared principles to advance molecular modelling. The first part establishes unified foundations for molecular representation learning and generative modelling. I introduce the Geometric Weisfeiler-Leman Test (GWL), a mathematical framework that characterizes the expressive power of invariant and equivariant Graph Neural Networks, and offers mechanistic insights into how they distinguish 3D molecular structures. Building on these insights, I introduce the All-atom Diffusion Transformer (ADiT), a unified generative architecture that models both periodic crystals and non-periodic molecules. ADiT shows that joint training across diverse datasets enables scaling capabilities analogous to large language models, achieving state-of-the-art performance across molecular generation benchmarks. The second part introduces gRNAde, a structure-conditioned RNA language model for inverse design that addresses the limited data and inherent flexibility of RNA molecules. Validated through wet lab experiments, gRNAde outperforms physics-based methods and achieves human expert-level accuracy in pseudoknotted RNA design while remaining fully automated and scalable. Most notably, gRNAde generates functional RNA enzymes that are evolutionarily distant from known sequences, opening new avenues for designing RNA structures with programmable functions.",
+      "published": "2026-12-21T22:32:58Z",
+      "score": 3.2203128337860107,
+      "url": "https://arxiv.org/abs/2612.35952"
+    },
+    {
+      "id": "2612.35815",
+      "title": "A Bayesian Framework for Evaluating Large Language Models as Synthetic Participants",
+      "authors": "Konstantina Sokratous, Niels L. Bracher, Jerry M. Huang, Peter D. Kvam, Stefan T. Radev",
+      "categories": "stat.ML cs.AI cs.LG",
+      "abstract": "A central challenge in using large language models (LLMs) as synthetic participants is determining which inferences their responses can support. We introduce a general measurement framework that combines generative cognitive models, amortized Bayesian inference, and adaptive experimental design. It enables efficient assessment of reliability, human-likeness of inferred preferences, and cross-task consistency. Comparing valuations of risky and delayed rewards in 924 humans and five LLMs, we find that synthetic responses are more predictable, but exhibit markedly lower variance in risk attitudes and much shallower temporal discounting. Profile prompting shifts typical preferences but recovers little of the diversity observed in humans. Providing cross-task response histories does little to recover the human association between risk tolerance and patience. Finally, adaptive querying achieves low estimation error with 50-75% fewer trials. Our framework provides a basis for building benchmarks that can be expanded across experimental paradigms and reused as models evolve.",
+      "published": "2026-12-21T20:33:21Z",
+      "score": 2.9165890216827393,
+      "url": "https://arxiv.org/abs/2612.35815"
+    },
+    {
+      "id": "2612.35735",
+      "title": "Towards a Broad View on Meaningful Data Context for Agentic AI",
+      "authors": "Ralph Foorthuis",
+      "categories": "cs.AI cs.DB cs.IR",
+      "abstract": "Large Language Models have introduced powerful capabilities for developing AI agents that are able to reason and operate autonomously. However, they also come with non-deterministic, unpredictable and hallucinatory behavior and do not have knowledge of the specific data sources or of other characteristics of the organizational setting. This study introduces a broad perspective on meaningful data-related context that grounds AI agents in the setting they operate in. The theoretical view features three levels of data context, namely 1) raw data, 2) metadata and prepped data, and 3) contextualized data. In addition, three context management patterns are introduced, i.e. the top-down, bottom-up and self-managed patterns.",
+      "published": "2026-12-21T19:44:54Z",
+      "score": 2.689204216003418,
+      "url": "https://arxiv.org/abs/2612.35735"
+    },
+    {
+      "id": "2612.37099",
+      "title": "Simulated Students, Real Standards: Evaluating Survey Responses Generated by 23 Large Language Models",
+      "authors": "Ze Wang",
+      "categories": "stat.AP cs.CL stat.ME",
+      "abstract": "Large language models (LLMs) are increasingly proposed as simulated respondents for piloting and evaluating psychological and educational measures, and their outputs are commonly assessed with psychometric procedures developed for human samples. We examined standard diagnostic procedures by comparing the responses of 82,800 simulated students to the 24-item Classroom Engagement Inventory, generated by 23 LLMs (3,600 per LLM), with those of 3,550 real students in Grades 4-12. Under ordinal weighted least squares (WLSMV), the responses of 19 LLMs yielded unconstrained Heywood cases after sparse categories were collapsed, yet 13 LLMs met change-in-fit criteria for scalar invariance with real students; under robust maximum likelihood (MLR), none did, and Savalei's robust categorical fit indices were undefined for 19 LLMs. A cluster-grouped classifier distinguished every LLM's responses from real students' almost perfectly (area under the curve = .989 to 1.000), and it distinguished every LLM's responses from uniform random responses almost perfectly (.997 to 1.000). In generalizability analyses, the generating LLM accounted for 27% of standardized item-score variance, more than three times the student-profile share, and 20 replicates from one LLM yielded generalizability and dependability coefficients of .66 and .21 for profile means, which index precision around the average of the LLMs, not accuracy. In matrix permutation regressions, item-text similarity added little to real item correlations in predicting simulated ones; with items permuted within their factors, the increments were small, and one of 13 remained statistically significant after correction for multiple tests. Concordance among six fidelity criteria, anchored between a real-sample ceiling and null floors, was only moderate (Kendall's W = .41). We propose five standards for evaluating simulated survey data.",
+      "published": "2026-12-18T19:49:57Z",
+      "score": 2.6279494762420654,
+      "url": "https://arxiv.org/abs/2612.37099"
+    }
+  ]
+}

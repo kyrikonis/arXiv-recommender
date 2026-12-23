@@ -1,57 +1,57 @@
 {
-  "day": "2026-12-22",
+  "day": "2026-12-23",
   "model": "cross-encoder/ms-marco-MiniLM-L6-v2, fine-tuned, 3-seed ensemble",
-  "candidates": 1486,
+  "candidates": 801,
   "papers": [
     {
-      "id": "2612.33417",
-      "title": "DeepVisualMath: Comprehensive Evaluation of Visual Mathematical Reasoning in Large Multimodal Models",
-      "authors": "Azmine Toushik Wasi, Wahid Faisal, Mohammed Eunus Ali, Md Rizwan Parvez",
-      "categories": "cs.CV cs.AI cs.CL cs.LG",
-      "abstract": "Visual mathematical reasoning requires integrating visual evidence with mathematical concepts, yet its evaluation in multimodal large language models (MLLMs) remains fragmented across benchmarks targeting limited domains and skills. We introduce DeepVisualMath, a unified benchmark and evaluation framework for holistic assessment of visual mathematical reasoning. The benchmark comprises 10,298 questions, organized into 7 categories, 18 subcategories, and 80 tasks, spanning applied sciences, continuous mathematics, relational geometry across dimensions, discrete mathematics and formal logic, plane geometry, contextual mathematics, and solid geometry. Beyond the benchmark, we provide an automated curation pipeline, a reproducible evaluation harness, and an automated error analysis framework for detailed diagnosis across the task hierarchy. Evaluation of 10 MLLMs reveals substantial and uneven performance gaps: across models scored on all questions, overall accuracy ranges from 15.50% to 51.36%, and the strongest model trails high school students by 34.38 points. Performance also varies markedly across mathematical domains; the leading model achieves 70.94% in continuous mathematics but only 13.89% on physics-grounded applied problems, highlighting limitations obscured by aggregate scores. These findings demonstrate that strong performance in one mathematical domain does not imply broad visual mathematical competence. DeepVisualMath provides a systematic foundation for evaluating these capabilities and identifying priorities for improving mathematical reasoning grounded in visual evidence.",
-      "published": "2026-12-20T15:56:27Z",
-      "score": 3.3872458934783936,
-      "url": "https://arxiv.org/abs/2612.33417"
+      "id": "2612.36309",
+      "title": "Use, but Verify: The Promise and Limits of AI in Psychological Research",
+      "authors": "Fernando Marmolejo-Ramos, Sergio Rojas-Galeano, Julian Tejada",
+      "categories": "cs.AI stat.ME",
+      "abstract": "Large language models (LLMs) are entering every stage of psychological research, but the evidence for what they do reliably is uneven. This narrative review examines four uses: sharpening construct definitions and supporting evidence synthesis; assisting data modelling, including work with sensitive data; reviewing one's own work and that of peers; and conducting research with varying degrees of autonomy. Independent evaluations show that LLM-based literature search agents extract data at close to human accuracy (81.4% against 86.7% in one psychological review) but retrieve with low sensitivity (25.5% to 69.2% against 92.3% to 98.0% for conventional searching). Embedding-based methods that detect construct overlap and predict item correlations from text are the best-validated contribution to scale development. Conversational \"vibe modelling\" supports exploratory, Socratic model-building but carries a risk of unreported analytic flexibility. For sensitive data, asking an LLM to write simulation code from metadata is more defensible than asking it to emit synthetic rows or uploading data to cloud synthesisers. LLM review comments overlap with human reviewers' about as often as two humans overlap, yet most publishers and funders still prohibit uploading confidential manuscripts. Autonomous \"AI Scientist\" systems have produced one manuscript that cleared peer review at a conference workshop, but they often fail under independent evaluation and score near the floor in a recent multi-system benchmark. The evidence supports a human-directed model in which the researcher sets the structure, the AI drafts checkable components and the researcher verifies them. This model fits Monte Carlo simulation studies particularly well because the truth is known. A ten-point checklist is provided.",
+      "published": "2026-12-22T05:21:21Z",
+      "score": 3.3554837703704834,
+      "url": "https://arxiv.org/abs/2612.36309"
     },
     {
-      "id": "2612.34128",
-      "title": "A Data-Centric Perspective on the Lifecycle of Large Language Models",
-      "authors": "Jun Rao, Xuebo Liu, Haotian Yan, Junjie Shen, Haosi Mo, Yanghaopeng Dong, Zihao Yan, Ziyi Wang, Zhilin Li, Xiaojun Meng, Zixiong Yu, Liqun Deng, Jiansheng Wei, Yunhe Wang, Min Zhang",
-      "categories": "cs.CL",
-      "abstract": "Data decisions shape every stage of large language model (LLM) development, from pretraining corpora to the external context retrieved during inference. This survey organizes data-centric LLM research around three operational questions: what data resources or environments are available, how examples are created or selected, and how the model consumes them. These questions define a three-tier framework comprising Data Substrates, Data Creation and Selection, and Data Ingestion Strategies. We apply this framework across pretraining, post-training, reasoning, safety, and agentic systems, clarifying boundary distinctions such as subset selection versus training-time sampling and dataset construction versus query-time retrieval. Synthesizing the literature reveals four recurring shifts: data utility is increasingly model-conditional rather than static; automated synthesis relocates human expertise from instance-level annotation to task specification and verification; agentic workflows expand data substrates from static trajectories to executable environments; and data optimization extends beyond parameter training into adaptive inference-time retrieval and candidate selection. Source-linked decision matrices summarize applicability conditions, trade-offs, and failure modes across each tier, providing a structured reference for comparing data interventions and designing end-to-end LLM pipelines. The accompanying repository is available at https://github.com/raojay7/Awesome-LLMs-Data-AI.",
-      "published": "2026-12-21T06:34:56Z",
-      "score": 3.339993476867676,
-      "url": "https://arxiv.org/abs/2612.34128"
+      "id": "2612.35952",
+      "title": "Geometric Deep Learning for Molecular Modelling and Design",
+      "authors": "Chaitanya K. Joshi",
+      "categories": "cs.LG cs.AI",
+      "abstract": "Molecules are the foundations of biological life and physical materials. Computational modelling of molecular behaviour remains a grand challenge as molecules span a spectrum of complexity: from periodic crystals to non-periodic biomolecules; from small drug-like molecules to massive proteins; and from data-rich to data-scarce domains. Despite this diversity, all molecular systems share fundamental building blocks: atoms and their interactions in 3D space governed by physical laws. This thesis develops Geometric Deep Learning models that leverage these shared principles to advance molecular modelling. The first part establishes unified foundations for molecular representation learning and generative modelling. I introduce the Geometric Weisfeiler-Leman Test (GWL), a mathematical framework that characterizes the expressive power of invariant and equivariant Graph Neural Networks, and offers mechanistic insights into how they distinguish 3D molecular structures. Building on these insights, I introduce the All-atom Diffusion Transformer (ADiT), a unified generative architecture that models both periodic crystals and non-periodic molecules. ADiT shows that joint training across diverse datasets enables scaling capabilities analogous to large language models, achieving state-of-the-art performance across molecular generation benchmarks. The second part introduces gRNAde, a structure-conditioned RNA language model for inverse design that addresses the limited data and inherent flexibility of RNA molecules. Validated through wet lab experiments, gRNAde outperforms physics-based methods and achieves human expert-level accuracy in pseudoknotted RNA design while remaining fully automated and scalable. Most notably, gRNAde generates functional RNA enzymes that are evolutionarily distant from known sequences, opening new avenues for designing RNA structures with programmable functions.",
+      "published": "2026-12-21T22:32:58Z",
+      "score": 3.2203128337860107,
+      "url": "https://arxiv.org/abs/2612.35952"
     },
     {
-      "id": "2612.32329",
-      "title": "Parametric Studio: Interactive Parameter-Space Exploration for Understanding Large Language Models",
-      "authors": "Doyun Kim, Seonghyeon Cho, Dongjun Kim, Giyoon Jang, Sihyeon Lee, Chanwoo Kim, Jiwoo Kum, Chanjun Park",
-      "categories": "cs.CL",
-      "abstract": "Large Language Models (LLMs) have demonstrated remarkable capabilities across a wide range of tasks, yet exploring how these capabilities are internally represented remains challenging. Recent advances in parameter-space analysis suggest that specific capabilities are associated with localized parameter regions, but existing analyses are largely conducted through offline scripts and static visualizations, limiting interactive exploration of internal capability representations. We present Parametric Studio, an interactive system for exploring, visualizing, and controlling LLMs at the parameter level. The system integrates capability-specific region localization, prompt-dependent runtime analysis, comparison across models and capabilities, and knob-based intervention into a unified interface. Through demonstration scenarios, we show that Parametric Studio turns offline parameter-space analysis into a practical exploratory workflow for comparing regions across diverse capabilities, inspecting prompt-dependent internal patterns, and testing how parameter-level interventions affect model behavior. A demo video is available at https://youtu.be/_40l3TLyZ0o.",
-      "published": "2026-12-19T15:49:53Z",
-      "score": 2.8859710693359375,
-      "url": "https://arxiv.org/abs/2612.32329"
+      "id": "2612.35815",
+      "title": "A Bayesian Framework for Evaluating Large Language Models as Synthetic Participants",
+      "authors": "Konstantina Sokratous, Niels L. Bracher, Jerry M. Huang, Peter D. Kvam, Stefan T. Radev",
+      "categories": "stat.ML cs.AI cs.LG",
+      "abstract": "A central challenge in using large language models (LLMs) as synthetic participants is determining which inferences their responses can support. We introduce a general measurement framework that combines generative cognitive models, amortized Bayesian inference, and adaptive experimental design. It enables efficient assessment of reliability, human-likeness of inferred preferences, and cross-task consistency. Comparing valuations of risky and delayed rewards in 924 humans and five LLMs, we find that synthetic responses are more predictable, but exhibit markedly lower variance in risk attitudes and much shallower temporal discounting. Profile prompting shifts typical preferences but recovers little of the diversity observed in humans. Providing cross-task response histories does little to recover the human association between risk tolerance and patience. Finally, adaptive querying achieves low estimation error with 50-75% fewer trials. Our framework provides a basis for building benchmarks that can be expanded across experimental paradigms and reused as models evolve.",
+      "published": "2026-12-21T20:33:21Z",
+      "score": 2.9165890216827393,
+      "url": "https://arxiv.org/abs/2612.35815"
     },
     {
-      "id": "2612.34982",
-      "title": "From Data to Physics to Emergence: A Three-Tier Taxonomy of Artificial Intelligence",
-      "authors": "Feng Gao, Yuelong Zhu",
-      "categories": "cs.AI",
-      "abstract": "Contemporary artificial intelligence (AI) spans distinct paradigms -- large language models learning statistical patterns from data, physics-guided systems embedding natural laws, and whole-brain emulations replicating biological neural architecture -- yet existing taxonomies classify systems by capability, mechanism, or domain, overlooking the ontological source of intelligence. We propose a three-tier taxonomy by epistemic foundation: Data Intelligence (statistical correlation), Physical Intelligence (causal laws), and Emergent Intelligence (structural construction from biologically faithful architecture). We formulate the testable hypothesis that Tiers 1 and 2 share a paradigm-bound ceiling: Data Intelligence exhibits strong probabilistic bias toward its training distribution, while Physical Intelligence, even when discovering equations within a predefined operator space, remains bounded by its encoded theoretical vocabulary rather than originating paradigm-level frameworks. Tier 3 is exemplified by a digital Drosophila brain emulation built on the FlyWire connectome. Without synaptic weight training in the brain model, it matches 91% of 164 empirically tested sensorimotor circuit predictions; coupled to a biomechanical body with pre-trained locomotion controllers, it produces walking, grooming, and feeding without task-specific brain reinforcement learning. These results show that functional circuit competence can emerge from biological architecture rather than task-specific brain programming. Independent embodied graph-controller benchmarks confirm that the intact connectome markedly outperforms degree-preserving rewired and random graphs, verifying that specific wiring topology carries functional information. This taxonomy provides a conceptual foundation for understanding AI limitations and convergence pathways toward artificial general intelligence.",
-      "published": "2026-12-21T15:11:41Z",
-      "score": 2.8038461208343506,
-      "url": "https://arxiv.org/abs/2612.34982"
+      "id": "2612.35735",
+      "title": "Towards a Broad View on Meaningful Data Context for Agentic AI",
+      "authors": "Ralph Foorthuis",
+      "categories": "cs.AI cs.DB cs.IR",
+      "abstract": "Large Language Models have introduced powerful capabilities for developing AI agents that are able to reason and operate autonomously. However, they also come with non-deterministic, unpredictable and hallucinatory behavior and do not have knowledge of the specific data sources or of other characteristics of the organizational setting. This study introduces a broad perspective on meaningful data-related context that grounds AI agents in the setting they operate in. The theoretical view features three levels of data context, namely 1) raw data, 2) metadata and prepped data, and 3) contextualized data. In addition, three context management patterns are introduced, i.e. the top-down, bottom-up and self-managed patterns.",
+      "published": "2026-12-21T19:44:54Z",
+      "score": 2.689204216003418,
+      "url": "https://arxiv.org/abs/2612.35735"
     },
     {
-      "id": "2612.33962",
-      "title": "MedDoX: Multi-Agent Experience Learning for Document-Grounded Clinical Reasoning",
-      "authors": "Siqing Li, Luming Yang, Yixia Li, Hong-Yu Zhou, Guanhua Chen",
-      "categories": "cs.CL cs.MA",
-      "abstract": "Although large language models (LLMs) achieve impressive performance on medical question answering, real-world clinical reasoning requires integrating external documents, yet fine-tuning and snippet-based retrieval methods fail to provide sufficient contextual information. We propose MedDoX, an agentic framework that transforms medical documents into an expandable repository of reasoning experience. Inspired by human medical learning, we view a multi-agent system as a self-evolving experience synthesis engine, to simulate progressive learning from target documents. The resulting structured experiences are evidence-grounded and directly reusable as in-context learning exemplars, enabling plug-and-play adaptation of any foundation model without parameter updates. Experimental results on rare-disease clinical guideline benchmark show consistent improvements across both open-source and commercial models: Qwen3.5-9B achieves a 10.43 pp Top-1 accuracy absolute gain on the subset of RareArena, surpassing GPT-4o by 9.01 pp, while GPT-4o further improved by +16.2% and GPT-5.2 by +7.4% relatively. MedDoX also demonstrated its performance on CMExam and MedQA in evidence-based experiments. These results show that experience learning offers a scalable mechanism for integrating evolving knowledge into LLMs for reliable reasoning.",
-      "published": "2026-12-21T04:05:22Z",
-      "score": 2.7860727310180664,
-      "url": "https://arxiv.org/abs/2612.33962"
+      "id": "2612.37099",
+      "title": "Simulated Students, Real Standards: Evaluating Survey Responses Generated by 23 Large Language Models",
+      "authors": "Ze Wang",
+      "categories": "stat.AP cs.CL stat.ME",
+      "abstract": "Large language models (LLMs) are increasingly proposed as simulated respondents for piloting and evaluating psychological and educational measures, and their outputs are commonly assessed with psychometric procedures developed for human samples. We examined standard diagnostic procedures by comparing the responses of 82,800 simulated students to the 24-item Classroom Engagement Inventory, generated by 23 LLMs (3,600 per LLM), with those of 3,550 real students in Grades 4-12. Under ordinal weighted least squares (WLSMV), the responses of 19 LLMs yielded unconstrained Heywood cases after sparse categories were collapsed, yet 13 LLMs met change-in-fit criteria for scalar invariance with real students; under robust maximum likelihood (MLR), none did, and Savalei's robust categorical fit indices were undefined for 19 LLMs. A cluster-grouped classifier distinguished every LLM's responses from real students' almost perfectly (area under the curve = .989 to 1.000), and it distinguished every LLM's responses from uniform random responses almost perfectly (.997 to 1.000). In generalizability analyses, the generating LLM accounted for 27% of standardized item-score variance, more than three times the student-profile share, and 20 replicates from one LLM yielded generalizability and dependability coefficients of .66 and .21 for profile means, which index precision around the average of the LLMs, not accuracy. In matrix permutation regressions, item-text similarity added little to real item correlations in predicting simulated ones; with items permuted within their factors, the increments were small, and one of 13 remained statistically significant after correction for multiple tests. Concordance among six fidelity criteria, anchored between a real-sample ceiling and null floors, was only moderate (Kendall's W = .41). We propose five standards for evaluating simulated survey data.",
+      "published": "2026-12-18T19:49:57Z",
+      "score": 2.6279494762420654,
+      "url": "https://arxiv.org/abs/2612.37099"
     }
   ]
 }
