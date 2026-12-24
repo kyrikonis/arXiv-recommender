@@ -1,0 +1,57 @@
+{
+  "day": "2026-12-24",
+  "model": "cross-encoder/ms-marco-MiniLM-L6-v2, fine-tuned, 3-seed ensemble",
+  "candidates": 714,
+  "papers": [
+    {
+      "id": "2612.39083",
+      "title": "Explainable AI for Scientific Discovery",
+      "authors": "Susana Nunes, Catia Pesquita",
+      "categories": "cs.AI",
+      "abstract": "Artificial intelligence is used across the natural sciences, yet discovery demands more than accurate prediction: it calls for explanations that expose mechanisms and guide what to test next. This survey reviews 110 studies (2021-2025) and introduces a two-dimensional taxonomy linking four discovery goals (hypothesis generation, validation, candidate prioritization, and experimental design) with three methodological families distinguished by how they use scientific knowledge. The synthesis reveals an emphasis on hypothesis generation and attribution-based methods, with little work on interpretable experimental design or prospective validation of explanations. The taxonomy exposes methodological gaps and provides a framework for analyzing AI-driven discovery systems.",
+      "published": "2026-12-23T13:24:43Z",
+      "score": 3.357342481613159,
+      "url": "https://arxiv.org/abs/2612.39083"
+    },
+    {
+      "id": "2612.38943",
+      "title": "Assessing consciousness during text processing: Neural correlates of the J-space in large language models",
+      "authors": "Pierre Orhan, Laurent Bonnasse-Gahot, Lina Jeantin, Alexis Thual, Bertrand Thirion, Laurent Cohen, Lionel Naccache, Stanislas Dehaene",
+      "categories": "q-bio.NC cs.AI",
+      "abstract": "When we attend to a story, which brain operations unfold unconsciously, and which encode the current content of our consciousness? To address this issue, we evaluated the neural correlates of the J-space, a subframe of large language models (LLMs) which contains reportable contents. We tested the hypothesis that the J-space is analogous to the conscious Global Neuronal Workspace (GNW) thought to underlie conscious processing in humans. During fMRI, while participants heard or read naturalistic stories, J-space activity predicted activation in a broad associative cortical network including angular gyrus and intraparietal cortex, prefrontal cortex and precuneus, regions expected to be at the core of the GNW. J space activity captured unique variance, beyond other predictors for auditory, visual, phonological, lexical, syntactic and semantic operations. Across 24 recent models, greater expertise led to a larger J-space-to-brain correlation. Thus, recent LLMs incorporate a subframe analogous to the human GNW network.",
+      "published": "2026-12-23T12:03:00Z",
+      "score": 2.3244943618774414,
+      "url": "https://arxiv.org/abs/2612.38943"
+    },
+    {
+      "id": "2612.38135",
+      "title": "Massively Collaborative Mathematics in the AI Era: Open Communities as a Path to the Frontier",
+      "authors": "Our Goldbach",
+      "categories": "cs.AI cs.LO",
+      "abstract": "AI now writes formal proofs, and laboratories and single experts have proved major theorems with it. What can people prove together with AI? Our Goldbach is an open community in which anyone can take part with an AI system of their own, a proof checker alone decides which proofs to accept, and a public library lets others build on them. In its first 27 days more than 1,200 accounts took part. Our community proved the Corrádi-Kátai conjecture, open since 1969. Chen proved in 1973 that every sufficiently large even number is a prime plus a number with at most two prime factors, known as \"1+2\"; our community proved it for every even number from 4 on. Both proofs build on the generalized Riemann hypothesis, for which one expert had released a formal proof. For polynomials of large degree over the field with two elements, our community proved Goldbach's conjecture itself. The results reach beyond number theory: in combinatorics our community proved the Fon-Der-Flaass conjecture, in analysis it settled the uniqueness of ground states of the Thomas-Fermi-Choquard equation, and on nine further problems it improved the best known bounds. Within these 27 days it also settled seven further conjectures and open questions posed by others, among them a conjecture of 2003 on quantum walks. One member's only proof, a lemma beneath the Corrádi-Kátai theorem, now supports 580 later proofs. These results show that open communities are a path to the frontier of mathematics in the AI era, alongside laboratories and leading experts, because the work of many people becomes one achievement and whoever comes next continues from it.",
+      "published": "2026-12-23T01:23:26Z",
+      "score": 1.8485723733901978,
+      "url": "https://arxiv.org/abs/2612.38135"
+    },
+    {
+      "id": "2612.39005",
+      "title": "High-Energy Astrophysical Tests of Lorentz Symmetry",
+      "authors": "Rafael Alves Batista",
+      "categories": "astro-ph.HE gr-qc hep-ph",
+      "abstract": "High-energy cosmic messengers, such as gamma rays, neutrinos, and cosmic rays, have become indispensable tools for probing fundamental physics, providing a natural laboratory that far exceeds the reach of terrestrial particle accelerators. Owing to their extreme energies and vast propagation baselines, which can amplify tiny Planck-scale effects, these messengers offer some of the most promising avenues for testing theories of quantum gravity and for exploring the nature of spacetime itself. In this review, I present a critical synthesis of current constraints on deviations from Lorentz invariance, with emphasis on propagation-based observables such as modified interaction thresholds and time-of-flight effects. Particular attention is devoted to astrophysical uncertainties that may affect the interpretation of these observations, and to what these constraints reveal about the viability of detecting quantum-gravity--induced modifications to spacetime symmetries.",
+      "published": "2026-12-23T12:39:48Z",
+      "score": 1.8078564405441284,
+      "url": "https://arxiv.org/abs/2612.39005"
+    },
+    {
+      "id": "2612.39015",
+      "title": "Fusion of Molecular Experts: Large Language Models for Multi-Objective Photoswitch Design",
+      "authors": "Marcel König, Franziska S. -C. Lissel, Kristian Kersting, Michael A. Kraus, Dominik L. Michels",
+      "categories": "cs.LG physics.chem-ph",
+      "abstract": "Large language models (LLMs) can propose molecules, but it is unclear whether they can optimize several quantum-chemical properties at once when data are scarce and evaluations costly. We examine this for molecular solar thermal energy storage, where photoswitches must balance competing properties. In our Fusion of Molecular Experts (FoME) framework, one LLM per property generates azobenzene-based photoswitches; experts are coupled through a preference-weighted fitness and iteratively fine-tuned on quantum-chemical feedback. This feedback comes from a pipeline built on the AIQM3 neural-network potential, which we benchmark against density functional theory and experimental data. Across six experiments, prompting alone yields valid, novel structures but no property shift. Iterative fine-tuning shifts property distributions with proprietary and open-weight models, raising the median activation barrier, which governs the storage lifetime, by 2.95 and 5.65 kcal/mol, respectively. With two experts, FoME raises the joint fitness of activation barrier and energy density under all tested preference vectors and produces diverse pools of novel candidates that can be coarsely steered towards a chosen region of the Pareto front. The loop also enriches subclasses whose barriers the pipeline overestimates, and gradually loses uniqueness. These results show how LLM-driven multi-objective design can be made to work with scarce data and expensive oracles, and identify the calibration coverage of the quantum-chemical oracle as its main limitation.",
+      "published": "2026-12-23T12:44:42Z",
+      "score": 1.7094634771347046,
+      "url": "https://arxiv.org/abs/2612.39015"
+    }
+  ]
+}
