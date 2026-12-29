@@ -1,0 +1,57 @@
+{
+  "day": "2026-12-29",
+  "model": "cross-encoder/ms-marco-MiniLM-L6-v2, fine-tuned, 3-seed ensemble",
+  "candidates": 1306,
+  "papers": [
+    {
+      "id": "2612.42902",
+      "title": "What machine learning contributes to quantum computing",
+      "authors": "Yanjun Ji, Dennis Willsch, Marco Roth, David A. Kreplin, Kristel Michielsen",
+      "categories": "quant-ph cs.LG",
+      "abstract": "The field of machine learning has developed methods that use data to guide search and decisions. The field of quantum computing faces search and decision problems in designing circuits, operating devices and interpreting measurements. This review connects the two fields by examining when machine learning can make a quantum computation more reliable or less costly. To go beyond the descriptive summaries that large language models (LLMs) can readily produce, we examine whether reported gains come from better information or from better use of the same information. We find that some learned rules have interpreted the same experimental data more accurately than competitive conventional methods, although the overall benefit of machine learning often remains uncertain because many comparisons omit costs or stronger alternatives. Machine learning can approach the accuracy limit set by the available information, but raising this limit takes better information or a change to the computation. Looking ahead, we explore quantum computations designed not only to solve the problem at hand but also to inform later computations and to run reliably with less information.",
+      "published": "2026-12-26T16:01:35Z",
+      "score": 4.5480546951293945,
+      "url": "https://arxiv.org/abs/2612.42902"
+    },
+    {
+      "id": "2612.42099",
+      "title": "Quantum Machine Learning: Promise, Reality, and Roadmap",
+      "authors": "Mostafizur Rahaman Laskar, Sajad Daei, Gabor Fodor, Mikael Skoglund",
+      "categories": "quant-ph",
+      "abstract": "Quantum machine learning (QML) addresses learning tasks such as classification, forecasting, generative modelling, and decision-making using the laws of quantum mechanics. Whether it can perform such tasks better than classical methods remains an open question. At present, QML does not replace classical machine learning tools, and no general practical advantage has been established. Progress requires rethinking the computational model itself, namely how data are accessed, which structure is exploited, and what is measured. In this article, we examine the conditions under which a quantum model can improve a learning task and the associated cost, from near-term machines to fault-tolerant quantum computers. The linearity of the Born rule, the sampling cost of measurement, the Holevo bound, decoherence, and concentration of measure determine the learning capability of a quantum model and its resource requirements. On this basis, we analyse data encoding, quantum linear algebra and its dequantisation, variational circuits, quantum kernels, reservoir computing, and generative models. We further review learning from quantum data and the use of classical machine learning in quantum technologies. Theoretical advances, numerical evidence, hardware demonstrations, and applications are reported, and selected experiments are discussed together with their classical baselines. Particular attention is given to the conditions for quantum-enhanced learning, such as few training samples, constrained parameter budgets, structured data, data of quantum origin, and weak physical signals. Finally, we present a staged roadmap of QML algorithms, organised by hardware generation from noisy processors to fault-tolerant devices, which indicates where quantum benefits for learning are likely to appear.",
+      "published": "2026-12-25T12:31:06Z",
+      "score": 3.032437324523926,
+      "url": "https://arxiv.org/abs/2612.42099"
+    },
+    {
+      "id": "2612.44086",
+      "title": "Programmatic Reasoning with Structural Schema: A Unified Framework for Multi-Table Inference",
+      "authors": "Jialin Chen, Brandon A. Mayer, Mikhail Galkin, Sami Abu-El-Haija, Rex Ying, Bryan Perozzi",
+      "categories": "cs.LG",
+      "abstract": "Large language models (LLMs) have shown strong performance in single-table reasoning but struggle to generalize to multi-table scenarios due to schema heterogeneity, long input contexts, and the lack of structural awareness. We introduce StrucTab-R1, a schema-centric reasoning framework that decouples relational reasoning from raw data exposure. Our approach encodes relational databases as heterogeneous schema graphs, where tables, columns, and foreign-key constraints form distinct node and edge types, and employs a heterogeneous graph encoder with question-conditioned cross-attention pooling to distill compact, semantically grounded schema tokens. Rather than serializing table rows into the context, the LLM plans over the schema representation and emits a Chain-of-Execution: an executable reasoning trace that first identifies the relevant schema subgraph and then performs a sequence of composable tool-function calls (e.g., filter, join, aggregate). These calls are executed externally, with compact observations returned to support subsequent reasoning steps. This design confines the model's attention to relevant subgraphs, mitigating hallucinations in multi-hop join reasoning. To further improve reliability, we train the model with supervised traces followed by structure-aware reinforcement learning, where the reward jointly optimizes answer correctness, schema-region precision, and execution consistency. Experiments on single-table and multi-table benchmarks show that StrucTab-R1 improves execution accuracy over strong general-purpose and table-specialized LLMs and remains effective on large-schema settings where raw-context baselines fail.",
+      "published": "2026-12-28T01:24:36Z",
+      "score": 3.007863759994507,
+      "url": "https://arxiv.org/abs/2612.44086"
+    },
+    {
+      "id": "2612.43757",
+      "title": "Models and Their Worlds: Representation, Generation, and Biological Discovery",
+      "authors": "Andreas Bjerregaard",
+      "categories": "cs.LG cs.CL q-bio.GN",
+      "abstract": "When we fit a model to data, we build a mathematical world: a space of possible observations and the relationships between them. This thesis is about both building such worlds and using them to study biology. The first part concerns how models represent and generate data. Because latent geometry shapes the patterns a model can express, we develop a method for learning representations directly on chosen manifolds. For genomic sequences, we design attention mechanisms that let long DNA queries draw on aligned relatives across species. For discrete diffusion language models, we learn a lightweight joint distribution over missing tokens so parallel generation stays coherent in fewer steps, giving nearly a twofold speedup in practice. The second part uses trained models as scientific instruments. Following decoder gradients lets us trace gene-expression changes across cell states, embryonic development, and cancer survival risk, and we test whether the risk-linked genes hold up in independent patient cohorts. Finally, we benchmark genomic models on DNA design and find that accurate average predictions can mask weak performance on the cell-type differences and genetic interactions that design requires.",
+      "published": "2026-12-24T18:59:41Z",
+      "score": 2.8650360107421875,
+      "url": "https://arxiv.org/abs/2612.43757"
+    },
+    {
+      "id": "2612.42926",
+      "title": "Understanding and Improving LLM Reasoning Reliability in Multimodal Geometry Proofs",
+      "authors": "Junyi Liu, Stanley Kok",
+      "categories": "cs.CL cs.AI",
+      "abstract": "Large language models (LLMs) have shown promising capabilities in mathematical reasoning, yet their reliability remains challenging due to reasoning failures in generated proofs. Geometry proof tasks further amplify this challenge as they require multimodal understanding of diagrams and texts and logically consistent intermediate reasoning. In this work, we first analyze LLM-generated geometry proofs to characterize recurring reasoning failure patterns and then develop a verification framework that integrates multimodal grounding with symbolic reasoning. The framework transforms diagram-text inputs into grounded symbolic representations, performs deductive reasoning, and provides reasoning trajectories as structured feedback for proof revision. Experimental results demonstrate improved accuracy and consistency of LLM-generated proofs, highlighting the potential of verification-oriented approaches for reliable generative AI reasoning.",
+      "published": "2026-12-26T16:50:40Z",
+      "score": 2.802339553833008,
+      "url": "https://arxiv.org/abs/2612.42926"
+    }
+  ]
+}
