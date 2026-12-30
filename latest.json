@@ -1,57 +1,57 @@
 {
-  "day": "2026-12-29",
+  "day": "2026-12-30",
   "model": "cross-encoder/ms-marco-MiniLM-L6-v2, fine-tuned, 3-seed ensemble",
-  "candidates": 1306,
+  "candidates": 631,
   "papers": [
     {
-      "id": "2612.42902",
-      "title": "What machine learning contributes to quantum computing",
-      "authors": "Yanjun Ji, Dennis Willsch, Marco Roth, David A. Kreplin, Kristel Michielsen",
-      "categories": "quant-ph cs.LG",
-      "abstract": "The field of machine learning has developed methods that use data to guide search and decisions. The field of quantum computing faces search and decision problems in designing circuits, operating devices and interpreting measurements. This review connects the two fields by examining when machine learning can make a quantum computation more reliable or less costly. To go beyond the descriptive summaries that large language models (LLMs) can readily produce, we examine whether reported gains come from better information or from better use of the same information. We find that some learned rules have interpreted the same experimental data more accurately than competitive conventional methods, although the overall benefit of machine learning often remains uncertain because many comparisons omit costs or stronger alternatives. Machine learning can approach the accuracy limit set by the available information, but raising this limit takes better information or a change to the computation. Looking ahead, we explore quantum computations designed not only to solve the problem at hand but also to inform later computations and to run reliably with less information.",
-      "published": "2026-12-26T16:01:35Z",
-      "score": 4.5480546951293945,
-      "url": "https://arxiv.org/abs/2612.42902"
+      "id": "2612.46786",
+      "title": "Step-Opt++: Evolutionary Data Synthesis and Solver-Verified Learning for LLM-Based Optimization Modeling",
+      "authors": "Junran Pan, Yang Wu, Yifan Zhang, Yang Huang, Ning Xu, Jian Cheng",
+      "categories": "cs.AI",
+      "abstract": "Large Language Models have been increasingly applied to automated optimization modeling in Operations Research. However, three challenges limit their reliability on complex tasks: 1) existing training corpora are dominated by structurally simple formulations and offer limited exposure to problems involving intricate logical couplings, mixed-integer variables, or nonlinear terms; 2) generated solver code frequently executes without error yet silently deviates from the intended specification, a class of semantic failures that standard execution-based validation cannot detect; and 3) reinforcement learning from solver feedback receives little positive signal on hard problems, for which a group of sampled solutions rarely contains a correct one. We propose Step-Opt++, a framework that addresses these issues by learning only from verified experience, at the level of both data generation and policy training. An Evolutionary Data Synthesis mechanism, governed by a meta-controller Planner, evolves a small seed pool into a structurally diverse corpus through targeted strategies that progressively introduce complex modeling elements. A Dual-Reflector then verifies both problem descriptions and solver implementations, filtering out instances that are executable yet semantically misaligned. On the resulting corpus, the model is warmed up by supervised fine-tuning and then refined with Self-Imitation GRPO, which locally repairs failed rollouts by resampling from execution-guided truncation points and imitates solver-verified fixes with difficulty-aware weights, distilling solutions discovered through local search and solver feedback into single-pass generation. Experiments on seven benchmarks show that Step-Opt++ built on Qwen3-8B attains an average accuracy of 81.76%, compared with 70.24% for the state-of-the-art specialized baseline.",
+      "published": "2026-12-29T15:20:21Z",
+      "score": 3.0812606811523438,
+      "url": "https://arxiv.org/abs/2612.46786"
     },
     {
-      "id": "2612.42099",
-      "title": "Quantum Machine Learning: Promise, Reality, and Roadmap",
-      "authors": "Mostafizur Rahaman Laskar, Sajad Daei, Gabor Fodor, Mikael Skoglund",
-      "categories": "quant-ph",
-      "abstract": "Quantum machine learning (QML) addresses learning tasks such as classification, forecasting, generative modelling, and decision-making using the laws of quantum mechanics. Whether it can perform such tasks better than classical methods remains an open question. At present, QML does not replace classical machine learning tools, and no general practical advantage has been established. Progress requires rethinking the computational model itself, namely how data are accessed, which structure is exploited, and what is measured. In this article, we examine the conditions under which a quantum model can improve a learning task and the associated cost, from near-term machines to fault-tolerant quantum computers. The linearity of the Born rule, the sampling cost of measurement, the Holevo bound, decoherence, and concentration of measure determine the learning capability of a quantum model and its resource requirements. On this basis, we analyse data encoding, quantum linear algebra and its dequantisation, variational circuits, quantum kernels, reservoir computing, and generative models. We further review learning from quantum data and the use of classical machine learning in quantum technologies. Theoretical advances, numerical evidence, hardware demonstrations, and applications are reported, and selected experiments are discussed together with their classical baselines. Particular attention is given to the conditions for quantum-enhanced learning, such as few training samples, constrained parameter budgets, structured data, data of quantum origin, and weak physical signals. Finally, we present a staged roadmap of QML algorithms, organised by hardware generation from noisy processors to fault-tolerant devices, which indicates where quantum benefits for learning are likely to appear.",
-      "published": "2026-12-25T12:31:06Z",
-      "score": 3.032437324523926,
-      "url": "https://arxiv.org/abs/2612.42099"
+      "id": "2612.46433",
+      "title": "From Suppression to Navigation: Understanding and Designing for Situated LLM Sycophancy",
+      "authors": "Yuchen Wu, Yumeng Wang, Yi Evie Zhang, Ge Wang",
+      "categories": "cs.HC cs.AI",
+      "abstract": "Large language models (LLMs) exhibit sycophancy, prioritizing agreement with users over accurate or critical engagement. While prior work has identified diverse sycophancy subtypes and shown that user reception varies, how users differentially evaluate distinct subtypes and what factors shape their divergent judgments remain understudied. We address these gaps by synthesizing ML, NLP, and HCI research into a taxonomy of seven sycophancy subtypes. Grounded in this taxonomy, we conducted a two-stage study with 14 active LLM users, combining storyboard interviews with hands-on interaction and co-design. We find that users experience sycophancy not as a static defect, but as an interactive boundary renegotiated across contexts by situated expectations. Beyond suppression, we identify design opportunities for navigating sycophancy by making model dispositions transparent, enabling actionable plurality, and supporting continuous behavioral calibration. Finally, we argue that these mechanisms should look beyond momentary user preferences, fostering critical reflection and preserving human agency in ongoing decisions.",
+      "published": "2026-12-29T11:36:07Z",
+      "score": 3.034038543701172,
+      "url": "https://arxiv.org/abs/2612.46433"
     },
     {
-      "id": "2612.44086",
-      "title": "Programmatic Reasoning with Structural Schema: A Unified Framework for Multi-Table Inference",
-      "authors": "Jialin Chen, Brandon A. Mayer, Mikhail Galkin, Sami Abu-El-Haija, Rex Ying, Bryan Perozzi",
-      "categories": "cs.LG",
-      "abstract": "Large language models (LLMs) have shown strong performance in single-table reasoning but struggle to generalize to multi-table scenarios due to schema heterogeneity, long input contexts, and the lack of structural awareness. We introduce StrucTab-R1, a schema-centric reasoning framework that decouples relational reasoning from raw data exposure. Our approach encodes relational databases as heterogeneous schema graphs, where tables, columns, and foreign-key constraints form distinct node and edge types, and employs a heterogeneous graph encoder with question-conditioned cross-attention pooling to distill compact, semantically grounded schema tokens. Rather than serializing table rows into the context, the LLM plans over the schema representation and emits a Chain-of-Execution: an executable reasoning trace that first identifies the relevant schema subgraph and then performs a sequence of composable tool-function calls (e.g., filter, join, aggregate). These calls are executed externally, with compact observations returned to support subsequent reasoning steps. This design confines the model's attention to relevant subgraphs, mitigating hallucinations in multi-hop join reasoning. To further improve reliability, we train the model with supervised traces followed by structure-aware reinforcement learning, where the reward jointly optimizes answer correctness, schema-region precision, and execution consistency. Experiments on single-table and multi-table benchmarks show that StrucTab-R1 improves execution accuracy over strong general-purpose and table-specialized LLMs and remains effective on large-schema settings where raw-context baselines fail.",
-      "published": "2026-12-28T01:24:36Z",
-      "score": 3.007863759994507,
-      "url": "https://arxiv.org/abs/2612.44086"
+      "id": "2612.46497",
+      "title": "Large Language Measurement: Stability and Validity in LLM-Assisted Text Coding",
+      "authors": "Margaret J. Foster",
+      "categories": "cs.CL cs.AI stat.ME",
+      "abstract": "Researchers increasingly use large language models (LLMs) to code text. However, validating the resulting data remains expensive and reintroduces the bottleneck of human attention. One solution to this scaling problem is to look for validation signals that do not require human annotation, such as consistency across coding runs and models. We test how informative these signals are in corpora that span medicine, law, and social sciences. We find that differences across documents and corpora account for considerably more variation in coding accuracy than differences across the five models we test. The corpora differ in features such as document length, technical vocabulary, and the judgment required to apply the coding scheme. How consistently a model extracts a label helps researchers identify labels that merit review. However, consistency is much less informative about the accuracy of a new dataset. We demonstrate the implications of LLM coding variability on a corpus of records of public investment in critical materials. By varying models and rules for evaluating consistency and stability, we produce 114 versions of a potential critical materials investment dataset. The resulting datasets differ in the estimated distribution of activities across the critical materials value chain and in the uncertainty around those estimates.",
+      "published": "2026-12-29T12:28:23Z",
+      "score": 2.8953540325164795,
+      "url": "https://arxiv.org/abs/2612.46497"
     },
     {
-      "id": "2612.43757",
-      "title": "Models and Their Worlds: Representation, Generation, and Biological Discovery",
-      "authors": "Andreas Bjerregaard",
-      "categories": "cs.LG cs.CL q-bio.GN",
-      "abstract": "When we fit a model to data, we build a mathematical world: a space of possible observations and the relationships between them. This thesis is about both building such worlds and using them to study biology. The first part concerns how models represent and generate data. Because latent geometry shapes the patterns a model can express, we develop a method for learning representations directly on chosen manifolds. For genomic sequences, we design attention mechanisms that let long DNA queries draw on aligned relatives across species. For discrete diffusion language models, we learn a lightweight joint distribution over missing tokens so parallel generation stays coherent in fewer steps, giving nearly a twofold speedup in practice. The second part uses trained models as scientific instruments. Following decoder gradients lets us trace gene-expression changes across cell states, embryonic development, and cancer survival risk, and we test whether the risk-linked genes hold up in independent patient cohorts. Finally, we benchmark genomic models on DNA design and find that accurate average predictions can mask weak performance on the cell-type differences and genetic interactions that design requires.",
-      "published": "2026-12-24T18:59:41Z",
-      "score": 2.8650360107421875,
-      "url": "https://arxiv.org/abs/2612.43757"
+      "id": "2612.46805",
+      "title": "Discovering explicit mechanics formulations with agentic AI",
+      "authors": "Chang Sun, Zhaoyang Hu, Daijun Hu, Hou Yi Chia, Wentao Yan",
+      "categories": "cs.CE cs.AI",
+      "abstract": "Discovering explicit formulations in mechanics requires determining which physical mechanisms govern a response and how to represent their interactions mathematically. This work investigates whether artificial intelligence (AI) agents can undertake these scientific tasks across eight diverse mechanics problems through a common process of inquiry. Drawing on established domain knowledge and high-fidelity numerical evidence, the agents autonomously conduct controlled numerical experiments to diagnose omitted mechanisms, derive distinct mathematical formulations ranging from analytical relations to coupled boundary-value problems and state-evolution laws, and delineate their limits of validity. The resulting explicit formulations substantially outperform classical approximations, rival or surpass recent specialized methods and approach or match the accuracy of simulation-based methods across multiple regimes. These findings suggest that the process of model discovery itself can generalize across diverse physical regimes, revealing the potential of agentic AI to transform computational science from solving prescribed problems to constructing reusable scientific knowledge.",
+      "published": "2026-12-29T15:33:30Z",
+      "score": 2.854170083999634,
+      "url": "https://arxiv.org/abs/2612.46805"
     },
     {
-      "id": "2612.42926",
-      "title": "Understanding and Improving LLM Reasoning Reliability in Multimodal Geometry Proofs",
-      "authors": "Junyi Liu, Stanley Kok",
-      "categories": "cs.CL cs.AI",
-      "abstract": "Large language models (LLMs) have shown promising capabilities in mathematical reasoning, yet their reliability remains challenging due to reasoning failures in generated proofs. Geometry proof tasks further amplify this challenge as they require multimodal understanding of diagrams and texts and logically consistent intermediate reasoning. In this work, we first analyze LLM-generated geometry proofs to characterize recurring reasoning failure patterns and then develop a verification framework that integrates multimodal grounding with symbolic reasoning. The framework transforms diagram-text inputs into grounded symbolic representations, performs deductive reasoning, and provides reasoning trajectories as structured feedback for proof revision. Experimental results demonstrate improved accuracy and consistency of LLM-generated proofs, highlighting the potential of verification-oriented approaches for reliable generative AI reasoning.",
-      "published": "2026-12-26T16:50:40Z",
-      "score": 2.802339553833008,
-      "url": "https://arxiv.org/abs/2612.42926"
+      "id": "2612.47078",
+      "title": "Shall be machined: A Framework for Reliable Generative AI over Industrial Governance Documentation",
+      "authors": "Dario Garigliotti, Bjarte Johansen, Jakob Vigerust Kallestad, Jan Arne Telle",
+      "categories": "cs.CL",
+      "abstract": "A highly increasing interest for exploiting Generative AI has placed large language models (LLMs) at the center of many current solutions to a variety of information access and cognitive offloading tasks. Although these models seem to exhibit advanced capabilities in solving many of these needs, the limitations of LLMs sustain a comparable level of research interest. The implications of these drawbacks extend to domains of application where the strict quality of the predictions generated by LLMs becomes crucial for risk-averse decision making. Within this space of problems, we propose a plug-and-play framework to study the performance of LLMs for a rich ensemble of prompting strategies when approaching self-supported question answering, aimed at reducing the exposure to the risk associated with subpar responses for highly sensitive decisions. A rigorous experimentation is carried out over a test collection of realistic cases from industrial governance documentation in energy domain, dedicatedly built for this work. We verify the tendency of LLMs to sufficiently align with persuasive statements, where sycophancy phenomena manifests as a double-edge sword. While it enables incorporating domain-specific external knowledge into an LLM to complement its powerful generative abilities, it also allows for undesired manipulation of the generated response, either malicious or unintentional. Additionally, we exploit self-reported LLM confidence to measure the correctness of an answer for a question and then approach its prediction during inference.",
+      "published": "2026-12-29T18:06:09Z",
+      "score": 2.8317906856536865,
+      "url": "https://arxiv.org/abs/2612.47078"
     }
   ]
 }
