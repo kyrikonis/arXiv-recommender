@@ -1,57 +1,57 @@
 {
-  "day": "2026-12-30",
+  "day": "2026-12-31",
   "model": "cross-encoder/ms-marco-MiniLM-L6-v2, fine-tuned, 3-seed ensemble",
-  "candidates": 631,
+  "candidates": 682,
   "papers": [
     {
-      "id": "2612.46786",
-      "title": "Step-Opt++: Evolutionary Data Synthesis and Solver-Verified Learning for LLM-Based Optimization Modeling",
-      "authors": "Junran Pan, Yang Wu, Yifan Zhang, Yang Huang, Ning Xu, Jian Cheng",
-      "categories": "cs.AI",
-      "abstract": "Large Language Models have been increasingly applied to automated optimization modeling in Operations Research. However, three challenges limit their reliability on complex tasks: 1) existing training corpora are dominated by structurally simple formulations and offer limited exposure to problems involving intricate logical couplings, mixed-integer variables, or nonlinear terms; 2) generated solver code frequently executes without error yet silently deviates from the intended specification, a class of semantic failures that standard execution-based validation cannot detect; and 3) reinforcement learning from solver feedback receives little positive signal on hard problems, for which a group of sampled solutions rarely contains a correct one. We propose Step-Opt++, a framework that addresses these issues by learning only from verified experience, at the level of both data generation and policy training. An Evolutionary Data Synthesis mechanism, governed by a meta-controller Planner, evolves a small seed pool into a structurally diverse corpus through targeted strategies that progressively introduce complex modeling elements. A Dual-Reflector then verifies both problem descriptions and solver implementations, filtering out instances that are executable yet semantically misaligned. On the resulting corpus, the model is warmed up by supervised fine-tuning and then refined with Self-Imitation GRPO, which locally repairs failed rollouts by resampling from execution-guided truncation points and imitates solver-verified fixes with difficulty-aware weights, distilling solutions discovered through local search and solver feedback into single-pass generation. Experiments on seven benchmarks show that Step-Opt++ built on Qwen3-8B attains an average accuracy of 81.76%, compared with 70.24% for the state-of-the-art specialized baseline.",
-      "published": "2026-12-29T15:20:21Z",
-      "score": 3.0812606811523438,
-      "url": "https://arxiv.org/abs/2612.46786"
+      "id": "2612.47254",
+      "title": "Machine Studying",
+      "authors": "Jacob Xiaochen Li, Rick Battle, Omar Khattab",
+      "categories": "cs.AI cs.CL cs.LG",
+      "abstract": "We introduce Machine Studying, a problem in which an AI agent prepares to work in a novel domain using nothing but a raw corpus, and is then tested open-book. Agents can always use inference scaling to turn more compute into higher accuracy, so we define their expertise as how efficiently they convert such compute into accuracy. But how can we measure expertise in a new domain where human experts are not readily available? We leverage three sources of asymmetry (information, structure, and compute) to automatically build StudyBench, an open-book benchmark for measuring expertise across seven code repositories. We then compare simple approaches to studying (reading, memorization, practice, and scaffolding) and find that practice shows the clearest improvement in expertise. Despite that, most of its gains transfer across corpora, suggesting that the agent might largely be learning domain-agnostic open-book skills. Every tested method remains far below the ceiling of StudyBench, leaving Machine Studying an open problem.",
+      "published": "2026-12-29T19:14:34Z",
+      "score": 2.892112970352173,
+      "url": "https://arxiv.org/abs/2612.47254"
     },
     {
-      "id": "2612.46433",
-      "title": "From Suppression to Navigation: Understanding and Designing for Situated LLM Sycophancy",
-      "authors": "Yuchen Wu, Yumeng Wang, Yi Evie Zhang, Ge Wang",
-      "categories": "cs.HC cs.AI",
-      "abstract": "Large language models (LLMs) exhibit sycophancy, prioritizing agreement with users over accurate or critical engagement. While prior work has identified diverse sycophancy subtypes and shown that user reception varies, how users differentially evaluate distinct subtypes and what factors shape their divergent judgments remain understudied. We address these gaps by synthesizing ML, NLP, and HCI research into a taxonomy of seven sycophancy subtypes. Grounded in this taxonomy, we conducted a two-stage study with 14 active LLM users, combining storyboard interviews with hands-on interaction and co-design. We find that users experience sycophancy not as a static defect, but as an interactive boundary renegotiated across contexts by situated expectations. Beyond suppression, we identify design opportunities for navigating sycophancy by making model dispositions transparent, enabling actionable plurality, and supporting continuous behavioral calibration. Finally, we argue that these mechanisms should look beyond momentary user preferences, fostering critical reflection and preserving human agency in ongoing decisions.",
-      "published": "2026-12-29T11:36:07Z",
-      "score": 3.034038543701172,
-      "url": "https://arxiv.org/abs/2612.46433"
+      "id": "2612.48797",
+      "title": "Self-evolving AI agents acquire and transfer experimental know-how",
+      "authors": "Kailu Zhou, Abdur-Raheem Al-Hallak, Logan Sundaram, Ruhi Yusuf, Jianyao Gu, James Hu, Shawn Chen, Yulong Dong, Zheshen Zhang",
+      "categories": "physics.optics cs.AI quant-ph",
+      "abstract": "Scientific discovery hinges on scientific knowledge and on experimental know-how, the practical judgment that makes apparatus deliver a result. Know-how is largely tacit and travels with people, so it accumulates slowly and spreads poorly. Artificial-intelligence agents now run experiments and retain guidance or experience across sessions, but it has yet to be shown that know-how acquired through their own physical investigations can be transferred to other agents to advance experimental research. Here we demonstrate eSPIRIT, a framework in which agents acquire, refine, and share both forms of expertise through a closed loop of modeling, experimentation, and self-evolution. Collaborating agents consolidate their know-how (lessons, tool coordination, and workflows) and data into a shared memory, which improved their performance on two physical platforms. On a quantum optical receiver, agents that restructured the decision logic matched the best machine-learned design with one-third of the hardware resources. Agents that inherited memory from a six-state task learned faster on an eight-state task, reaching the same error in less than half the time taken by agents without it. Measured on the hardware, a receiver designed with the learned workflow had an error 29% below that of the best conventional design and is, to our knowledge, the first experimental eight-state quadrature-amplitude receiver to surpass the standard quantum limit. On a coupled-ring photonic chip, agents starting from one human demonstration steered a Kerr comb through Turing-roll states to a soliton. With this memory, extended by a few runs on a second chip, agents also reached a soliton there, whereas agents without memory did not within an hour. These results establish that agents can make experimental know-how cumulative and transferable, a capability that has so far rested with human researchers.",
+      "published": "2026-12-30T16:34:07Z",
+      "score": 2.178196668624878,
+      "url": "https://arxiv.org/abs/2612.48797"
     },
     {
-      "id": "2612.46497",
-      "title": "Large Language Measurement: Stability and Validity in LLM-Assisted Text Coding",
-      "authors": "Margaret J. Foster",
-      "categories": "cs.CL cs.AI stat.ME",
-      "abstract": "Researchers increasingly use large language models (LLMs) to code text. However, validating the resulting data remains expensive and reintroduces the bottleneck of human attention. One solution to this scaling problem is to look for validation signals that do not require human annotation, such as consistency across coding runs and models. We test how informative these signals are in corpora that span medicine, law, and social sciences. We find that differences across documents and corpora account for considerably more variation in coding accuracy than differences across the five models we test. The corpora differ in features such as document length, technical vocabulary, and the judgment required to apply the coding scheme. How consistently a model extracts a label helps researchers identify labels that merit review. However, consistency is much less informative about the accuracy of a new dataset. We demonstrate the implications of LLM coding variability on a corpus of records of public investment in critical materials. By varying models and rules for evaluating consistency and stability, we produce 114 versions of a potential critical materials investment dataset. The resulting datasets differ in the estimated distribution of activities across the critical materials value chain and in the uncertainty around those estimates.",
-      "published": "2026-12-29T12:28:23Z",
-      "score": 2.8953540325164795,
-      "url": "https://arxiv.org/abs/2612.46497"
+      "id": "2612.47270",
+      "title": "Physics-informed learning of molecular mechanics force fields from first principles",
+      "authors": "Berkay Günes, Leif Seute, Jigyasa Nigam, Frauke Gräter",
+      "categories": "physics.chem-ph cs.LG physics.comp-ph",
+      "abstract": "Classical force fields (FFs) are the workhorse for large-scale simulations. They are defined by parameters such as partial charges, Lennard-Jones (LJ) radii and well depths, and atom-type dependent constants describing bonded interactions. Machine learning (ML) has further improved the accuracy of FFs by predicting bonded parameters from molecular environments, but these are typically combined with empirical nonbonded parameters, which limits the accuracy and transferability of MLFFs. Learning both bonded and nonbonded parameters simultaneously from quantum-mechanical (QM) reference data is challenging because different parameter combinations can reproduce similar energy surfaces but encode different physical interactions, thus compromising transferability. In this work, we introduce graFFa which learns bonded and nonbonded interactions simultaneously from ab initio reference data, and show how physically motivated regularization can resolve the parameter non-uniqueness. We show that our model can be efficiently adapted to solvation environments through physics-informed corrections on parsimonious reference data. The resulting model recovers accurate electric response observables and statistical properties, including hydration free energies of the FreeSolv benchmark, reproduces experimental backbone NMR couplings of small peptides, and transfers to large biomolecules such as proteins.",
+      "published": "2026-12-29T19:22:33Z",
+      "score": 2.13940167427063,
+      "url": "https://arxiv.org/abs/2612.47270"
     },
     {
-      "id": "2612.46805",
-      "title": "Discovering explicit mechanics formulations with agentic AI",
-      "authors": "Chang Sun, Zhaoyang Hu, Daijun Hu, Hou Yi Chia, Wentao Yan",
-      "categories": "cs.CE cs.AI",
-      "abstract": "Discovering explicit formulations in mechanics requires determining which physical mechanisms govern a response and how to represent their interactions mathematically. This work investigates whether artificial intelligence (AI) agents can undertake these scientific tasks across eight diverse mechanics problems through a common process of inquiry. Drawing on established domain knowledge and high-fidelity numerical evidence, the agents autonomously conduct controlled numerical experiments to diagnose omitted mechanisms, derive distinct mathematical formulations ranging from analytical relations to coupled boundary-value problems and state-evolution laws, and delineate their limits of validity. The resulting explicit formulations substantially outperform classical approximations, rival or surpass recent specialized methods and approach or match the accuracy of simulation-based methods across multiple regimes. These findings suggest that the process of model discovery itself can generalize across diverse physical regimes, revealing the potential of agentic AI to transform computational science from solving prescribed problems to constructing reusable scientific knowledge.",
-      "published": "2026-12-29T15:33:30Z",
-      "score": 2.854170083999634,
-      "url": "https://arxiv.org/abs/2612.46805"
+      "id": "2612.49012",
+      "title": "A panoramic model of quantum information in spacetime",
+      "authors": "Renato Renner, Ramona Wolf",
+      "categories": "quant-ph cs.CR cs.IT math-ph",
+      "abstract": "Standard quantum information theory represents information by quantum states of physical systems. However, for general spacetime regions (such as a system at different times) a joint quantum-state description need not exist, so standard information-theoretic notions cannot be applied directly. We introduce a formalism that assigns quantum information to arbitrary spacetime regions: global quantum information is represented by a single state on a panorama Hilbert space, and each region is associated with a subsystem of this space through extraction maps. This reduces information-theoretic questions about such regions to standard quantum-information questions on this global state, while preserving the causal structure of spacetime. In particular, it allows correlations and independence to be defined between regions that admit no joint quantum-state description. As an application, we formulate randomness generation through independence from all information outside the future causal cone of the event that starts the generation process, yielding a mathematically precise notion of randomness that explicitly incorporates spacetime constraints. More broadly, the framework establishes a conceptual and mathematical foundation for analysing cryptographic and information-processing tasks whose security fundamentally depends on spacetime structure.",
+      "published": "2026-12-30T18:08:07Z",
+      "score": 2.1271626949310303,
+      "url": "https://arxiv.org/abs/2612.49012"
     },
     {
-      "id": "2612.47078",
-      "title": "Shall be machined: A Framework for Reliable Generative AI over Industrial Governance Documentation",
-      "authors": "Dario Garigliotti, Bjarte Johansen, Jakob Vigerust Kallestad, Jan Arne Telle",
-      "categories": "cs.CL",
-      "abstract": "A highly increasing interest for exploiting Generative AI has placed large language models (LLMs) at the center of many current solutions to a variety of information access and cognitive offloading tasks. Although these models seem to exhibit advanced capabilities in solving many of these needs, the limitations of LLMs sustain a comparable level of research interest. The implications of these drawbacks extend to domains of application where the strict quality of the predictions generated by LLMs becomes crucial for risk-averse decision making. Within this space of problems, we propose a plug-and-play framework to study the performance of LLMs for a rich ensemble of prompting strategies when approaching self-supported question answering, aimed at reducing the exposure to the risk associated with subpar responses for highly sensitive decisions. A rigorous experimentation is carried out over a test collection of realistic cases from industrial governance documentation in energy domain, dedicatedly built for this work. We verify the tendency of LLMs to sufficiently align with persuasive statements, where sycophancy phenomena manifests as a double-edge sword. While it enables incorporating domain-specific external knowledge into an LLM to complement its powerful generative abilities, it also allows for undesired manipulation of the generated response, either malicious or unintentional. Additionally, we exploit self-reported LLM confidence to measure the correctness of an answer for a question and then approach its prediction during inference.",
-      "published": "2026-12-29T18:06:09Z",
-      "score": 2.8317906856536865,
-      "url": "https://arxiv.org/abs/2612.47078"
+      "id": "2612.48947",
+      "title": "Black-Hole and Expanding-Universe Regimes of Light in a Space-Time-Periodic Medium",
+      "authors": "Sajjad Taravati",
+      "categories": "gr-qc physics.optics",
+      "abstract": "Analogue black holes and expanding universes are usually studied in separate systems. We show that one space-time-periodic medium, with modulated permittivity or permeability, hosts both regimes. Plane waves in it obey exactly the equation of a massless field in a spacetime whose scale factor is set by the refractive index. The modulation velocity selects the regime: periodic horizons or a homogeneous oscillating universe. Photon pairs leave mainly forward in the first and symmetrically in the second. Maxwell simulations confirm the classical signature, which is testable at room temperature.",
+      "published": "2026-12-30T17:36:48Z",
+      "score": 2.075714588165283,
+      "url": "https://arxiv.org/abs/2612.48947"
     }
   ]
 }

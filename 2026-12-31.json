@@ -1,0 +1,57 @@
+{
+  "day": "2026-12-31",
+  "model": "cross-encoder/ms-marco-MiniLM-L6-v2, fine-tuned, 3-seed ensemble",
+  "candidates": 682,
+  "papers": [
+    {
+      "id": "2612.47254",
+      "title": "Machine Studying",
+      "authors": "Jacob Xiaochen Li, Rick Battle, Omar Khattab",
+      "categories": "cs.AI cs.CL cs.LG",
+      "abstract": "We introduce Machine Studying, a problem in which an AI agent prepares to work in a novel domain using nothing but a raw corpus, and is then tested open-book. Agents can always use inference scaling to turn more compute into higher accuracy, so we define their expertise as how efficiently they convert such compute into accuracy. But how can we measure expertise in a new domain where human experts are not readily available? We leverage three sources of asymmetry (information, structure, and compute) to automatically build StudyBench, an open-book benchmark for measuring expertise across seven code repositories. We then compare simple approaches to studying (reading, memorization, practice, and scaffolding) and find that practice shows the clearest improvement in expertise. Despite that, most of its gains transfer across corpora, suggesting that the agent might largely be learning domain-agnostic open-book skills. Every tested method remains far below the ceiling of StudyBench, leaving Machine Studying an open problem.",
+      "published": "2026-12-29T19:14:34Z",
+      "score": 2.892112970352173,
+      "url": "https://arxiv.org/abs/2612.47254"
+    },
+    {
+      "id": "2612.48797",
+      "title": "Self-evolving AI agents acquire and transfer experimental know-how",
+      "authors": "Kailu Zhou, Abdur-Raheem Al-Hallak, Logan Sundaram, Ruhi Yusuf, Jianyao Gu, James Hu, Shawn Chen, Yulong Dong, Zheshen Zhang",
+      "categories": "physics.optics cs.AI quant-ph",
+      "abstract": "Scientific discovery hinges on scientific knowledge and on experimental know-how, the practical judgment that makes apparatus deliver a result. Know-how is largely tacit and travels with people, so it accumulates slowly and spreads poorly. Artificial-intelligence agents now run experiments and retain guidance or experience across sessions, but it has yet to be shown that know-how acquired through their own physical investigations can be transferred to other agents to advance experimental research. Here we demonstrate eSPIRIT, a framework in which agents acquire, refine, and share both forms of expertise through a closed loop of modeling, experimentation, and self-evolution. Collaborating agents consolidate their know-how (lessons, tool coordination, and workflows) and data into a shared memory, which improved their performance on two physical platforms. On a quantum optical receiver, agents that restructured the decision logic matched the best machine-learned design with one-third of the hardware resources. Agents that inherited memory from a six-state task learned faster on an eight-state task, reaching the same error in less than half the time taken by agents without it. Measured on the hardware, a receiver designed with the learned workflow had an error 29% below that of the best conventional design and is, to our knowledge, the first experimental eight-state quadrature-amplitude receiver to surpass the standard quantum limit. On a coupled-ring photonic chip, agents starting from one human demonstration steered a Kerr comb through Turing-roll states to a soliton. With this memory, extended by a few runs on a second chip, agents also reached a soliton there, whereas agents without memory did not within an hour. These results establish that agents can make experimental know-how cumulative and transferable, a capability that has so far rested with human researchers.",
+      "published": "2026-12-30T16:34:07Z",
+      "score": 2.178196668624878,
+      "url": "https://arxiv.org/abs/2612.48797"
+    },
+    {
+      "id": "2612.47270",
+      "title": "Physics-informed learning of molecular mechanics force fields from first principles",
+      "authors": "Berkay Günes, Leif Seute, Jigyasa Nigam, Frauke Gräter",
+      "categories": "physics.chem-ph cs.LG physics.comp-ph",
+      "abstract": "Classical force fields (FFs) are the workhorse for large-scale simulations. They are defined by parameters such as partial charges, Lennard-Jones (LJ) radii and well depths, and atom-type dependent constants describing bonded interactions. Machine learning (ML) has further improved the accuracy of FFs by predicting bonded parameters from molecular environments, but these are typically combined with empirical nonbonded parameters, which limits the accuracy and transferability of MLFFs. Learning both bonded and nonbonded parameters simultaneously from quantum-mechanical (QM) reference data is challenging because different parameter combinations can reproduce similar energy surfaces but encode different physical interactions, thus compromising transferability. In this work, we introduce graFFa which learns bonded and nonbonded interactions simultaneously from ab initio reference data, and show how physically motivated regularization can resolve the parameter non-uniqueness. We show that our model can be efficiently adapted to solvation environments through physics-informed corrections on parsimonious reference data. The resulting model recovers accurate electric response observables and statistical properties, including hydration free energies of the FreeSolv benchmark, reproduces experimental backbone NMR couplings of small peptides, and transfers to large biomolecules such as proteins.",
+      "published": "2026-12-29T19:22:33Z",
+      "score": 2.13940167427063,
+      "url": "https://arxiv.org/abs/2612.47270"
+    },
+    {
+      "id": "2612.49012",
+      "title": "A panoramic model of quantum information in spacetime",
+      "authors": "Renato Renner, Ramona Wolf",
+      "categories": "quant-ph cs.CR cs.IT math-ph",
+      "abstract": "Standard quantum information theory represents information by quantum states of physical systems. However, for general spacetime regions (such as a system at different times) a joint quantum-state description need not exist, so standard information-theoretic notions cannot be applied directly. We introduce a formalism that assigns quantum information to arbitrary spacetime regions: global quantum information is represented by a single state on a panorama Hilbert space, and each region is associated with a subsystem of this space through extraction maps. This reduces information-theoretic questions about such regions to standard quantum-information questions on this global state, while preserving the causal structure of spacetime. In particular, it allows correlations and independence to be defined between regions that admit no joint quantum-state description. As an application, we formulate randomness generation through independence from all information outside the future causal cone of the event that starts the generation process, yielding a mathematically precise notion of randomness that explicitly incorporates spacetime constraints. More broadly, the framework establishes a conceptual and mathematical foundation for analysing cryptographic and information-processing tasks whose security fundamentally depends on spacetime structure.",
+      "published": "2026-12-30T18:08:07Z",
+      "score": 2.1271626949310303,
+      "url": "https://arxiv.org/abs/2612.49012"
+    },
+    {
+      "id": "2612.48947",
+      "title": "Black-Hole and Expanding-Universe Regimes of Light in a Space-Time-Periodic Medium",
+      "authors": "Sajjad Taravati",
+      "categories": "gr-qc physics.optics",
+      "abstract": "Analogue black holes and expanding universes are usually studied in separate systems. We show that one space-time-periodic medium, with modulated permittivity or permeability, hosts both regimes. Plane waves in it obey exactly the equation of a massless field in a spacetime whose scale factor is set by the refractive index. The modulation velocity selects the regime: periodic horizons or a homogeneous oscillating universe. Photon pairs leave mainly forward in the first and symmetrically in the second. Maxwell simulations confirm the classical signature, which is testable at room temperature.",
+      "published": "2026-12-30T17:36:48Z",
+      "score": 2.075714588165283,
+      "url": "https://arxiv.org/abs/2612.48947"
+    }
+  ]
+}
