@@ -1,57 +1,57 @@
 {
-  "day": "2026-12-31",
+  "day": "2027-01-01",
   "model": "cross-encoder/ms-marco-MiniLM-L6-v2, fine-tuned, 3-seed ensemble",
-  "candidates": 682,
+  "candidates": 672,
   "papers": [
     {
-      "id": "2612.47254",
-      "title": "Machine Studying",
-      "authors": "Jacob Xiaochen Li, Rick Battle, Omar Khattab",
-      "categories": "cs.AI cs.CL cs.LG",
-      "abstract": "We introduce Machine Studying, a problem in which an AI agent prepares to work in a novel domain using nothing but a raw corpus, and is then tested open-book. Agents can always use inference scaling to turn more compute into higher accuracy, so we define their expertise as how efficiently they convert such compute into accuracy. But how can we measure expertise in a new domain where human experts are not readily available? We leverage three sources of asymmetry (information, structure, and compute) to automatically build StudyBench, an open-book benchmark for measuring expertise across seven code repositories. We then compare simple approaches to studying (reading, memorization, practice, and scaffolding) and find that practice shows the clearest improvement in expertise. Despite that, most of its gains transfer across corpora, suggesting that the agent might largely be learning domain-agnostic open-book skills. Every tested method remains far below the ceiling of StudyBench, leaving Machine Studying an open problem.",
-      "published": "2026-12-29T19:14:34Z",
-      "score": 2.892112970352173,
-      "url": "https://arxiv.org/abs/2612.47254"
+      "id": "2612.49864",
+      "title": "CellExam: Evaluating Large Language Models Across Five Single-Cell Tasks",
+      "authors": "Zehong Wang, Xiaoguang Guo, Ziming Li, Ziyu Zeng, Weixiang Sun, Fang Wu, Zheyuan Zhang, Kyrie Zhao, Chuxu Zhang, Yanfang Ye",
+      "categories": "cs.AI cs.LG q-bio.GN",
+      "abstract": "Single-cell studies rest on five common analyses, namely cell annotation, cell-cell interaction, perturbation, microenvironment, and lineage. Large language models (LLMs) offer a new route to these analyses, because they carry the knowledge of the literature and can read a cell as a list of gene names. This knowledge, however, describes genes in general, such as the cell types they mark, whereas the answer in an analysis often depends on the measured state of the cells. It is therefore unclear whether and how well LLMs can carry out these analyses. Here we present CellExam, a benchmark of 6,803 questions in five tasks from 18 public human and mouse datasets, and we evaluate ten LLMs, two single-cell foundation models, and two linear models. We draw four takeaways. (1) The best LLMs exceed random selection in all five tasks, but a linear model is ahead of every LLM in 9 of the 13 subtasks. (2) The knowledge of an LLM is worth hundreds of labeled examples in cell annotation, cell-cell interaction, and identifying a perturbation from its response, but only about two in predicting which genes a perturbation changes. (3) LLMs answer mainly from the gene names, not from the expression values. (4) LLMs do well when textbook knowledge of the shown genes gives the answer, but poorly when the answer depends on the measured state of the cells. We release the questions, the answers of all models, and the construction pipeline as a common yardstick for future LLMs and agents.",
+      "published": "2026-12-31T06:08:25Z",
+      "score": 3.493602752685547,
+      "url": "https://arxiv.org/abs/2612.49864"
     },
     {
-      "id": "2612.48797",
-      "title": "Self-evolving AI agents acquire and transfer experimental know-how",
-      "authors": "Kailu Zhou, Abdur-Raheem Al-Hallak, Logan Sundaram, Ruhi Yusuf, Jianyao Gu, James Hu, Shawn Chen, Yulong Dong, Zheshen Zhang",
-      "categories": "physics.optics cs.AI quant-ph",
-      "abstract": "Scientific discovery hinges on scientific knowledge and on experimental know-how, the practical judgment that makes apparatus deliver a result. Know-how is largely tacit and travels with people, so it accumulates slowly and spreads poorly. Artificial-intelligence agents now run experiments and retain guidance or experience across sessions, but it has yet to be shown that know-how acquired through their own physical investigations can be transferred to other agents to advance experimental research. Here we demonstrate eSPIRIT, a framework in which agents acquire, refine, and share both forms of expertise through a closed loop of modeling, experimentation, and self-evolution. Collaborating agents consolidate their know-how (lessons, tool coordination, and workflows) and data into a shared memory, which improved their performance on two physical platforms. On a quantum optical receiver, agents that restructured the decision logic matched the best machine-learned design with one-third of the hardware resources. Agents that inherited memory from a six-state task learned faster on an eight-state task, reaching the same error in less than half the time taken by agents without it. Measured on the hardware, a receiver designed with the learned workflow had an error 29% below that of the best conventional design and is, to our knowledge, the first experimental eight-state quadrature-amplitude receiver to surpass the standard quantum limit. On a coupled-ring photonic chip, agents starting from one human demonstration steered a Kerr comb through Turing-roll states to a soliton. With this memory, extended by a few runs on a second chip, agents also reached a soliton there, whereas agents without memory did not within an hour. These results establish that agents can make experimental know-how cumulative and transferable, a capability that has so far rested with human researchers.",
-      "published": "2026-12-30T16:34:07Z",
-      "score": 2.178196668624878,
-      "url": "https://arxiv.org/abs/2612.48797"
+      "id": "2612.50002",
+      "title": "SCOPE: Answer-Space-Guided Information Acquisition for LLM Agents",
+      "authors": "Jinchen Guan, Kangcheng Deng",
+      "categories": "cs.AI",
+      "abstract": "An agent can guess the right answer before it has enough evidence or keep asking questions after the answer is clear. Final accuracy misses both errors. We present SCOPE, a training-free framework for deciding what to ask and when to stop. A large language model (LLM) translates the task rules into executable constraints. After each reply, a solver checks which answers remain consistent with the evidence. The agent asks questions to distinguish these answers and stops when only one remains, even if some facts are unknown. We apply this approach to logical reasoning, arithmetic problems, and password identification. On Logic-Q-MT with Qwen3.5-9B, replacing an LLM's stopping decision with the solver test improves correct, evidence-supported completion by 41.3 to 61.3 percentage points across two query policies. With the solver handling stopping, switching from a language model selector to symbolic search more than halves the mean query count for each of three models on this task.",
+      "published": "2026-12-31T07:47:39Z",
+      "score": 3.465961217880249,
+      "url": "https://arxiv.org/abs/2612.50002"
     },
     {
-      "id": "2612.47270",
-      "title": "Physics-informed learning of molecular mechanics force fields from first principles",
-      "authors": "Berkay Günes, Leif Seute, Jigyasa Nigam, Frauke Gräter",
-      "categories": "physics.chem-ph cs.LG physics.comp-ph",
-      "abstract": "Classical force fields (FFs) are the workhorse for large-scale simulations. They are defined by parameters such as partial charges, Lennard-Jones (LJ) radii and well depths, and atom-type dependent constants describing bonded interactions. Machine learning (ML) has further improved the accuracy of FFs by predicting bonded parameters from molecular environments, but these are typically combined with empirical nonbonded parameters, which limits the accuracy and transferability of MLFFs. Learning both bonded and nonbonded parameters simultaneously from quantum-mechanical (QM) reference data is challenging because different parameter combinations can reproduce similar energy surfaces but encode different physical interactions, thus compromising transferability. In this work, we introduce graFFa which learns bonded and nonbonded interactions simultaneously from ab initio reference data, and show how physically motivated regularization can resolve the parameter non-uniqueness. We show that our model can be efficiently adapted to solvation environments through physics-informed corrections on parsimonious reference data. The resulting model recovers accurate electric response observables and statistical properties, including hydration free energies of the FreeSolv benchmark, reproduces experimental backbone NMR couplings of small peptides, and transfers to large biomolecules such as proteins.",
-      "published": "2026-12-29T19:22:33Z",
-      "score": 2.13940167427063,
-      "url": "https://arxiv.org/abs/2612.47270"
+      "id": "2612.49349",
+      "title": "How Questions Shape the Formation and Use of Inferences in Large Language Models",
+      "authors": "Yifei Wang, Benedictus Kent Rachmat, Sky Chenwei Wan, Nils Holzenberger, Fabian M. Suchanek, Tianjun Hou, Zheng Zhang",
+      "categories": "cs.CL",
+      "abstract": "Which parts of reasoning in large language models (LLMs) depend on the question they are asked? This process involves both drawing inferences from a text and turning them into an answer. Using rule-application tasks, we apply causal interventions to the hidden states of four open-weight LLMs to trace where the question takes effect. Editing a single rule or case flips one inference while holding any other inference and the question fixed, whereas varying the question controls when it appears, which inference matters, and whether it asks for \\emph{yes} or \\emph{no}. We find that LLMs draw inferences from the premises before seeing the question, and keep them distinct from the answer in most settings even when the question comes first. When an upfront question makes another inference irrelevant, LLMs still encode whether that unrequested rule holds. Instead, the question governs downstream use. Inverting the question reverses the effect of the same premise intervention, and switching the target shifts causal control to the requested inference even when two inferences support the same answer. Downstream interventions further point to selecting an inference before turning it into an answer. In these tasks, the question determines which inference is used and how it becomes an answer without being required to draw it.",
+      "published": "2026-12-30T20:57:35Z",
+      "score": 3.059488296508789,
+      "url": "https://arxiv.org/abs/2612.49349"
     },
     {
-      "id": "2612.49012",
-      "title": "A panoramic model of quantum information in spacetime",
-      "authors": "Renato Renner, Ramona Wolf",
-      "categories": "quant-ph cs.CR cs.IT math-ph",
-      "abstract": "Standard quantum information theory represents information by quantum states of physical systems. However, for general spacetime regions (such as a system at different times) a joint quantum-state description need not exist, so standard information-theoretic notions cannot be applied directly. We introduce a formalism that assigns quantum information to arbitrary spacetime regions: global quantum information is represented by a single state on a panorama Hilbert space, and each region is associated with a subsystem of this space through extraction maps. This reduces information-theoretic questions about such regions to standard quantum-information questions on this global state, while preserving the causal structure of spacetime. In particular, it allows correlations and independence to be defined between regions that admit no joint quantum-state description. As an application, we formulate randomness generation through independence from all information outside the future causal cone of the event that starts the generation process, yielding a mathematically precise notion of randomness that explicitly incorporates spacetime constraints. More broadly, the framework establishes a conceptual and mathematical foundation for analysing cryptographic and information-processing tasks whose security fundamentally depends on spacetime structure.",
-      "published": "2026-12-30T18:08:07Z",
-      "score": 2.1271626949310303,
-      "url": "https://arxiv.org/abs/2612.49012"
+      "id": "2612.50743",
+      "title": "The Universal Alphabet: LLMs' Solution to Multilinguality",
+      "authors": "Aadi Palnitkar",
+      "categories": "cs.CL",
+      "abstract": "Large Language Models (LLMs) have, as they have grown larger, come to perform well across many languages. The best current LLMs perform very well on a wide variety of multilingual benchmarks, but we do not know how they manage to cope with these varied languages, with all their varied structures and ways of writing. Some sharing of representations across languages has been found, even early in pretraining, along with some language-specific representations, and a shared space is developed and expanded as pretraining continues. In this work we investigate how much is shared by looking at the smallest unit of writing, the letter, and testing (by replacing the \"a\" state in an \"apple\" input with that of a \"b\", or of the Cyrillic letter Be) whether LLMs treat a letter in one script the same way as the corresponding letter in another script. We find this does not happen much (43% within a script vs. 5% across scripts at step 5k in OLMo 3 7B) to begin with for letters from other scripts, but eventually (over 90% for OLMo 3 7B, OLMo 2 7B and Amber 7B) it does. And the cosine similarities of corresponding letters across scripts increase over the course of training (in OLMo 3). We also train some 34M-104M parameter models with and without paired data (the same text in both scripts) and see that when the scripts carry different languages, only the paired-data models reliably develop this universal alphabet.",
+      "published": "2026-12-31T15:47:22Z",
+      "score": 2.6237850189208984,
+      "url": "https://arxiv.org/abs/2612.50743"
     },
     {
-      "id": "2612.48947",
-      "title": "Black-Hole and Expanding-Universe Regimes of Light in a Space-Time-Periodic Medium",
-      "authors": "Sajjad Taravati",
-      "categories": "gr-qc physics.optics",
-      "abstract": "Analogue black holes and expanding universes are usually studied in separate systems. We show that one space-time-periodic medium, with modulated permittivity or permeability, hosts both regimes. Plane waves in it obey exactly the equation of a massless field in a spacetime whose scale factor is set by the refractive index. The modulation velocity selects the regime: periodic horizons or a homogeneous oscillating universe. Photon pairs leave mainly forward in the first and symmetrically in the second. Maxwell simulations confirm the classical signature, which is testable at room temperature.",
-      "published": "2026-12-30T17:36:48Z",
-      "score": 2.075714588165283,
-      "url": "https://arxiv.org/abs/2612.48947"
+      "id": "2612.50332",
+      "title": "Ontology World Models",
+      "authors": "Jingyuan Wang, Dayan Pan, Lin William Cong, Xiaojian Wang",
+      "categories": "cs.AI",
+      "abstract": "Large language model (LLM) agents are increasingly capable of reasoning, tool use, and multi-step task execution, yet their reliability in external environments remains limited by the lack of an explicit, unified representation of the world in which they operate. Existing approaches expose environmental information through prompts, tool descriptions, retrieval, protocols, and experience, leaving the global structure, operational constraints, and boundaries of the agent-accessible world largely implicit. We introduce Ontology World Models (OWMs), a framework that repositions ontology from a semantic layer for data and knowledge to an explicit model of the agent-accessible world. An OWM organizes world knowledge into three complementary layers: World Vocabulary, World Grammar, and World Semantics, describing existing entities and resources, permitted actions and transitions, and the constraints and meanings governing their use. In particular, OWM makes the boundary of the agent-accessible world explicit, providing a structured basis for determining both what an agent can do and what falls outside its operational scope. Building on this representation, we develop an OWM-native Agent architecture in which the OWM specifies the operating environment and a dedicated Harness grounds this specification in concrete resources, maintains runtime state, and constrains execution. We further present a framework for automated OWM construction, validation, grounding, continual evolution, and recursive self-improvement. Finally, we extend OWM with a predictive world model for outcome prediction, impact prediction, and trajectory simulation and evaluation, instantiated in economic environments via Economic World Models (EWMs) to generate counterfactual rollouts for decision making before real-world execution.",
+      "published": "2026-12-31T12:04:20Z",
+      "score": 2.426407814025879,
+      "url": "https://arxiv.org/abs/2612.50332"
     }
   ]
 }
